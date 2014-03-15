@@ -2,6 +2,7 @@
 
 ## Contents
 1. [Introduction](https://github.com/bradharding/doomretro/wiki/Introduction)
+2. [License](https://github.com/bradharding/doomretro/wiki/License)
 2. [Starting DOOM RETRO](https://github.com/bradharding/doomretro/wiki/Starting-DOOM-RETRO)
 3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
