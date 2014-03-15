@@ -20,7 +20,7 @@ Alternatively, you may want to create shortcuts for each WAD that you own. To do
 ```
 DOOMRETRO.EXE -IWAD C:\DOOM\DOOM.WAD
 ```
-To load a PWAD as well, use the **–FILE** command-line parameter as well, like in the following example:
+To load a PWAD as well, use the **–FILE** command-line parameter, like in the following example:
 ```
 DOOMRETRO.EXE -IWAD C:\DOOM2\DOOM2.WAD –FILE SID.WAD
 ```
