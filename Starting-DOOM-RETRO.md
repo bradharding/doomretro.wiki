@@ -1,3 +1,4 @@
+---
 As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of an “IWAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
 
 The easiest way is to just double-click on **doomretro.exe** directly. A dialog box will open asking you “where the data is”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
@@ -15,9 +16,14 @@ TNT.WAD     |*Final DOOM: TNT - Evilution*
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 
-Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on **doomretro.exe** and click “Create shortcut”. Right-click on the new shortcut that was created and click “Properties”. At the end of the text in the “Target” field, add the **-IWAD** command-line parameter followed by the full path of your chosen WAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on **doomretro.exe** and click “Create shortcut”. Right-click on the new shortcut that was created and click “Properties”. At the end of the text in the “Target” field, add the **–IWAD** command-line parameter followed by the full path of your chosen WAD file. For example:
 ```
-doomretro.exe -IWAD C:\DOOM2\DOOM2.WAD
+DOOMRETRO.EXE -IWAD C:\DOOM\DOOM.WAD
 ```
+To load a PWAD as well, use the **–FILE** command-line parameter as well, like in the following example:
+```
+DOOMRETRO.EXE -IWAD C:\DOOM2\DOOM2.WAD –FILE SID.WAD
+```
+
 ---
 *NERVE.WAD is actually a PWAD. It requires DOOM2.WAD to be present in the same folder.
