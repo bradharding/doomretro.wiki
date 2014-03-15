@@ -1,4 +1,4 @@
-As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To play *DOOM RETRO*, this level data first needs to be acquired by purchasing an official release of *DOOM* separately, such as through Steam. Once you have that on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
+As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To play a game in *DOOM RETRO*, this level data (in the form of a “WAD file”) first needs to be acquired by obtaining an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
 
 The easiest way is to just double-click on **doomretro.exe** directly. A dialog box will open asking you where the data is. Navigate to where the data was installed and select one of the following WAD files that *DOOM RETRO* supports:
 
@@ -11,7 +11,7 @@ NERVE.WAD   |*DOOM II: No Rest For The Living*
 PLUTONIA.WAD|*Final DOOM: The Plutonia Experiment*
 TNT.WAD     |*Final DOOM: TNT - Evilution*
 
-*DOOM RETRO* also supports the countless number of third-party WADs made by users of *DOOM* over the past 20 years. These WADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM*. (*DOOM RETRO* does not support “BOOM compatible” WADs, nor WADs designed to be used with *ZDoom*.) To open this type of WAD, click on it, and then CTRL-click on the official WAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
+*DOOM RETRO* also supports the countless number of third-party WADs made by users of *DOOM* over the past 20 years. These WADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM*. (*DOOM RETRO* does not support “BOOM compatible” WADs, nor WADs designed to be used with *ZDoom*. WADs that require a “limit removing” source port will work.) To open this type of WAD, click on it, and then CTRL-click on the official WAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 
