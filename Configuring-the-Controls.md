@@ -1,1 +1,0 @@
-DOOM RETRO's settings are saved in a text file called default.cfg. This file is stored in AppData\Local\DOOM RETRO\ in the current Windows user's personal folder.
