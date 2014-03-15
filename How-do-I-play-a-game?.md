@@ -1,0 +1,21 @@
+As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To play *DOOM RETRO*, this level data first needs to be acquired by purchasing an official release of *DOOM* separately, such as through Steam. Once you have that on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
+
+The easiest way is to just double-click on **doomretro.exe** directly. A dialog box will open asking you where the data is. Navigate to where the data was installed and select one of the following WAD files that *DOOM RETRO* supports:
+
+WAD File    |Game
+------------|-------------------------------------
+DOOM1.WAD   |*DOOM Shareware*
+DOOM.WAD    |*The Ultimate DOOM*
+DOOM2.WAD   |*DOOM II: Hell On Earth*
+NERVE.WAD   |*DOOM II: No Rest For The Living*
+PLUTONIA.WAD|*Final DOOM: The Plutonia Experiment*
+TNT.WAD     |*Final DOOM: TNT - Evilution*
+
+*DOOM RETRO* also supports the countless number of third-party WADs made by users of *DOOM* over the past 20 years. These WADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM*. (*DOOM RETRO* does not support “BOOM compatible” WADs, nor WADs designed to be used with *ZDoom*.) To open this type of WAD, click on it, and then CTRL-click on the official WAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
+
+The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
+
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on **doomretro.exe** and click “Create shortcut”. Right-click on the new shortcut that was created and click “Properties”. At the end of the text in the “Target” field, add the **-IWAD** command-line parameter followed by the full path of your chosen WAD file. For example:
+```
+doomretro.exe -IWAD C:\DOOM2\DOOM2.WAD
+```
