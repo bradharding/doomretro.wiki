@@ -43,4 +43,4 @@ Alt + Arrow, Left Thumbstick           | Strafe
 Ctrl, Left Mouse Button, Right Trigger | Fire
 Space, A Button                        | Use
 
-Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings).
+Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
