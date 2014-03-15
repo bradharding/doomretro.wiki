@@ -1,13 +1,13 @@
 Cheat          | Effect
 ---------------|----------------------------------------
-**IDBEHOLD_x_**|
+**IDBEHOLDx**  |
 **IDCHOPPERS** |
-**IDCLEV_xy_** |
+**IDCLEVxy**   |
 **IDCLIP**     |
 **IDDT**       |
 **IDDQD**      |
 **IDFA**       |
 **IDKFA**      |
-**IDMUS_xy_**  |
+**IDMUSxy**    |
 **IDPOS**      |
 **IDSPISPOPD** |
