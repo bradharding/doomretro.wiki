@@ -24,15 +24,15 @@ F                                      | Follow Mode (Automap)
 R                                      | Rotate Mode (Automap)
 G                                      | Grid (Automap)
 M                                      | Mark Spot (Automap)
-C                                      | Clear Marks (Automap)
+C                                      | Clear Marks<sup>1</sup> (Automap)
 0                                      | Full Zoom (Automap)
-1                                      | Fist/Chainsaw
+1                                      | Fist/Chainsaw<sup>2</sup>
 2                                      | Pistol
-3                                      | Shotgun(s)
+3                                      | Shotgun/Super Shotgun<sup>3</sup>
 4                                      | Chaingun
 5                                      | Rocket Launcher
-6                                      | Plasma Rifle
-7                                      | BFG 9000
+6                                      | Plasma Rifle<sup>4</sup>
+7                                      | BFG 9000<sup>4</sup>
 Mousewheel Up/Down, Y/B Button         | Previous/Next Weapon
 Up Arrow, W, Left Thumbstick           | Forward
 Down Arrow, S, Left Thumbstick         | Back
@@ -44,3 +44,8 @@ Ctrl, Left Mouse Button, Right Trigger | Fire
 Space, A Button                        | Use
 
 Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
+---
+<sup>1</sup>Press to clear the last mark, and hold to clear them all.
+<sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.
+<sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.
+<sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
