@@ -1,5 +1,5 @@
 # The DOOM RETRO Wiki
----
+
 ## Contents
 1. [Introduction](https://github.com/bradharding/doomretro/wiki/Introduction)
 2. [Starting DOOM RETRO](https://github.com/bradharding/doomretro/wiki/Starting-DOOM-RETRO)
