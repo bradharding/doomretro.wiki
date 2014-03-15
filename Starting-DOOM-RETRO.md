@@ -1,13 +1,13 @@
-As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of a “WAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
+As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of an “IWAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either with or without command-line parameters.
 
-The easiest way is to just double-click on **doomretro.exe** directly. A dialog box will open asking you where the data is. Navigate to where the data was installed and select one of the following WAD files that *DOOM RETRO* supports:
+The easiest way is to just double-click on **doomretro.exe** directly. A dialog box will open asking you where the data is. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
-WAD File    |Game
+IWAD File   |Game
 ------------|-------------------------------------
 DOOM1.WAD   |*DOOM Shareware*
 DOOM.WAD    |*The Ultimate DOOM*
 DOOM2.WAD   |*DOOM II: Hell On Earth*
-NERVE.WAD   |*DOOM II: No Rest For The Living*
+NERVE.WAD\* |*DOOM II: No Rest For The Living*
 PLUTONIA.WAD|*Final DOOM: The Plutonia Experiment*
 TNT.WAD     |*Final DOOM: TNT - Evilution*
 
@@ -19,3 +19,5 @@ Alternatively, you may want to create shortcuts for each WAD that you own. To do
 ```
 doomretro.exe -IWAD C:\DOOM2\DOOM2.WAD
 ```
+---
+*NERVE.WAD is actually a PWAD. It requires DOOM2.WAD to be present in the same folder.
