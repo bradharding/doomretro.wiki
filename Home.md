@@ -7,4 +7,5 @@
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
 5. [Changing DOOM RETRO's settings](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings)
 6. [Cheating in DOOM RETRO](https://github.com/bradharding/doomretro/wiki/Cheating-in-DOOM-RETRO)
+
 ---
