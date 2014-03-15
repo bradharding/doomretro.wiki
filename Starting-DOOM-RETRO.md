@@ -6,7 +6,7 @@ The easiest way is to just double-click on **doomretro.exe** directly. A dialog 
 IWAD File   |Game
 ------------|-----------------------------------------
 DOOM1.WAD   |*DOOM Shareware*
-DOOM.WAD    |*DOOM Registered* and *The Ultimate DOOM*
+DOOM.WAD    |*DOOM Registered* or *The Ultimate DOOM*
 DOOM2.WAD   |*DOOM II: Hell On Earth*
 NERVE.WAD\* |*DOOM II: No Rest For The Living*
 PLUTONIA.WAD|*Final DOOM: The Plutonia Experiment*
