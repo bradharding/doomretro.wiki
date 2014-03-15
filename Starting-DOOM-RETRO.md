@@ -15,13 +15,13 @@ IWAD File                 |Game
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 
-Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the **doomretro.exe** icon and click “Create shortcut”. A new file called **doomretro.exe – Shortcut.lnk** will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the **–IWAD** command-line parameter followed by the full path of your chosen WAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the **doomretro.exe** icon and click “Create shortcut”. A new file called **doomretro.exe – Shortcut.lnk** will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the **–iwad** command-line parameter followed by the full path of your chosen WAD file. For example:
 ```
-doomretro.exe -iwad C:\DOOM\doom.wad
+doomretro.exe –iwad C:\DOOM\doom.wad
 ```
-To load a PWAD as well, use the **–FILE** command-line parameter, like in the following example:
+To load a PWAD as well, use the **–file** command-line parameter, like in the following example:
 ```
-doomretro.exe -iwad C:\DOOM2\doom2.wad –file sid.wad
+doomretro.exe –iwad C:\DOOM2\doom2.wad –file sid.wad
 ```
 
 ---
