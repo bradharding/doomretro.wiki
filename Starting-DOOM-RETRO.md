@@ -11,7 +11,7 @@ IWAD File                 |Game
 **plutonia.wad**          |*Final DOOM: The Plutonia Experiment*
 **tnt.wad**               |*Final DOOM: TNT – Evilution*
 
-*DOOM RETRO* also supports the countless number of third-party WADs — called PWADs (“Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM<sup>2</sup>*. To open this type of PWAD, click on it, and then CTRL-click on the IWAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
+*DOOM RETRO* also supports the countless number of third-party WADs — called PWADs (“Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM* <sup>2</sup>. To open this type of PWAD, click on it, and then CTRL-click on the IWAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 
