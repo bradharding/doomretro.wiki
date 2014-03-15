@@ -2,14 +2,14 @@ As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual lev
 
 The easiest way is to just double-click on the **doomretro.exe** icon directly. A dialog box will open asking you “where the data is”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
-IWAD File               |Game
-------------------------|-----------------------------------------
-*DOOM1.WAD*             |*DOOM Shareware*
-*DOOM.WAD*              |*DOOM Registered* or *The Ultimate DOOM*
-*DOOM2.WAD*             |*DOOM II: Hell On Earth*
-*NERVE.WAD*<sup>1</sup> |*DOOM II: No Rest For The Living*
-*PLUTONIA.WAD*          |*Final DOOM: The Plutonia Experiment*
-*TNT.WAD*               |*Final DOOM: TNT – Evilution*
+IWAD File                 |Game
+--------------------------|-----------------------------------------
+**DOOM1.WAD*              |*DOOM Shareware*
+**DOOM.WAD**              |*DOOM Registered* or *The Ultimate DOOM*
+**DOOM2.WAD**             |*DOOM II: Hell On Earth*
+**NERVE.WAD**<sup>1</sup> |*DOOM II: No Rest For The Living*
+**PLUTONIA.WAD**          |*Final DOOM: The Plutonia Experiment*
+**TNT.WAD**               |*Final DOOM: TNT – Evilution*
 
 *DOOM RETRO* also supports the countless number of third-party WADs — called PWADs (“Patch WADs”) — made by users of *DOOM* over the past 20 years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM*. (*DOOM RETRO* does not support “BOOM compatible” PWADs, nor PWADs designed to be used with *ZDOOM*. PWADs that say they require a “limit removing” source port will work.) To open this type of PWAD, click on it, and then CTRL-click on the IWAD in the list above that it was designed for. With the two WAD files selected, click the “Open” button.
 
