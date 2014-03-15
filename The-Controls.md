@@ -44,8 +44,9 @@ Ctrl, Left Mouse Button, Right Trigger | Fire
 Space, A Button                        | Use
 
 Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
+
 ---
-<sup>1</sup>Press to clear the last mark, and hold to clear them all.
-<sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.
-<sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.
+<sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
+<sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.<br>
+<sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
 <sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
