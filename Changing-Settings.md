@@ -1,4 +1,3 @@
----
 In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, settings other than those in the options menu are saved in a text file called **default.cfg**. This file is stored in **AppData\Local\DOOM RETRO\** in the current Windows user's personal folder. Here is the default contents of that file:
 ```
 mouse_sensitivity             12
@@ -59,4 +58,3 @@ wadfolder                     ""
 bloodsplats                   true
 translucency                  true
 ```
----
