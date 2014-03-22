@@ -1,4 +1,4 @@
-As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of an “IWAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: using the [launcher](#using-doom-retros-launcher) or the [command-line](#using-the-command-line).
+As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of an “IWAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either using the [launcher](#using-doom-retros-launcher) or the [command-line](#using-the-command-line).
 <br>
 <br>
 #### Using DOOM RETRO’s Launcher
@@ -13,14 +13,14 @@ IWAD File                 |Game
 **plutonia.wad**          |*Final DOOM: The Plutonia Experiment*
 **tnt.wad**               |*Final DOOM: TNT – Evilution*
 
-*DOOM RETRO* also supports the countless number of third-party WADs — called PWADs (“Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM* <sup>2</sup>. To open this type of PWAD, click on it, and then CTRL-click on the IWAD in the list above that it was designed for. With the 2 WAD files selected, click the “Open” button.
+*DOOM RETRO* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM* <sup>2</sup>. To open this type of PWAD, click on it, and then CTRL-click on the IWAD from the list above that it was designed for. With the 2 WAD files selected, click the “Open” button.
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 <br>
 <br>
 #### Using the Command-line
 
-Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the **doomretro.exe** icon and click “Create shortcut”. A new file called **doomretro.exe – Shortcut.lnk** will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the **–iwad** command-line parameter followed by the full path of your chosen WAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the **doomretro.exe** icon and then click “Create shortcut”. A new file called **doomretro.exe – Shortcut.lnk** will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the **–iwad** command-line parameter followed by the full path of your chosen IWAD file. For example:
 ```
 doomretro.exe –iwad C:\DOOM\doom.wad
 ```
