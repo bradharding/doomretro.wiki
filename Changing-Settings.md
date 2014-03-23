@@ -1,26 +1,9 @@
-In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, settings other than those in the options menu are saved in a text file called **default.cfg**. This file is stored in **AppData\Local\DOOM RETRO** in the current Windows user's personal folder. Here is the default contents of that file:
+In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, settings other than those in the options menu are saved in a text file called **default.cfg**. This file is stored in **AppData\Local\DOOM RETRO** in the current Windows user's personal folder.
+
+#### Configuring your Gamepad
+
+Your gamepad may be configured to your liking by editing the relevant lines in the **default.cfg** file. Here are the default gamepad settings:
 ```
-mouse_sensitivity             12
-mouse_acceleration            2.0
-mouse_threshold               10
-sfx_volume                    15
-music_volume                  15
-show_messages                 false
-key_right                     right
-key_left                      left
-key_up                        up
-key_up2                       'w'
-key_down                      down
-key_down2                     's'
-key_strafeleft                'a'
-key_straferight               'd'
-key_fire                      ctrl
-key_use                       space
-key_strafe                    alt
-key_speed                     shift
-key_prevweapon                none
-key_nextweapon                none
-mouse_fire                    left
 gamepad_automap               back
 gamepad_fire                  righttrigger
 gamepad_menu                  start
@@ -37,24 +20,5 @@ gamepad_weapon6               none
 gamepad_weapon7               none
 gamepad_lefthanded            false
 gamepad_vibrate               true
-screenblocks                  10
-usegamma                      2
-grid                          false
-rotate                        false
-episode                       0
-expansion                     0
-skilllevel                    2
-savegame                      0
-windowposition                ""
-windowwidth                   640
-windowheight                  480
-fullscreen                    true
-screenwidth                   desktop
-screenheight                  desktop
-widescreen                    false
-widescreenhud                 true
-videodriver                   "windib"
-wadfolder                     ""
-bloodsplats                   1024
-translucency                  true
 ```
+Other than the last 2 settings which require values of **true** or **false**, replace the values as necessary with one of these gamepad buttons: **dpadup**, **dpaddown**, **dpadleft**, **dpadright**, **start**, **back**, **leftthumb**, **rightthumb**, **leftshoulder**, **rightshoulder**, **lefttrigger**,  **righttrigger**, **a**, **b**, **x** or **y**.
