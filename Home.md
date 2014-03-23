@@ -3,8 +3,12 @@
 ## Contents
 1. [Introduction](https://github.com/bradharding/doomretro/wiki/Introduction)
 2. [License](https://github.com/bradharding/doomretro/wiki/License)
-2. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)
-3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
-4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
-5. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)
-6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
+3. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)
+3.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)
+3.2. [Using the Command-line](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-command-line)
+4. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
+5. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
+6. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)<br>
+6.1. [Configuring the Keyboard](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-keyboard)<br>
+6.2. [Configuring your Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-your-gamepad)
+7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
