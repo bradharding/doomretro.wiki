@@ -8,5 +8,3 @@
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
 5. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)
 6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-
----
