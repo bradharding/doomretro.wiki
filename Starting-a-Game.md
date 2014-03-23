@@ -1,7 +1,7 @@
 As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual level data. To start a game in *DOOM RETRO*, this level data (in the form of an “IWAD file”) first needs to be acquired by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: either using the [launcher](#using-doom-retros-launcher) or the [command-line](#using-the-command-line).
 <br>
 <br>
-#### Using DOOM RETRO’s Launcher
+#### Using the WAD Launcher
 The easiest way is to just double-click on the **doomretro.exe** icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
 IWAD File                 |Game
