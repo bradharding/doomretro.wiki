@@ -20,6 +20,7 @@ key_speed                     shift
 key_prevweapon                none
 key_nextweapon                none
 ```
+Replace the values as necessary with any character surrounded by single quotes, or the name of a key (such as **up**, **ctrl** or **space**).
 <br>
 <br>
 #### Configuring your Gamepad
