@@ -55,6 +55,6 @@ widescreen                    false
 widescreenhud                 true
 videodriver                   "windib"
 wadfolder                     ""
-bloodsplats                   true
+bloodsplats                   1024
 translucency                  true
 ```
