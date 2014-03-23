@@ -3,8 +3,8 @@
 ## Contents
 1. [Introduction](https://github.com/bradharding/doomretro/wiki/Introduction)
 2. [License](https://github.com/bradharding/doomretro/wiki/License)
-3. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)
-3.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)
+3. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)<br>
+3.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)<br>
 3.2. [Using the Command-line](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-command-line)
 4. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
 5. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)
