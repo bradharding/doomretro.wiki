@@ -31,4 +31,4 @@ doomretro.exe –iwad C:\DOOM2\doom2.wad –file sid.wad
 <br>
 ---
 <sup>1</sup>**nerve.wad** is actually a PWAD. It requires **doom2.wad** to be present in the same folder.<br>
-<sup>2</sup>*DOOM RETRO* doesn’t support “BOOM compatible” PWADs, nor PWADs designed to be used with *ZDOOM*. PWADs that say they require a “limit raising” or “limit removing” source port will work however.
+<sup>2</sup>*DOOM RETRO* doesn’t support “*BOOM* compatible” PWADs, nor PWADs designed to be used with *ZDOOM*. PWADs that say they require a “limit raising” or “limit removing” source port will work however.
