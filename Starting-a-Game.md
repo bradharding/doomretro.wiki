@@ -2,7 +2,8 @@ As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual lev
 <br>
 <br>
 #### Using the WAD Launcher
-The easiest way is to just double-click on the **doomretro.exe** icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
+![](http://1.bp.blogspot.com/-coMPaWx-dG0/UwLLWSuL7dI/AAAAAAAAEm0/0MyxepKmLyg/s1600/wads.png)<br>
+The easiest way to start a game in *DOOM RETRO* is to just double-click on the **doomretro.exe** icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
 IWAD File                 |Game
 --------------------------|-----------------------------------------
