@@ -44,7 +44,8 @@ Ctrl, Left Mouse Button, Right Trigger | Fire
 Space, A Button                        | Use
 
 Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
-
+<br>
+<br>
 ---
 <sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
 <sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.<br>
