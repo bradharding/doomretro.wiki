@@ -1,3 +1,4 @@
+<br>
 You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. *DOOM RETRO* supports modern XInput and DirectInput gamepads.
 
 Here’s a list of the default controls:
