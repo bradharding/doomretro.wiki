@@ -1,24 +1,24 @@
-In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings, and are instead saved in a text file called **default.cfg**. This file is stored in **AppData\Local\DOOM RETRO** in the current Windows user's personal folder.
+In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings, and are instead saved in a text file called **default.cfg**. This file is stored in the same folder as **doomretro.exe**.
 <br>
 <br>
 #### Configuring the Keyboard
 
 Many keyboard controls may be changed by editing the relevant lines in the **default.cfg** file. Here are the default keyboard settings:
 ```
-key_right                     right
-key_left                      left
-key_up                        up
-key_up2                       'w'
 key_down                      down
 key_down2                     's'
+key_fire                      ctrl
+key_left                      left
+key_nextweapon                none
+key_prevweapon                none
+key_right                     right
+key_speed                     shift
+key_strafe                    alt
 key_strafeleft                'a'
 key_straferight               'd'
-key_fire                      ctrl
+key_up                        up
+key_up2                       'w'
 key_use                       space
-key_strafe                    alt
-key_speed                     shift
-key_prevweapon                none
-key_nextweapon                none
 ```
 Replace the values as necessary with any character surrounded by single quotes, or the name of a key (such as **up**, **ctrl** or **space**).
 <br>
