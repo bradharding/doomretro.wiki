@@ -1,5 +1,5 @@
 <br>
-You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of the controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
+You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of the controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
 <br>
 <br>
 #### Using the Keyboard
