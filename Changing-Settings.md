@@ -44,4 +44,4 @@ gamepad_weapon7               none
 gamepad_lefthanded            false
 gamepad_vibrate               true
 ```
-Other than the last 2 settings which require values of **true** or **false**, replace the values as necessary with one of these gamepad buttons: **dpadup**, **dpaddown**, **dpadleft**, **dpadright**, **start**, **back**, **leftthumb**, **rightthumb**, **leftshoulder**, **rightshoulder**, **lefttrigger**,  **righttrigger**, **a**, **b**, **x** or **y**.
+Other than the last 2 settings (which require values of **true** or **false**), replace the values as necessary with one of these gamepad buttons: **dpadup**, **dpaddown**, **dpadleft**, **dpadright**, **start**, **back**, **leftthumb**, **rightthumb**, **leftshoulder**, **rightshoulder**, **lefttrigger**,  **righttrigger**, **a**, **b**, **x** or **y**.
