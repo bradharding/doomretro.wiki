@@ -23,9 +23,9 @@ key_use                       space
 Replace the values as necessary with any character surrounded by single quotes, or the name of a key (such as **up**, **ctrl** or **space**).
 <br>
 <br>
-#### Configuring your Gamepad
+#### Configuring a Gamepad
 
-Your gamepad may be configured to your liking by editing the relevant lines in the **default.cfg** file. Here are the default gamepad settings:
+A gamepad may be configured to your liking by editing the relevant lines in the **default.cfg** file. Here are the default gamepad settings:
 ```
 gamepad_automap               back
 gamepad_fire                  righttrigger
