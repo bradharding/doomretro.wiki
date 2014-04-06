@@ -1,13 +1,13 @@
 <br>
-You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. *DOOM RETRO* supports modern XInput and DirectInput gamepads.
+You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad.
 
-Here’s a list of the default controls:
+Here’s a list of the default keyboard controls:
 
 Control                                | Action
 -------------------------------------- | ---------------------
 PAUSE                                  | Pause
-ESC, START                             | Menu
-TAB, BACK                              | Automap
+ESC                                    | Menu
+TAB                                    | Automap
 PRINTSCREEN                            | Screenshot
 F1                                     | Help
 F2                                     | Save Game
@@ -18,9 +18,9 @@ F7                                     | End Game
 F8                                     | Messages
 F9                                     | Quickload
 F10                                    | Quit Game
-F11, Shift + F11                       | Gamma Correction
+F11 and SHIFT + F11                    | Gamma Correction
 +/-                                    | Screen Size
-+/-, Right/Left Shoulder               | Zoom In/Out (Automap)
++/-                                    | Zoom In/Out (Automap)
 F                                      | Follow Mode (Automap)
 R                                      | Rotate Mode (Automap)
 G                                      | Grid (Automap)
@@ -34,15 +34,37 @@ C                                      | Clear Marks<sup>1</sup> (Automap)
 5                                      | Rocket Launcher
 6                                      | Plasma Rifle<sup>4</sup>
 7                                      | BFG 9000<sup>4</sup>
-Mousewheel Up/Down, Y/B Button         | Previous/Next Weapon
-Up Arrow, W, Left Thumbstick           | Forward
-Down Arrow, S, Left Thumbstick         | Back
-Left Arrow, A, Right Thumbstick        | Turn Left
-Right Arrow, D, Right Thumbstick       | Turn Right
-Shift + Arrow, Capslock, Left Trigger  | Run
-Alt + Arrow, Left Thumbstick           | Strafe
-Ctrl, Left Mouse Button, Right Trigger | Fire
-Space, A Button                        | Use
+UP ARROW                               | Forward
+DOWN ARROW                             | Back
+LEFT ARROW and A                       | Turn Left
+RIGHT ARROW and D                      | Turn Right
+SHIFT + ARROW and CAPSLOCK             | Run
+ALT + ARROW                            | Strafe
+CTRL                                   | Fire
+SPACE                                  | Use
+
+Turning is handled by moving the mouse left and right, or strafing while holding down the ALT key. There is no forward or back mouse movement. Here’s a list of the default mouse controls:
+
+Control                                | Action
+-------------------------------------- | ---------------------
+MOUSEWHEEL UP/DOWN                     | Previous/Next Weapon
+LEFT MOUSE BUTTON                      | Fire
+
+*DOOM RETRO* supports modern XInput and DirectInput gamepads such as the [Microsoft XBOX 360 Controller](http://www.xbox.com/en-US/Xbox360/Accessories/Controllers/xbox360controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
+
+Here’s a list of the default gamepad controls:
+
+Control                                | Action
+-------------------------------------- | ---------------------
+START BUTTON                           | Menu
+BACK BUTTON                            | Automap
+RIGHT/LEFT SHOULDER BUTTONS            | Zoom In/Out (Automap)
+Y/B BUTTONS                            | Previous/Next Weapon
+LEFT THUMBSTICK                        | Forward/Back, Strafe Left/Right
+RIGHT THUMBSTICK                       | Turn Left/Right
+LEFT TRIGGER                           | Run
+RIGHT TRIGGER                          | Fire
+A BUTTON                               | Use
 
 Many of these controls can be [configured](https://github.com/bradharding/doomretro/wiki/Changing-DOOM-RETRO's-Settings) by editing *DOOM RETRO’s* **default.cfg** file.
 <br>
