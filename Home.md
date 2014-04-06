@@ -9,9 +9,9 @@
 4. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
 5. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)<br>
 5.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
-5.2. [Using the Mouse](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-mouse)<br>
-5.3. [Using the Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-gamepad)
+5.2. [Using a Mouse](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-mouse)<br>
+5.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)
 6. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)<br>
 6.1. [Configuring the Keyboard](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-keyboard)<br>
-6.2. [Configuring the Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-gamepad)
+6.2. [Configuring a Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-a-gamepad)
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
