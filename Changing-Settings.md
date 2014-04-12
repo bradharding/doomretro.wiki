@@ -1,4 +1,4 @@
-In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings, and are instead saved in a text file called **default.cfg**. This file is stored in the same folder as **doomretro.exe**.
+In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. Those settings are instead saved in a text file called **default.cfg**. This file is stored in the same folder as **doomretro.exe**.
 <br>
 <br>
 #### Configuring the Keyboard
