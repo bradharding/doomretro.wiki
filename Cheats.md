@@ -1,18 +1,18 @@
 Cheat          | Effect
----------------|----------------------------------------
-**IDBEHOLDA**  | Toggle computer map power-up on/off.
-**IDBEHOLDL**  | Toggle light amplification visor power-up on/off.
-**IDBEHOLDI**  | Toggle partial invisibility power-up on/off.
-**IDBEHOLDR**  | Toggle radiation shielding suit power-up on/off.
-**IDBEHOLDS**  | Toggle berserk power-up on/off.
-**IDBEHOLDV**  | Toggle invulnerability power-up on/off.
-**IDCHOPPERS** | Give chainsaw and invulnerability power-up.
-**IDCLEVxy**   | Change to ExMy/MAPxy.
-**IDCLIP**     | Toggle no clipping mode on/off.
-**IDDT**       | Toggle between full automap, full automap with things and normal automap.
-**IDDQD**      | Toggle degreelessness mode on/off.
-**IDFA**       | Give all weapons, full ammo and full armor.
-**IDKFA**      | Give all weapons, full ammo, full armor and all keys for the current map.
+---------------|---------------------------------------------------------------------------
+**IDBEHOLDA**  | Toggle the computer area map power-up on or off.
+**IDBEHOLDL**  | Toggle the light amplification visor power-up on or off.
+**IDBEHOLDI**  | Toggle the partial invisibility power-up on or off.
+**IDBEHOLDR**  | Toggle the radiation shielding suit power-up on or off.
+**IDBEHOLDS**  | Toggle the berserk power-up on or off.
+**IDBEHOLDV**  | Toggle the invulnerability power-up on or off.
+**IDCHOPPERS** | Receive a chainsaw and an invulnerability power-up.
+**IDCLEVxy**   | Change map to ExMy/MAPxy.
+**IDCLIP**     | Toggle no clipping mode on or off.
+**IDDT**       | Toggle between a full automap, a full automap with things, and the normal automap.
+**IDDQD**      | Toggle degreelessness mode on or off. If entered while the player is dead, the player is resurrected.
+**IDFA**       | Receive all weapons, full ammo and full armor.
+**IDKFA**      | Receive all weapons, full ammo, full armor and all keys for the current map.
 **IDMUSxy**    | Change music to the music played on ExMy/MAPxy.
-**IDPOS**      | Toggle display of player’s position in map.
+**IDPOS**      | Toggle the display of player’s position in the map.
 **IDSPISPOPD** | Toggle no clipping mode on/off.
