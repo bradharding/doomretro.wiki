@@ -1,9 +1,9 @@
-In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. Those settings are instead saved in a text file called **default.cfg**. This file is stored in the same folder as **doomretro.exe**.
+In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. Those settings are instead saved in a text file called **doomretro.cfg**. This file is stored in the same folder as **doomretro.exe**.
 <br>
 <br>
 #### Configuring the Keyboard
 
-Many keyboard controls may be changed by editing the relevant lines in the **default.cfg** file. Here are the default keyboard settings:
+Many keyboard controls may be changed by editing the relevant lines in the **doomretro.cfg** file. Here are the default keyboard settings:
 ```
 key_down                      down
 key_down2                     's'
@@ -25,7 +25,7 @@ Replace the values as necessary with any character surrounded by single quotes, 
 <br>
 #### Configuring a Gamepad
 
-A gamepad may be configured to your liking by editing the relevant lines in the **default.cfg** file. Here are the default gamepad settings:
+A gamepad may be configured to your liking by editing the relevant lines in the **doomretro.cfg** file. Here are the default gamepad settings:
 ```
 gamepad_automap               back
 gamepad_fire                  righttrigger
