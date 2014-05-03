@@ -1,4 +1,4 @@
-*DOOM RETRO* is a classic, refined *DOOM* source port for Windows PC. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*DOOM RETRO* is the classic, refined *DOOM* source port for Windows PC. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
 #### Features
 
