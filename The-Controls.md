@@ -6,7 +6,7 @@ You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of
 Here’s a list of the default keyboard controls:
 
 Control                                | Action
--------------------------------------- | ---------------------
+-------------------------------------- | -------------------------------------
 PAUSE                                  | Pause
 ESC                                    | Menu
 TAB                                    | Automap
@@ -15,19 +15,20 @@ F1                                     | Help
 F2                                     | Save Game
 F3                                     | Load Game
 F4                                     | Sound Volume
+F5                                     | Graphic Detail
 F6                                     | Quicksave
 F7                                     | End Game
 F8                                     | Messages
 F9                                     | Quickload
 F10                                    | Quit Game
-F11 and SHIFT + F11                    | Gamma Correction
+F11 and SHIFT + F11                    | Gamma Correction Level
 +/-                                    | Screen Size
 +/-                                    | Zoom In/Out (Automap)
 F                                      | Follow Mode (Automap)
 R                                      | Rotate Mode (Automap)
 G                                      | Grid (Automap)
 M                                      | Mark Spot (Automap)
-C                                      | Clear Marks<sup>1</sup> (Automap)
+C                                      | Clear Mark(s)<sup>1</sup> (Automap)
 0                                      | Full Zoom (Automap)
 1                                      | Fist/Chainsaw<sup>2</sup>
 2                                      | Pistol
