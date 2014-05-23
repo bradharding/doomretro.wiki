@@ -33,5 +33,5 @@ doomretro.exe –iwad C:\DOOM2\doom2.wad –file custom.wad
 <br>
 <br>
 ---
-<sup>1</sup>*DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *FreeDOOM*), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
+<sup>1</sup>*DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *FreeDOOM* ), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
 <sup>2</sup>**nerve.wad** is actually a PWAD, but *DOOM RETRO* will treat it as an IWAD. It does require **doom2.wad** to be present in the same folder.
