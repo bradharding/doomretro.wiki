@@ -45,3 +45,8 @@ gamepad_lefthanded            false
 gamepad_vibrate               true
 ```
 Other than the last 2 settings (which require values of **true** or **false**), replace the values as necessary with one of these gamepad buttons: **dpadup**, **dpaddown**, **dpadleft**, **dpadright**, **start**, **back**, **leftthumb**, **rightthumb**, **leftshoulder**, **rightshoulder**, **lefttrigger**,  **righttrigger**, **a**, **b**, **x** or **y**.
+<br>
+<br>
+#### Configuring the Display
+
+By default *DOOM RETRO* uses the desktop’s screen resolution. If you experience performance issues while playing, you may benefit by changing the settings **screenwidth** and **screenheight** from their default values (both **desktop**) to indicate a lower screen resolution, such as **1280** and **800**.
