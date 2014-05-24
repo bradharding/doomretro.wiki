@@ -10,6 +10,7 @@
 5.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)
 6. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)<br>
 6.1. [Configuring the Keyboard](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-keyboard)<br>
-6.2. [Configuring a Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-a-gamepad)
+6.2. [Configuring a Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-a-gamepad)<br>
+6.3. [Configuring the Display](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-display)
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
 8. [Support](https://github.com/bradharding/doomretro/wiki/Support)
