@@ -15,3 +15,4 @@
 6.1. [Configuring the Keyboard](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-the-keyboard)<br>
 6.2. [Configuring a Gamepad](https://github.com/bradharding/doomretro/wiki/Changing-Settings#configuring-a-gamepad)
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
+8. [Support](https://github.com/bradharding/doomretro/wiki/Support)
