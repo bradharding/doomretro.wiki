@@ -1,22 +1,23 @@
-*DOOM RETRO* is the classic, refined *DOOM* source port for Windows PC. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*“DOOM RETRO is the classic, refined DOOM source port for Windows PC. It represents what I want DOOM to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic DOOM experience we all hold dear.”*<br>&nbsp;&nbsp;&nbsp;&nbsp;Brad Harding<br>&nbsp;&nbsp;&nbsp;&nbsp;Tuesday, December 10, 2013
 
 #### Features
 
 - [x] A convenient WAD launcher.
 - [x] 640×400 resolution, which is twice the resolution of the original *DOOM*, and accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A widescreen mode with heads up display.
-- [x] Windowed and fullscreen modes, switchable at any time using ALT+ENTER.
+- [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd>+<kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, and Hell Knights and Barons of Hell have green blood.
-- [x] Per-pixel fullbright wall textures.
+- [x] Brightmaps.
 - [x] Randomly mirrored corpses.
+- [x] Corpses react to splash damage, and smear blood as they slide along.
 - [x] 4 darker gamma correction levels to accommodate for today’s brighter LCD screens.
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
 - [x] A majority of “bugs” from the original *DOOM* have been fixed (see http://doomwiki.org/wiki/Engine_bug).
-- [x] Better keyboard support (W/A/S/D keys set by default, use CAPSLOCK to always run, and the WINDOWS key is disabled).
-- [x] Better gamepad support (configurable, vibration for Xbox 360 controllers, can be connected/disconnected mid game).
+- [x] Better keyboard support (<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys set by default, use <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
+- [x] Better gamepad support (configurable, haptic feedback for *Xbox 360* controllers when the player is injured or fires a weapon, can be connected/disconnected mid game).
 - [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use mousewheel to change weapons).
 - [x] Several hundred level-specific fixes (missing or wrong textures, stuck monsters, etc).
 - [x] Updated help screens.
