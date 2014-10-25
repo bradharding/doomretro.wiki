@@ -1,7 +1,6 @@
 In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. These settings are instead saved in a text file called `doomretro.cfg`. This file can be found in the same folder as `doomretro.exe`.
 <br>
 <br>
-#### doomretro.cfg
 Setting              |Default                               |Description
 ---------------------|--------------------------------------|--------------------------------------------------
 `alwaysrun`          |`false`                               |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
