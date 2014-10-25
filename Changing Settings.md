@@ -4,15 +4,15 @@ In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consisten
 #### doomretro.cfg
 Setting               | Default                             | Description
 ----------------------|-------------------------------------|--------------------------------------------------
-`alwaysrun`           | `false`                             |
-`bloodsplats`         | `unlimited`                         |
-`brightmaps`          | `true`                              |
-`corpses`             | `mirror|slide|smearblood|moreblood` |
-`dclick_use`          | `false`                             |
-`episode`             | `"Knee-Deep in the Dead"`           |
-`expansion`           | `"Hell on Earth"`                   |
-`footclip`            | `true`                              |
-`fullscreen`          | `true`                              |
+`alwaysrun`           | `false`                             |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
+`bloodsplats`         | `unlimited`                         |The number of blood splats that can appear in a map.
+`brightmaps`          | `true`                              |Toggles the “brightmaps” feature on/off, where parts of wall textures are fullbright regardless of adjacent lighting.
+`corpses`             | `mirror|slide|smearblood|moreblood` |Any combination of the following flags separated by a pipe: `mirror` = Corpses are randomly mirrored. `slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground. `smearblood` = Corpses smear blood splats as they slide along the ground. `moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
+`dclick_use`          | `false`                             |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use.
+`episode`             | `"Knee-Deep in the Dead"`           |The last episode to selected in the menu.
+`expansion`           | `"Hell on Earth"`                   |The last expansion to selected in the menu.
+`footclip`            | `true`                              |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
+`fullscreen`          | `true`                              |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`     | `back`                              |
 `gamepad_fire`        | `righttrigger`                      |
 `gamepad_lefthanded`  | `false`                             |
