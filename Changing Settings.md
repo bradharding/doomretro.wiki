@@ -19,7 +19,7 @@ Setting               | Description
 `gamepad_menu`        |The button on a gamepad to toggle the menu. It is `start` by default.
 `gamepad_prevweapon`  |The button on a gamepad to select the previous weapon. It is `Y` by default.
 `gamepad_nextweapon`  |The button on a gamepad to select the next weapon. It is `B` by default.
-`gamepad_sensitivity` |The sensitivity of the gamepad’s right thumbstick when turning. A value between `0` (which disables the gamepad completely) between 0 and 128, it is 16 by default. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
+`gamepad_sensitivity` |The sensitivity of the gamepad’s right thumbstick when turning. A value between `0` (which disables movement with the gamepad completely) and `128`, it is `16` by default. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
 `gamepad_speed`       |The button on a gamepad to hold down when moving forward to run. It is `lefttrigger` by default.
 `gamepad_use`         |The button on a gamepad to use. It is `A` by default.
 `gamepad_vibrate`     |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon. It is `true` by default.
@@ -36,35 +36,35 @@ Setting               | Description
 `homindicator`        |Toggles the HOM (“hall of mirrors”) indicator on/off. It is `false` by default.
 `hud`                 |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
 `iwadfolder`          |The folder where an IWAD file was last opened.
-`key_down`            |
-`key_down2`           |
-`key_fire`            |
-`key_left`            |
-`key_prevweapon`      |
-`key_nextweapon`      |
-`key_right`           |
-`key_speed`           |
-`key_strafe`          |
-`key_strafeleft`      |
-`key_straferight`     |
-`key_up`              |
-`key_up2`             |
-`key_use`             |
-`messages`            |
-`mirrorweapons`       |
-`mouse_acceleration`  |
-`mouse_fire`          |
-`mouse_forward`       |
-`mouse_prevweapon`    |
-`mouse_nextweapon`    |
-`mouse_sensitivity`   |
-`mouse_strafe`        |
-`mouse_threshold`     |
-`mouse_use`           |
-`music_volume`        |
-`novert`              |
-`pixelwidth`          |
-`pixelheight`         |
+`key_down`            |The key to move backward. It is `down` by default.
+`key_down2`           |A second key to move backward. It is `'s'` by default.
+`key_fire`            |The key to fire. It is `ctrl` by default.
+`key_left`            |The key to turn to the left. It is `left` by default.
+`key_prevweapon`      |The key to select the previous weapon. It is `none` by default.
+`key_nextweapon`      |The key to select the next weapon. It is `none` by default.
+`key_right`           |The key to turn to the right. It is `right` by default.
+`key_speed`           |The key to hold down when moving forward to run. It is `shift` by default.
+`key_strafe`          |The key to hold down when turning to strafe instead. It is `alt` by default.
+`key_strafeleft`      |The key to strafe to the left. It is `'a'` by default.
+`key_straferight`     |The key to strafe to the right. It is `'d'` by default.
+`key_up`              |The key to move forward. It is `up` by default.
+`key_up2`             |A second key to move forward. It is `'w'` by default.
+`key_use`             |The key to use. It is `space` by default.
+`messages`            |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it. It is `false` by default.
+`mirrorweapons`       |Toggles weapons dropped by monsters being randomly mirrored on/off. It is `false` by default.
+`mouse_acceleration`  |The amount of mouse acceleration. It is `2.00` by default.
+`mouse_fire`          |The button on a mouse to fire. It is `left` by default.
+`mouse_forward`       |The button on a mouse to move forward. It is `none` by default.
+`mouse_prevweapon`    |The button on a mouse to select the previous weapon. It is `none` by default.
+`mouse_nextweapon`    |The button on a mouse to select the next weapon. It is `none` by default.
+`mouse_sensitivity`   |The sensitivity of the mouse’s movement when turning. A value between `0` (which disables movement with the mouse completely) and `128`, it is `16` by default. Move the “MOUSE SENSITIVITY” slider in the Options menu during a game while not using a gamepad to change it.
+`mouse_strafe`        |The button on a mouse when moving to strafe. It is `none` by default.
+`mouse_threshold`     |The mouse’s threshold. It is `10` by default.
+`mouse_use`           |The button on a mouse to use. It is `none` by default.
+`music_volume`        |The music volume. A value between `0` and `15`, it is `15` by default. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
+`novert`              |Toggles whether vertical movement of the mouse will move the player forward and backward or not. It is `true` by default.
+`pixelwidth`          |The width of the pixels when `graphicdetail` is set to `low`. It is `2` by default.
+`pixelheight`         |The height of the pixels when `graphicdetail` is set to `low`. It is `2` by default.
 `playerbob`           |
 `rotate`              |
 `runcount`            |
