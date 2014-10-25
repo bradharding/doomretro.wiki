@@ -1,5 +1,5 @@
 <br>
-As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual map data. To start a game in *DOOM RETRO*, this map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: by either using the [launcher](#using-doom-retros-launcher) or the [command-line](#using-the-command-line).
+As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual map data. To start a game in *DOOM RETRO*, this map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* separately, such as through [Steam](http://store.steampowered.com/sub/18397/). Once you have a version of *DOOM* installed on your PC, you then need to tell *DOOM RETRO* where this data is. There are 2 ways to go about this: by using either the [launcher](#using-doom-retros-launcher) or the [command-line](#using-the-command-line).
 <br>
 <br>
 #### Using the WAD Launcher
@@ -15,7 +15,9 @@ IWAD File<sup>1</sup>   |Game
 `plutonia.wad`          |*Final DOOM: The Plutonia Experiment*
 `tnt.wad`               |*Final DOOM: TNT – Evilution*
 
-*DOOM RETRO* also supports a countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM* <sup>1</sup>. To open a PWAD, click on it, and then CTRL-click on the IWAD from the list above that it was designed for. With the 2 WAD files selected, click the “Open” button. If a PWAD is selected on its own, *DOOM RETRO* will automatically open the IWAD required.
+*DOOM RETRO* also supports a countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by users of *DOOM* over the past 20+ years. These PWADs need to be “Vanilla compatible”, that is, they need to be able to work using the original *DOOM* <sup>1</sup>. To open a PWAD, click on it, and then CTRL-click on the IWAD from the list above that it was designed for. With the 2 WAD files selected, click the “Open” button.
+
+If a PWAD is selected on its own, *DOOM RETRO* will automatically open the IWAD required if they are in the same folder, or if *DOOM RETRO* has previously been shown where the IWAD is. For example, you want to play a PWAD file named `btsx_e1.wad`. It is in a folder called `pwads`, but the IWAD that `btsx_e1.wad` requires, `doom2.wad`, is in another folder called `iwads`. First you must navigate to the `iwads` folder and open `doom2.wad`. Now that *DOOM RETRO* knows where that IWAD is, you may then restart *DOOM RETRO*, navigate to the `pwads` folder and open `btsx_e1.wad`.
 
 The next time *DOOM RETRO* is opened, the folder that you navigated to before will open again.
 <br>
