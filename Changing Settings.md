@@ -1,52 +1,88 @@
-In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. Those settings are instead saved in a text file called `doomretro.cfg`. This file can be found in the same folder as `doomretro.exe`.
+In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consistent with the original version of *DOOM*, *DOOM RETRO* does not contain any additional menus by which to change settings. These settings are instead saved in a text file called `doomretro.cfg`. This file can be found in the same folder as `doomretro.exe`.
 <br>
 <br>
-#### Configuring the Keyboard
-
-Many keyboard controls may be changed by editing the relevant lines in the `doomretro.cfg` file. Here are the default keyboard settings:
-```
-key_down                      down
-key_down2                     's'
-key_fire                      ctrl
-key_left                      left
-key_nextweapon                none
-key_prevweapon                none
-key_right                     right
-key_speed                     shift
-key_strafe                    alt
-key_strafeleft                'a'
-key_straferight               'd'
-key_up                        up
-key_up2                       'w'
-key_use                       space
-```
-Replace the values as necessary with any character surrounded by single quotes, or the name of a key (such as `up`, `ctrl` or `space`).
-<br>
-<br>
-#### Configuring a Gamepad
-
-A gamepad may be configured to your liking by editing the relevant lines in the `doomretro.cfg` file. Here are the default gamepad settings:
-```
-gamepad_automap               back
-gamepad_fire                  righttrigger
-gamepad_menu                  start
-gamepad_nextweapon            B
-gamepad_prevweapon            Y
-gamepad_speed                 lefttrigger
-gamepad_use                   A
-gamepad_weapon1               none
-gamepad_weapon2               none
-gamepad_weapon3               none
-gamepad_weapon4               none
-gamepad_weapon5               none
-gamepad_weapon6               none
-gamepad_weapon7               none
-gamepad_lefthanded            false
-gamepad_vibrate               true
-```
-Other than the last two settings (which require values of `true` or `false`), replace the values as necessary with one of these gamepad buttons: `dpadup`, `dpaddown`, `dpadleft`, `dpadright`, `start`, `back`, `leftthumb`, `rightthumb`, `leftshoulder`, `rightshoulder`, `lefttrigger`,  `righttrigger`, `A`, `B`, `X` or `Y`.
-<br>
-<br>
-#### Configuring the Display
-
-By default *DOOM RETRO* uses the desktop’s screen resolution. If you experience performance issues while playing, you may benefit by changing the settings `screenwidth` and `screenheight` from their default values (both `desktop`) to values indicating a lower screen resolution, such as `1280` and `800`.
+#### doomretro.cfg
+Setting               | Default                             | Description
+----------------------|-------------------------------------|--------------------------------------------------
+`alwaysrun`           | `false`                             |
+`bloodsplats`         | `unlimited`                         |
+`brightmaps`          | `true`                              |
+`corpses`             | `mirror|slide|smearblood|moreblood` |
+`dclick_use`          | `false`                             |
+`episode`             | `"Knee-Deep in the Dead"`           |
+`expansion`           | `"Hell on Earth"`                   |
+`footclip`            | `true`                              |
+`fullscreen`          | `true`                              |
+`gamepad_automap`     | `back`                              |
+`gamepad_fire`        | `righttrigger`                      |
+`gamepad_lefthanded`  | `false`                             |
+`gamepad_menu`        | `start`                             |
+`gamepad_prevweapon`  | `Y`                                 |
+`gamepad_nextweapon`  | `B`                                 |
+`gamepad_sensitivity` | `16`                                |
+`gamepad_speed`       | `lefttrigger`                       |
+`gamepad_use`         | `A`                                 |
+`gamepad_vibrate`     | `true`                              |
+`gamepad_weapon1`     | `none`                              |
+`gamepad_weapon2`     | `none`                              |
+`gamepad_weapon3`     | `none`                              |
+`gamepad_weapon4`     | `none`                              |
+`gamepad_weapon5`     | `none`                              |
+`gamepad_weapon6`     | `none`                              |
+`gamepad_weapon7`     | `none`                              |
+`gamma`               | `0.75`                              |
+`graphicdetail`       | `high`                              |
+`grid`                | `false`                             |
+`homindicator`        | `false`                             |
+`hud`                 | `true`                              |
+`iwadfolder`          | `"."`                               |
+`key_down`            | `down`                              |
+`key_down2`           | `'s'`                               |
+`key_fire`            | `ctrl`                              |
+`key_left`            | `left`                              |
+`key_prevweapon`      | `none`                              |
+`key_nextweapon`      | `none`                              |
+`key_right`           | `right`                             |
+`key_speed`           | `shift`                             |
+`key_strafe`          | `alt`                               |
+`key_strafeleft`      | `'a'`                               |
+`key_straferight`     | `'d'`                               |
+`key_up`              | `up`                                |
+`key_up2`             | `'w'`                               |
+`key_use`             | `space`                             |
+`messages`            | `false`                             |
+`mirrorweapons`       | `false`                             |
+`mouse_acceleration`  | `2.00`                              |
+`mouse_fire`          | `left`                              |
+`mouse_forward`       | `none`                              |
+`mouse_prevweapon`    | `wheelup`                           |
+`mouse_nextweapon`    | `wheeldown`                         |
+`mouse_sensitivity`   | `16`                                |
+`mouse_strafe`        | `none`                              |
+`mouse_threshold`     | `10`                                |
+`mouse_use`           | `none`                              |
+`music_volume`        | `15`                                |
+`novert`              | `true`                              |
+`pixelwidth`          | `2`                                 |
+`pixelheight`         | `2`                                 |
+`playerbob`           | `75%`                               |
+`rotate`              | `true`                              |
+`runcount`            | `0`                                 |
+`saturation`          | `0.75`                              |
+`savegame`            | `0`                                 |
+`screensize`          | `7`                                 |
+`screenwidth`         | `desktop`                           |
+`screenheight`        | `desktop`                           |
+`sfx_volume`          | `15`                                |
+`shadows`             | `true`                              |
+`skilllevel`          | `"Hurt me plenty."`                 |
+`smoketrails`         | `true`                              |
+`snd_maxslicetime_ms` | `120`                               |
+`timidity_cfg_path`   | `""`                                |
+`translucency`        | `true`                              |
+`version`             | `"1.6"`                             |
+`videodriver`         | `"directx"`                         |
+`widescreen`          | `false`                             |
+`windowposition`      | `""`                                |
+`windowwidth`         | `640`                               |
+`windowheight`        | `480`                               |
