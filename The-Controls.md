@@ -51,7 +51,7 @@ Control                                              | Action
 <br>
 <br>
 #### Using a Mouse
-Turning is handled by moving the mouse left and right, or strafing while holding down the ALT key. There is no forward or back mouse movement. Here’s a list of the default mouse controls:
+Turning is handled by moving the mouse left and right, or strafing while holding down the <kbd>ALT</kbd> key. There is no forward or back mouse movement. Here’s a list of the default mouse controls:
 
 Control                                | Action
 -------------------------------------- | ---------------------
