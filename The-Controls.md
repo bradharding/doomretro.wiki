@@ -62,19 +62,7 @@ LEFT MOUSE BUTTON                      | Fire
 #### Using a Gamepad
 *DOOM RETRO* supports modern XInput and DirectInput gamepads such as the [Microsoft XBOX 360 Controller](http://www.xbox.com/en-US/Xbox360/Accessories/Controllers/xbox360controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
 
-Here’s a list of the default gamepad controls:
-
-Control                                | Action
--------------------------------------- | ---------------------
-START BUTTON                           | Menu
-BACK BUTTON                            | Automap
-RIGHT/LEFT SHOULDER BUTTONS            | Zoom In/Out (Automap)
-Y/B BUTTONS                            | Previous/Next Weapon
-LEFT THUMBSTICK                        | Forward/Back, Strafe Left/Right
-RIGHT THUMBSTICK                       | Turn Left/Right
-LEFT TRIGGER                           | Run
-RIGHT TRIGGER                          | Fire
-A BUTTON                               | Use
+![](http://1.bp.blogspot.com/-2CTYiGLHzNc/Uie-Th3a6jI/AAAAAAAAD7k/FBVPxpXEU3c/s1600/gamepad.png)
 <br>
 <br>
 ---
