@@ -13,29 +13,29 @@ Setting               | Description
 `expansion`           |The last expansion to selected in the menu.
 `footclip`            |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid. It is `true` by default.
 `fullscreen`          |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
-`gamepad_automap`     |The button to toggle the automap on a gamepad.
-`gamepad_fire`        |
-`gamepad_lefthanded`  |
-`gamepad_menu`        |
-`gamepad_prevweapon`  |
-`gamepad_nextweapon`  |
-`gamepad_sensitivity` |
-`gamepad_speed`       |
-`gamepad_use`         |
-`gamepad_vibrate`     |
-`gamepad_weapon1`     |
-`gamepad_weapon2`     |
-`gamepad_weapon3`     |
-`gamepad_weapon4`     |
-`gamepad_weapon5`     |
-`gamepad_weapon6`     |
-`gamepad_weapon7`     |
-`gamma`               |
-`graphicdetail`       |
-`grid`                |
-`homindicator`        |
-`hud`                 |
-`iwadfolder`          |
+`gamepad_automap`     |The button on a gamepad to toggle the automap. It is `back` by default.
+`gamepad_fire`        |The button on a gamepad to fire on a gamepad. It is `righttrigger` by default.
+`gamepad_lefthanded`  |Swaps the behavior of the gamepad’s left and right thumbsticks. It is `false` by default.
+`gamepad_menu`        |The button on a gamepad to toggle the menu. It is `start` by default.
+`gamepad_prevweapon`  |The button on a gamepad to select the previous weapon. It is `Y` by default.
+`gamepad_nextweapon`  |The button on a gamepad to select the next weapon. It is `B` by default.
+`gamepad_sensitivity` |The sensitivity of the gamepad’s right thumbstick when turning. A value between `0` (which disables the gamepad completely) between 0 and 128, it is 16 by default. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
+`gamepad_speed`       |The button on a gamepad to hold down when moving forward to run. It is `lefttrigger` by default.
+`gamepad_use`         |The button on a gamepad to use. It is `A` by default.
+`gamepad_vibrate`     |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon. It is `true` by default.
+`gamepad_weapon1`     |The button on a gamepad to switch to the fist/chainsaw. It is `none` by default.
+`gamepad_weapon2`     |The button on a gamepad to switch to the pistol. It is `none` by default.
+`gamepad_weapon3`     |The button on a gamepad to switch to the shotgun/super shotgun. It is `none` by default.
+`gamepad_weapon4`     |The button on a gamepad to chaingun to the pistol. It is `none` by default.
+`gamepad_weapon5`     |The button on a gamepad to rocket launcher to the pistol. It is `none` by default.
+`gamepad_weapon6`     |The button on a gamepad to switch to the plasma rifle. It is `none` by default.
+`gamepad_weapon7`     |The button on a gamepad to switch to the BFG 9000. It is `none` by default.
+`gamma`               |The gamma correction level. Press <kbd>F11</kbd> (or <kbd>SHIFT</kbd> + <kbd>F11</kbd>) during a game to change. It is `0.75` by default.
+`graphicdetail`       |The graphic detail level. Toggle the “GRAPHIC DETAIL” option in the Options menu during a game to change it. It is `high` by default.
+`grid`                |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it. it is `false` by default.
+`homindicator`        |Toggles the HOM (“hall of mirrors”) indicator on/off. It is `false` by default.
+`hud`                 |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
+`iwadfolder`          |The folder where an IWAD file was last opened.
 `key_down`            |
 `key_down2`           |
 `key_fire`            |
