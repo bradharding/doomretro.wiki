@@ -30,10 +30,10 @@ doomretro.exe -iwad "C:\DOOM\doom.wad"
 ```
 To load a PWAD as well, use the **–file** command-line parameter, like in the following example:
 ```
-doomretro.exe -iwad "C:\DOOM2\doom2.wad" -file "custom.wad"
+doomretro.exe -iwad "C:\DOOM2\doom2.wad" -file "C:\Downloads\btsx_e1.wad"
 ```
 <br>
 <br>
 ---
-<sup>1</sup>*DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *Freedoom*), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
-<sup>2</sup>`nerve.wad` is actually a PWAD, but *DOOM RETRO* will treat it as an IWAD. It does require `doom2.wad` to be present in the same folder.
+<sup>1</sup>At this stage, *DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *Freedoom*), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
+<sup>2</sup>`nerve.wad` is actually a PWAD, but *DOOM RETRO* will treat it as an IWAD. It does require `doom2.wad` to be present.
