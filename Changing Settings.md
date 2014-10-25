@@ -7,7 +7,7 @@ Setting               | Description
 `alwaysrun`           |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change. It is `false` by default.
 `bloodsplats`         |The number of blood splats that can appear in a map. It is `unlimited` by default.
 `brightmaps`          |Toggles the “brightmaps” feature on/off, where parts of wall textures are fullbright regardless of adjacent lighting. It is `true` by default.
-`corpses`             |Any combination of the following flags separated by a pipe: `mirror` = Corpses are randomly mirrored. `slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground. `smearblood` = Corpses smear blood splats as they slide along the ground. `moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts. All flags are used by default.
+`corpses`             |Any combination of the following flags separated by a pipe:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts. All flags are used by default.
 `dclick_use`          |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use. It is `false` by default.
 `episode`             |The last episode to be selected in the menu.
 `expansion`           |The last expansion to be selected in the menu.
