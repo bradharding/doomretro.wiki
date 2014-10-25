@@ -4,16 +4,16 @@ In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consisten
 #### doomretro.cfg
 Setting               | Description
 ----------------------|--------------------------------------------------
-`alwaysrun`           |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
-`bloodsplats`         |The number of blood splats that can appear in a map.
-`brightmaps`          |Toggles the “brightmaps” feature on/off, where parts of wall textures are fullbright regardless of adjacent lighting.
-`corpses`             |Any combination of the following flags separated by a pipe: `mirror` = Corpses are randomly mirrored. `slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground. `smearblood` = Corpses smear blood splats as they slide along the ground. `moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
-`dclick_use`          |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use.
+`alwaysrun`           |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change. It is `false` by default.
+`bloodsplats`         |The number of blood splats that can appear in a map. It is `unlimited` by default.
+`brightmaps`          |Toggles the “brightmaps” feature on/off, where parts of wall textures are fullbright regardless of adjacent lighting. It is `true` by default.
+`corpses`             |Any combination of the following flags separated by a pipe: `mirror` = Corpses are randomly mirrored. `slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground. `smearblood` = Corpses smear blood splats as they slide along the ground. `moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts. All flags are used by default.
+`dclick_use`          |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use. It is `false` by default.
 `episode`             |The last episode to selected in the menu.
 `expansion`           |The last expansion to selected in the menu.
-`footclip`            |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
+`footclip`            |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid. It is `true` by default.
 `fullscreen`          |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
-`gamepad_automap`     |
+`gamepad_automap`     |The button to toggle the automap on a gamepad.
 `gamepad_fire`        |
 `gamepad_lefthanded`  |
 `gamepad_menu`        |
