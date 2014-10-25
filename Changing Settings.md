@@ -9,8 +9,8 @@ Setting               | Description
 `brightmaps`          |Toggles the “brightmaps” feature on/off, where parts of wall textures are fullbright regardless of adjacent lighting. It is `true` by default.
 `corpses`             |Any combination of the following flags separated by a pipe: `mirror` = Corpses are randomly mirrored. `slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground. `smearblood` = Corpses smear blood splats as they slide along the ground. `moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts. All flags are used by default.
 `dclick_use`          |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use. It is `false` by default.
-`episode`             |The last episode to selected in the menu.
-`expansion`           |The last expansion to selected in the menu.
+`episode`             |The last episode to be selected in the menu.
+`expansion`           |The last expansion to be selected in the menu.
 `footclip`            |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid. It is `true` by default.
 `fullscreen`          |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`     |The button on a gamepad to toggle the automap. It is `back` by default.
@@ -32,7 +32,7 @@ Setting               | Description
 `gamepad_weapon7`     |The button on a gamepad to switch to the BFG 9000. It is `none` by default.
 `gamma`               |The gamma correction level. Press <kbd>F11</kbd> (or <kbd>SHIFT</kbd> + <kbd>F11</kbd>) during a game to change. It is `0.75` by default.
 `graphicdetail`       |The graphic detail level. Toggle the “GRAPHIC DETAIL” option in the Options menu during a game to change it. It is `high` by default.
-`grid`                |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it. it is `false` by default.
+`grid`                |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it. It is `false` by default.
 `homindicator`        |Toggles the HOM (“hall of mirrors”) indicator on/off. It is `false` by default.
 `hud`                 |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
 `iwadfolder`          |The folder where an IWAD file was last opened.
@@ -65,24 +65,24 @@ Setting               | Description
 `novert`              |Toggles whether vertical movement of the mouse will move the player forward and backward or not. It is `true` by default.
 `pixelwidth`          |The width of the pixels when `graphicdetail` is set to `low`. It is `2` by default.
 `pixelheight`         |The height of the pixels when `graphicdetail` is set to `low`. It is `2` by default.
-`playerbob`           |
-`rotate`              |
-`runcount`            |
-`saturation`          |
-`savegame`            |
-`screensize`          |
-`screenwidth`         |
-`screenheight`        |
-`sfx_volume`          |
-`shadows`             |
-`skilllevel`          |
-`smoketrails`         |
-`snd_maxslicetime_ms` |
-`timidity_cfg_path`   |
-`translucency`        |
-`version`             |
-`videodriver`         |
-`widescreen`          |
-`windowposition`      |
-`windowwidth`         |
-`windowheight`        |
+`playerbob`           |The amount of player bob. A value between `0%` and `100%`, it is `75%` by default.
+`rotate`              |Toggles “rotate mode” on/off in the automap. Press the <kbd>R</kbd> key in the automap during a game to change it. It is `true` by default.
+`runcount`            |The number of times _DOOM RETRO_ is run. An introductory message is displayed when it is set to `0`.
+`saturation`          |The amount of color saturation. A value between `0.00` (grayscale) and `1.00` (full color), it is `0.75`.
+`savegame`            |The last savegame slot to be selected in the menu.
+`screensize`          |The size of the screen. A value between `0` and `8`, it is `7` by default. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
+`screenwidth`         |The width of the screen resolution to use when starting _DOOM RETRO_. When set to `desktop` (the default), the desktop’s screen resolution is used.
+`screenheight`        |The height of the screen resolution to use when starting _DOOM RETRO_. When set to `desktop` (the default), the desktop’s screen resolution is used.
+`sfx_volume`          |The SFX volume. A value between `0` and `15`, it is `15` by default. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
+`shadows`             |Toggles the display of shadows underneath most things in a map on/off. It is `true` by default.
+`skilllevel`          |The last skill level to be selected in the menu.
+`smoketrails`         |Toggles the display of smoke trails following the rockets of the player and Cyberdemons.  It is `true` by default.
+`snd_maxslicetime_ms` |The maximum slice time in milliseconds. It is `120` by default.
+`timidity_cfg_path`   |The path of Timidity’s configuration file. It is `""` by default.
+`translucency`        |Toggles the use of translucency. It is `true` by default.
+`version`             |The current version of _DOOM RETRO_.
+`videodriver`         |The video driver. It is `directx` by default. If initialization of video fails using `directx` at startup, the `windib` video driver is tried instead, and vice versa.
+`widescreen`          |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
+`windowposition`      |The position of the window in windowed mode. The default is `""` by default, and the window is centered on the screen.
+`windowwidth`         |The width of the window in windowed mode. It is `640` by default.
+`windowheight`        |The height of the window in windowed mode. It is `480` by default.
