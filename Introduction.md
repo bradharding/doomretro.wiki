@@ -11,10 +11,12 @@
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, and Hell Knights and Barons of Hell have green blood.
+- [x] Dynamic shadows.
+- [x] Objects are partially submerged, and the player’s view lowered, in liquid sectors.
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage, and smear blood as they slide along.
-- [x] 4 darker gamma correction levels to accommodate for today’s brighter LCD screens.
+- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens.
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
 - [x] A majority of “bugs” from the original *DOOM* have been fixed (see http://doomwiki.org/wiki/Engine_bug).
