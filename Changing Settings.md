@@ -2,7 +2,7 @@ In an attempt to keep *DOOM RETRO’s* interface clean and simple, and consisten
 
 Setting              |Default                               |Description
 ---------------------|--------------------------------------|--------------------------------------------------
-`alwaysrun`<sup>1</sup>          |`false`                               |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
+`alwaysrun`<sup>[1](#1)</sup>          |`false`                               |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
 `brightmaps`         |`true`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
 `corpses`            |`mirror |slide |smearblood |moreblood`|Any combination of the following flags separated by a pipe:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
