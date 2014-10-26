@@ -88,5 +88,5 @@ Setting              |Default                               |Description
 <br>
 <br>
 ---
-<a href="#1"></a><sup>1</sup>This setting should not be edited in `doomretro.cfg` as it is a setting for something that can or will be changed during a game.<br>
+<a href="#1"><sup>1</sup></a>This setting should not be edited in `doomretro.cfg` as it is a setting for something that can or will be changed during a game.<br>
 <a href="#2"></a><sup>2</sup>This setting should not be edited in `doomretro.cfg` as it is read-only.
