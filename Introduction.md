@@ -6,7 +6,7 @@
 
 - [x] A convenient WAD launcher.
 - [x] 640×400 resolution, which is twice the resolution of the original *DOOM*, and accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
-- [x] A widescreen mode with heads up display.
+- [x] A widescreen mode with optional heads up display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd>+<kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
@@ -19,6 +19,7 @@
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens.
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
+- [x] Specific support for *Chex Quest* and *Back to Saturn X Episodes 1 and 2*.
 - [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
 - [x] A majority of “bugs” from the original *DOOM* have been fixed (see http://doomwiki.org/wiki/Engine_bug).
 - [x] Better keyboard support (<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys set by default, use <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
