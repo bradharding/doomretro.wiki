@@ -88,5 +88,5 @@ Setting              |Default                               |Description
 <br>
 <br>
 ---
-<sup>1</sup>This setting should not be edited in `doomretro.cfg` as it is a setting for something that can or will be changed during a game.<br>
+<sup>[[1|1]]</sup>This setting should not be edited in `doomretro.cfg` as it is a setting for something that can or will be changed during a game.<br>
 <sup>2</sup>This setting should not be edited in `doomretro.cfg` as it is read-only.
