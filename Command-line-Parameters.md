@@ -16,4 +16,5 @@ Parameter              | Description
 `–PWAD filename`       |Load a PWAD file.
 `–RESPAWN`             |Respawn monsters.
 `–SKILL skilllevel`    |Autostart a game on a specific skill level.
+`–TURBO speed`         |Increase speed of player.
 `–WARP map`            |Autostart a game on a specific map.
