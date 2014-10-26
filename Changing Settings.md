@@ -59,7 +59,7 @@ Setting              |Default                               |Description
 `mouse_strafe`       |`none`                                |The button on a mouse when moving to strafe.
 `mouse_threshold`    |`10`                                  |The mouse’s threshold.
 `mouse_use`          |`none`                                |The button on a mouse to use.
-`music_volume`<sup>1</sup>       |`15`                                  |The music volume. It is a value between `0` and `15`, it is `15` by default. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
+`music_volume`<sup>1</sup>       |`15`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
 `novert`             |`true`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
 `pixelwidth`         |`2`                                   |The width of the pixels when `graphicdetail` is set to `low`.
 `pixelheight`        |`2`                                   |The height of the pixels when `graphicdetail` is set to `low`.
@@ -69,8 +69,8 @@ Setting              |Default                               |Description
 `saturation`         |`0.75`                                |The amount of color saturation. It is value between `0.00` (grayscale) and `1.00` (full color).
 `savegame`           |`0`                                   |The last savegame slot to be selected in the menu.
 `screensize`<sup>1</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
-`screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default of `desktop`, the desktop’s screen resolution is used.
-`screenheight`       |`desktop`                             |The height of the screen resolution to use when starting _DOOM RETRO_. When set to the default of `desktop`, the desktop’s screen resolution is used.
+`screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
+`screenheight`       |`desktop`                             |The height of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
 `sfx_volume`<sup>1</sup>         |`15`                                  |The SFX volume. It is a value between `0` and `15`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
 `shadows`            |`true`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel`<sup>1</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
@@ -81,7 +81,7 @@ Setting              |Default                               |Description
 `version`<sup>2</sup>            |`"1.6"`                               |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If initialization of video fails using `directx` at startup, the `windib` video driver is tried instead, and vice versa.
 `widescreen`<sup>1</sup>         |`false`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
-`windowposition`<sup>1</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default of `""`, the window is centered on the screen.
+`windowposition`<sup>1</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
 `windowwidth`<sup>1</sup>        |`640`                                 |The width of the window in windowed mode.
 `windowheight`<sup>1</sup>       |`480`                                 |The height of the window in windowed mode.
 
