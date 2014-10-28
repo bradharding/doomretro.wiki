@@ -57,7 +57,7 @@ Setting              |Default                               |Description
 `mouse_nextweapon`   |`wheeldown`                           |The button on a mouse to select the next weapon.
 `mouse_sensitivity` <sup>[1](#1)</sup>  |`16`                                  |The sensitivity of the mouse’s movement when turning. It is a value between `0` (which disables movement with the mouse completely) and `128`. Move the “MOUSE SENSITIVITY” slider in the Options menu during a game while not using a gamepad to change it.
 `mouse_strafe`       |`none`                                |The button on a mouse when moving to strafe.
-`mouse_threshold`    |`10`                                  |The mouse’s threshold.
+`mouse_threshold`    |`10`                                  |The mouse’s acceleration threshold.
 `mouse_use`          |`none`                                |The button on a mouse to use.
 `music_volume` <sup>[1](#1)</sup>       |`15`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
 `novert`             |`true`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
