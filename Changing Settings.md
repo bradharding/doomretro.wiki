@@ -17,7 +17,7 @@ Setting              |Default                               |Description
 `gamepad_menu`       |`start`                               |The button on a gamepad to toggle the menu.
 `gamepad_prevweapon` |`Y`                                   |The button on a gamepad to select the previous weapon.
 `gamepad_nextweapon` |`B`                                   |The button on a gamepad to select the next weapon.
-`gamepad_sensitivity` <sup>[1](#1)</sup>|`16`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
+`gamepad_sensitivity`&nbsp;<sup>[1](#1)</sup>|`16`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
 `gamepad_speed`      |`lefttrigger`                         |The button on a gamepad to hold down when moving forward to run.
 `gamepad_use`        |`A`                                   |The button on a gamepad to use.
 `gamepad_vibrate`    |`true`                                |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon.
