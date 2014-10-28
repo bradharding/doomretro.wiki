@@ -6,12 +6,12 @@ As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual map
 ![](http://1.bp.blogspot.com/-coMPaWx-dG0/UwLLWSuL7dI/AAAAAAAAEm0/0MyxepKmLyg/s1600/wads.png)<br>
 The easiest way to start a game in *DOOM RETRO* is to just double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
-IWAD File<sup>1</sup>   |Game
+IWAD File<sup>[1](#1)</sup>   |Game
 ------------------------|-----------------------------------------
 `doom1.wad`             |*DOOM Shareware*
 `doom.wad`              |*DOOM Registered* or *The Ultimate DOOM*
 `doom2.wad`             |*DOOM II: Hell On Earth*
-`nerve.wad`<sup>2</sup> |*DOOM II: No Rest For The Living*
+`nerve.wad`<sup>[2](#2)</sup> |*DOOM II: No Rest For The Living*
 `plutonia.wad`          |*Final DOOM: The Plutonia Experiment*
 `tnt.wad`               |*Final DOOM: TNT – Evilution*
 
@@ -35,5 +35,5 @@ doomretro.exe -iwad "C:\DOOM2\doom2.wad" -file "C:\Downloads\btsx_e1.wad"
 <br>
 <br>
 ---
-<sup>1</sup>At this stage, *DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *Freedoom*), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
-<sup>2</sup>`nerve.wad` is actually a PWAD, but *DOOM RETRO* will treat it as an IWAD. It does require `doom2.wad` to be present.
+<a name="1"></a><sup>1</sup>At this stage, *DOOM RETRO* doesn’t support “*BOOM* compatible” WADs (including *Freedoom*), nor WADs designed to be used with *ZDOOM*. Most WADs that say they require a “limit raising” or “limit removing” source port will work however.<br>
+<a name="2"></a><sup>2</sup>`nerve.wad` is actually a PWAD, but *DOOM RETRO* will treat it as an IWAD. It does require `doom2.wad` to be present.
