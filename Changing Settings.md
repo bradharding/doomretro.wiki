@@ -6,7 +6,7 @@ Setting              |Default                               |Description
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
 `brightmaps`         |`true`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
 `corpses`            |`mirror |slide |smearblood |moreblood`|Any combination of the following flags separated by a pipe:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
-`dclick_use`         |`false`                               |Toggles the ability to double-click `mouse_forward` or `mouse_strafe` to use.
+`dclick_use`         |`false`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
 `episode` <sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
 `expansion` <sup>[1](#1)</sup>          |`"Hell on Earth"`                     |The last expansion to be selected in the menu.
 `footclip`           |`true`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
@@ -19,7 +19,7 @@ Setting              |Default                               |Description
 `gamepad_nextweapon` |`B`                                   |The button on a gamepad to select the next weapon.
 `gamepad_sensitivity`&nbsp;<sup>[1](#1)</sup>|`16`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
 `gamepad_speed`      |`lefttrigger`                         |The button on a gamepad to hold down when moving forward to run.
-`gamepad_use`        |`A`                                   |The button on a gamepad to use.
+`gamepad_use`        |`A`                                   |The button on a gamepad to operate doors and switches.
 `gamepad_vibrate`    |`true`                                |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon.
 `gamepad_weapon1`    |`none`                                |The button on a gamepad to switch to the fist/chainsaw.
 `gamepad_weapon2`    |`none`                                |The button on a gamepad to switch to the pistol.
@@ -47,7 +47,7 @@ Setting              |Default                               |Description
 `key_straferight`    |`'d'`                                 |The key to strafe to the right.
 `key_up`             |`up`                                  |The key to move forward.
 `key_up2`            |`'w'`                                 |A second key to move forward.
-`key_use`            |`space`                               |The key to use.
+`key_use`            |`space`                               |The key to operate doors and switches.
 `messages` <sup>[1](#1)</sup>           |`false`                               |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it.
 `mirrorweapons`      |`false`                               |Toggles weapons dropped by monsters being randomly mirrored on/off.
 `mouse_acceleration` |`2.00`                                |The amount of mouse acceleration when turning.
@@ -58,7 +58,7 @@ Setting              |Default                               |Description
 `mouse_sensitivity` <sup>[1](#1)</sup>  |`16`                                  |The sensitivity of the mouse’s movement when turning. It is a value between `0` (which disables movement with the mouse completely) and `128`. Move the “MOUSE SENSITIVITY” slider in the Options menu during a game while not using a gamepad to change it.
 `mouse_strafe`       |`none`                                |The button on a mouse when moving to strafe.
 `mouse_threshold`    |`10`                                  |The mouse’s acceleration threshold.
-`mouse_use`          |`none`                                |The button on a mouse to use.
+`mouse_use`          |`none`                                |The button on a mouse to operate doors and switches.
 `music_volume` <sup>[1](#1)</sup>       |`15`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
 `novert`             |`true`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
 `pixelwidth`         |`2`                                   |The width of the pixels when `graphicdetail` is set to `low`.
