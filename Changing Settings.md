@@ -79,7 +79,7 @@ Setting              |Default                               |Description
 `timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
 `translucency`       |`true`                                |Toggles the use of translucency.
 `version` <sup>[2](#2)</sup>            |`"1.6"`                               |The current version of _DOOM RETRO_.
-`videodriver`        |`"directx"`                           |The video driver. If initialization of video fails using `directx` at startup, the `windib` video driver is tried instead, and vice versa.
+`videodriver`        |`"directx"`                           |The video driver. If initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen` <sup>[1](#1)</sup>         |`false`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
 `windowwidth` <sup>[1](#1)</sup>        |`640`                                 |The width of the window in windowed mode.
