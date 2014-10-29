@@ -21,10 +21,10 @@
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
 - [x] Specific support for *Chex Quest* and *Back to Saturn X Episodes 1 and 2*.
 - [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
-- [x] A majority of “bugs” from the original *DOOM* have been fixed (see http://doomwiki.org/wiki/Engine_bug).
-- [x] Better keyboard support (<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys set by default, use <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
-- [x] Better gamepad support (configurable, haptic feedback for *Xbox 360* controllers when the player is injured or fires a weapon, can be connected/disconnected mid game).
-- [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use mousewheel to change weapons).
+- [x] A majority of [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] Better keyboard support (<kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> keys are set by default, use the <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
+- [x] Better gamepad support (DirectInput and XInput controllers supported, haptic feedback for XInput controllers when the player is injured or fires a weapon, controllers can be connected/disconnected mid game).
+- [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use the mousewheel to change weapons).
 - [x] Several hundred level-specific fixes (missing or wrong textures, stuck monsters, etc).
 - [x] Updated help screens.
 - [x] Significant changes to automap (dynamically updates, a rotate mode, scaled thing triangles, wider solid walls and drawn over other walls, lines don’t glitch along edges of the screen, secrets drawn correctly as they are discovered).
