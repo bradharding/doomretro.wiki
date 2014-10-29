@@ -19,7 +19,7 @@
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens.
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
-- [x] Specific support for *Chex Quest* and *Back to Saturn X Episodes 1 and 2*.
+- [x] Specific support for *Chex Quest* and episodes 1 and 2 of *Back to Saturn X*.
 - [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
 - [x] A majority of [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Better keyboard support (<kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> keys are set by default, use the <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
