@@ -5,6 +5,7 @@ Setting              |Default                               |Description
 `alwaysrun` <sup>[1](#1)</sup>          |`false`                               |Toggles the “always run” feature on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
 `brightmaps`         |`true`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
+`centeredweapon`     |`true`                                |Toggles whether the player’s weapon is centered horizontally when fired.
 `corpses`            |`mirror |slide |smearblood |moreblood`|Any combination of the following flags separated by a pipe:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, and slide along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
 `dclick_use`         |`false`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
 `episode` <sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
@@ -75,11 +76,11 @@ Setting              |Default                               |Description
 `shadows`            |`true`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel` <sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
 `smoketrails`        |`true`                                |Toggles the display of smoke trails following the rockets of the player and Cyberdemons.
-`snd_maxslicetime_ms`|`120`                                 |The maximum slice time in milliseconds.
+`snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
 `translucency`       |`true`                                |Toggles the use of translucency.
-`version` <sup>[2](#2)</sup>            |`"1.6"`                               |The current version of _DOOM RETRO_.
-`videodriver`        |`"directx"`                           |The video driver. If initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
+`version` <sup>[2](#2)</sup>            |`"1.6.1"`                             |The current version of _DOOM RETRO_.
+`videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen` <sup>[1](#1)</sup>         |`false`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
 `windowwidth` <sup>[1](#1)</sup>        |`640`                                 |The width of the window in windowed mode.
