@@ -11,7 +11,7 @@ Setting              |Default                               |Description
 `episode`<sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
 `expansion`<sup>[1](#1)</sup>          |`"Hell on Earth"`                     |The last expansion to be selected in the menu.
 `footclip`           |`on`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
-`fullscreen`<sup>[1](#1)</sup>         |`true`                                |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
+`fullscreen`<sup>[1](#1)</sup>         |`on`                                |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`    |`back`<sup>[2](#2)</sup>                                |The button on a gamepad to toggle the automap.
 `gamepad_fire`       |`righttrigger`<sup>[2](#2)</sup>                        |The button on a gamepad to fire on a gamepad.
 `gamepad_lefthanded` |`off`                               |Swaps the behavior of the gamepad’s left and right thumbsticks.
