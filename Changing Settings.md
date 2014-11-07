@@ -2,45 +2,45 @@ In an attempt to keep *DOOM RETRO’s* menu clean and simple, and consistent wit
 
 Setting              |Default                               |Description
 ---------------------|--------------------------------------|--------------------------------------------------
-`alwaysrun`<sup>[1](#1)</sup>          |`false`                               |Toggles “always run” on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
+`alwaysrun`<sup>[1](#1)</sup>          |`off`                               |Toggles “always run” on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
-`brightmaps`         |`true`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
-`centeredweapon`     |`true`                                |Toggles whether the player’s weapon is centered horizontally when fired.
+`brightmaps`         |`on`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
+`centeredweapon`     |`on`                                |Toggles whether the player’s weapon is centered horizontally when fired.
 `corpses`            |`mirror`<br>`|slide`<br>`|smearblood`<br>`|moreblood`|Any combination of the following flags separated by a pipe:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, sliding along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
-`dclick_use`         |`false`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
+`dclick_use`         |`off`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
 `episode`<sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
 `expansion`<sup>[1](#1)</sup>          |`"Hell on Earth"`                     |The last expansion to be selected in the menu.
-`footclip`           |`true`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
+`footclip`           |`on`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
 `fullscreen`<sup>[1](#1)</sup>         |`true`                                |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`    |`back`<sup>[2](#2)</sup>                                |The button on a gamepad to toggle the automap.
 `gamepad_fire`       |`righttrigger`<sup>[2](#2)</sup>                        |The button on a gamepad to fire on a gamepad.
-`gamepad_lefthanded` |`false`                               |Swaps the behavior of the gamepad’s left and right thumbsticks.
+`gamepad_lefthanded` |`off`                               |Swaps the behavior of the gamepad’s left and right thumbsticks.
 `gamepad_menu`       |`start`<sup>[2](#2)</sup>                               |The button on a gamepad to toggle the menu.
 `gamepad_prevweapon` |`Y`<sup>[2](#2)</sup>                                   |The button on a gamepad to select the previous weapon.
 `gamepad_nextweapon` |`B`<sup>[2](#2)</sup>                                   |The button on a gamepad to select the next weapon.
 `gamepad_sensitivity`<sup>[1](#1)</sup>|`16`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
 `gamepad_speed`      |`lefttrigger`<sup>[2](#2)</sup>                         |The button on a gamepad to hold down when moving forward to run.
 `gamepad_use`        |`A`<sup>[2](#2)</sup>                                   |The button on a gamepad to operate doors and switches.
-`gamepad_vibrate`    |`true`                                |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon.
-`gamepad_weapon1`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the fist/chainsaw.
-`gamepad_weapon2`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the pistol.
-`gamepad_weapon3`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the shotgun/super shotgun.
-`gamepad_weapon4`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to chaingun to the pistol.
-`gamepad_weapon5`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to rocket launcher to the pistol.
-`gamepad_weapon6`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the plasma rifle.
-`gamepad_weapon7`    |`none`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the BFG 9000.
+`gamepad_vibrate`    |`on`                                |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon.
+`gamepad_weapon1`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the fist/chainsaw.
+`gamepad_weapon2`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the pistol.
+`gamepad_weapon3`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the shotgun/super shotgun.
+`gamepad_weapon4`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to chaingun to the pistol.
+`gamepad_weapon5`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to rocket launcher to the pistol.
+`gamepad_weapon6`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the plasma rifle.
+`gamepad_weapon7`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the BFG 9000.
 `gamma`<sup>[1](#1)</sup>              |`0.75`                                |The gamma correction level. Press <kbd>F11</kbd> (or <kbd>SHIFT</kbd> + <kbd>F11</kbd>) during a game to change.
 `graphicdetail`<sup>[1](#1)</sup>      |`high`                                |The graphic detail level. Toggle the “GRAPHIC DETAIL” option in the Options menu during a game to change it.
-`grid`<sup>[1](#1)</sup>               |`false`                               |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it.
-`homindicator`       |`false`                               |Toggles the HOM (“hall of mirrors”) indicator on/off.
-`hud`<sup>[1](#1)</sup>                |`true`                                |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
+`grid`<sup>[1](#1)</sup>               |`off`                               |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it.
+`homindicator`       |`off`                               |Toggles the HOM (“hall of mirrors”) indicator on/off.
+`hud`<sup>[1](#1)</sup>                |`on`                                |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
 `iwadfolder`<sup>[1](#1)</sup>         |`"."`                                 |The folder where an IWAD file was last opened.
 `key_down`           |`down`                                |The key to move backward.
 `key_down2`          |`'s'`                                 |A second key to move backward.
 `key_fire`           |`ctrl`                                |The key to fire.
 `key_left`           |`left`                                |The key to turn to the left.
-`key_prevweapon`     |`none`                                |The key to select the previous weapon.
-`key_nextweapon`     |`none`                                |The key to select the next weapon.
+`key_prevweapon`     |`—`                                |The key to select the previous weapon.
+`key_nextweapon`     |`—`                                |The key to select the next weapon.
 `key_right`          |`right`                               |The key to turn to the right.
 `key_speed`          |`shift`                               |The key to hold down when moving forward to run.
 `key_strafe`         |`alt`                                 |The key to hold down when turning to strafe instead.
@@ -49,39 +49,39 @@ Setting              |Default                               |Description
 `key_up`             |`up`                                  |The key to move forward.
 `key_up2`            |`'w'`                                 |A second key to move forward.
 `key_use`            |`space`                               |The key to operate doors and switches.
-`messages`<sup>[1](#1)</sup>           |`false`                               |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it.
-`mirrorweapons`      |`false`                               |Toggles weapons dropped by monsters being randomly mirrored on/off.
+`messages`<sup>[1](#1)</sup>           |`off`                               |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it.
+`mirrorweapons`      |`off`                               |Toggles weapons dropped by monsters being randomly mirrored on/off.
 `mouse_acceleration` |`2.00`                                |The amount of mouse acceleration when turning.
 `mouse_fire`         |`left`                                |The button on a mouse to fire.
-`mouse_forward`      |`none`                                |The button on a mouse to move forward.
+`mouse_forward`      |`—`                                |The button on a mouse to move forward.
 `mouse_prevweapon`   |`wheelup`                             |The button on a mouse to select the previous weapon.
 `mouse_nextweapon`   |`wheeldown`                           |The button on a mouse to select the next weapon.
 `mouse_sensitivity`<sup>[1](#1)</sup>  |`16`                                  |The sensitivity of the mouse’s movement when turning. It is a value between `0` (which disables movement with the mouse completely) and `128`. Move the “MOUSE SENSITIVITY” slider in the Options menu during a game while not using a gamepad to change it.
-`mouse_strafe`       |`none`                                |The button on a mouse when moving to strafe.
+`mouse_strafe`       |`—`                                |The button on a mouse when moving to strafe.
 `mouse_threshold`    |`10`                                  |The mouse’s acceleration threshold.
-`mouse_use`          |`none`                                |The button on a mouse to operate doors and switches.
+`mouse_use`          |`—`                                |The button on a mouse to operate doors and switches.
 `music_volume`<sup>[1](#1)</sup>       |`15`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
-`novert`             |`true`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
+`novert`             |`on`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
 `pixelwidth`         |`2`                                   |The width of the pixels when `graphicdetail` is set to `low`.
 `pixelheight`        |`2`                                   |The height of the pixels when `graphicdetail` is set to `low`.
 `playerbob`          |`75%`                                 |The amount of player bob. It is a value between `0%` and `100%`.
-`rotate`<sup>[1](#1)</sup>             |`true`                                |Toggles “rotate mode” on/off in the automap. Press the <kbd>R</kbd> key in the automap during a game to change it.
+`rotatemode`<sup>[1](#1)</sup>             |`on`                                |Toggles “rotate mode” on/off in the automap. Press the <kbd>R</kbd> key in the automap during a game to change it.
 `runcount`<sup>[1](#1)</sup>           |`0`                                   |The number of times _DOOM RETRO_ is run. An introductory message is displayed when it is set to `0`.
-`saturation`         |`0.75`                                |The amount of color saturation. It is value between `0.00` (grayscale) and `1.00` (full color).
+`saturation`         |`1.00`                                |The amount of color saturation. It is value between `0.00` (grayscale) and `1.00` (full color).
 `savegame`           |`0`                                   |The last savegame slot to be selected in the menu.
 `screensize`<sup>[1](#1)</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
 `screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
 `screenheight`       |`desktop`                             |The height of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
 `sfx_volume`<sup>[1](#1)</sup>         |`15`                                  |The SFX volume. It is a value between `0` and `15`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
-`shadows`            |`true`                                |Toggles the display of shadows underneath most things in a map on/off.
+`shadows`            |`on`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel`<sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
-`smoketrails`        |`true`                                |Toggles the display of smoke trails following the rockets of the player and Cyberdemons.
+`smoketrails`        |`on`                                |Toggles the display of smoke trails following the rockets of the player and Cyberdemons.
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
-`translucency`       |`true`                                |Toggles the use of translucency.
-`version`<sup>[3](#3)</sup>            |`"1.6.1"`                             |The current version of _DOOM RETRO_.
+`translucency`       |`on`                                |Toggles the use of translucency.
+`version`<sup>[3](#3)</sup>            |`"1.6.2"`                             |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
-`widescreen`<sup>[1](#1)</sup>         |`false`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
+`widescreen`<sup>[1](#1)</sup>         |`off`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
 `windowwidth`<sup>[1](#1)</sup>        |`640`                                 |The width of the window in windowed mode.
 `windowheight`<sup>[1](#1)</sup>       |`480`                                 |The height of the window in windowed mode.
