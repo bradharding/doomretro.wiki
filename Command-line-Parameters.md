@@ -8,7 +8,7 @@ Parameter              | Description
 `–FILE filename`       |Load a PWAD file.
 `–IWAD filename`       |Load an IWAD file.
 `–LOADGAME savegame`   |Load a previously saved game.
-`–NODEH`               |Disable parsing of DEHACKED lumps.
+`–NODEH`               |Disable loading of DEHACKED lumps.
 `–NOMONSTERS`          |Disable monsters.
 `–NOMUSIC`             |Disable music.
 `–NOSFX`               |Disable SFX.
