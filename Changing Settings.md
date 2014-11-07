@@ -29,7 +29,7 @@ Setting              |Default                               |Description
 `gamepad_weapon5`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to rocket launcher to the pistol.
 `gamepad_weapon6`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the plasma rifle.
 `gamepad_weapon7`    |`—`<sup>[2](#2)</sup>                                |The button on a gamepad to switch to the BFG 9000.
-`gammacorrectionlevel`<sup>[1](#1)</sup>              |`0.75`                                |The gamma correction level. Press <kbd>F11</kbd> (or <kbd>SHIFT</kbd> + <kbd>F11</kbd>) during a game to change.
+`gammacorrectionlevel`<sup>[1](#1)</sup>              |`0.75`                                |The gamma correction level. Press <kbd>F11</kbd> (or <kbd>SHIFT</kbd> + <kbd>F11</kbd>) during a game to change it.
 `graphicdetail`<sup>[1](#1)</sup>      |`high`                                |The graphic detail level. Toggle the “GRAPHIC DETAIL” option in the Options menu during a game to change it.
 `grid`<sup>[1](#1)</sup>               |`off`                               |Toggles the grid on/off in the automap. Press the <kbd>G</kbd> key in the automap during a game to change it.
 `homindicator`       |`off`                               |Toggles the HOM (“hall of mirrors”) indicator on/off.
