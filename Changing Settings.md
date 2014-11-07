@@ -45,7 +45,9 @@ Setting              |Default                               |Description
 `key_speed`          |`shift`                               |The key to hold down when moving forward to run.
 `key_strafe`         |`alt`                                 |The key to hold down when turning to strafe instead.
 `key_strafeleft`     |`'a'`                                 |The key to strafe to the left.
+`key_strafeleft2`    |`','`                                 |A second key to strafe to the left.
 `key_straferight`    |`'d'`                                 |The key to strafe to the right.
+`key_straferight2`   |`'.'`                                 |A second key to strafe to the right.
 `key_up`             |`up`                                  |The key to move forward.
 `key_up2`            |`'w'`                                 |A second key to move forward.
 `key_use`            |`space`                               |The key to operate doors and switches.
