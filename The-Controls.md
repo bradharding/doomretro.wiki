@@ -29,15 +29,15 @@ Control                                              | Action
 <kbd>R</kbd>                                         | Rotate Mode (Automap)
 <kbd>G</kbd>                                         | Grid (Automap)
 <kbd>M</kbd>                                         | Mark Spot (Automap)
-<kbd>C</kbd>                                         | Clear Mark(s)<sup>1</sup> (Automap)
+<kbd>C</kbd>                                         | Clear Mark(s)<sup>[1](#1)</sup> (Automap)
 <kbd>0</kbd>                                         | Full Zoom (Automap)
-<kbd>1</kbd>                                         | Fist/Chainsaw<sup>2</sup>
+<kbd>1</kbd>                                         | Fist/Chainsaw<sup>[2](#2)</sup>
 <kbd>2</kbd>                                         | Pistol
-<kbd>3</kbd>                                         | Shotgun/Super Shotgun<sup>3</sup>
+<kbd>3</kbd>                                         | Shotgun/Super Shotgun<sup>[3](#3)</sup>
 <kbd>4</kbd>                                         | Chaingun
 <kbd>5</kbd>                                         | Rocket Launcher
-<kbd>6</kbd>                                         | Plasma Rifle<sup>4</sup>
-<kbd>7</kbd>                                         | BFG 9000<sup>4</sup>
+<kbd>6</kbd>                                         | Plasma Rifle<sup>[4](#4)</sup>
+<kbd>7</kbd>                                         | BFG 9000<sup>[4](#4)</sup>
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Forward
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Back
 <kbd>&larr;</kbd>                                    | Turn Left
@@ -67,7 +67,7 @@ LEFT MOUSE BUTTON                      | Fire
 <br>
 <br>
 ---
-<sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
-<sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.<br>
-<sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
-<sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
+<a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
+<a name="2"></a><sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.<br>
+<a name="3"></a><sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
+<a name="4"></a><sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
