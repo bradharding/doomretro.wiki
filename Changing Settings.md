@@ -5,7 +5,7 @@ Setting              |Default                               |Description
 `alwaysrun`<sup>[1](#1)</sup>          |`off`                               |Toggles “always run” on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
 `brightmaps`         |`on`                                |Toggles the “brightmaps” feature on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
-`centeredweapon`     |`on`                                |Toggles whether the player’s weapon is centered horizontally when fired.
+`centerweapon`       |`on`                                |Toggles whether the player’s weapon is centered horizontally when fired.
 `corpses`            |`mirror`<br>`|slide`<br>`|smearblood`<br>`|moreblood`|Any combination of the following flags separated by pipes:<br>`mirror` = Corpses are randomly mirrored.<br>`slide` = Corpses react to splash damage from rockets and barrel explosions, sliding along the ground.<br>`smearblood` = Corpses smear blood splats as they slide along the ground.<br>`moreblood` = A pool of blood splats are spawned around decorative corpses when a map starts.
 `dclick_use`         |`off`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
 `episode`<sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
