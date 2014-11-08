@@ -44,8 +44,8 @@ Control                                              | Action
 <kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Run
 <kbd>CAPSLOCK</kbd>                                  | Always Run
 <kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafe
-<kbd>A</kbd>                                         | Strafe Left
-<kbd>D</kbd>                                         | Strafe Right
+<kbd>A</kbd> and <kbd>,</kbd>                        | Strafe Left
+<kbd>D</kbd> and <kbd>.</kbd>                        | Strafe Right
 <kbd>CTRL</kbd>                                      | Fire
 <kbd>SPACE</kbd>                                     | Use
 <br>
