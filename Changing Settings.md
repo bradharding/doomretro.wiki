@@ -91,6 +91,6 @@ Setting              |Default                               |Description
 <br>
 <br>
 ---
-<a name="1"></a><sup>1</sup>This setting should not be directly edited in `doomretro.cfg`. It is a setting for something that can or will be changed during a game.<br>
+<a name="1"></a><sup>1</sup>This setting should not be directly edited in `doomretro.cfg`. It is a setting for something that can be changed during a game.<br>
 <a name="2"></a><sup>2</sup>The possible values are `—`, `dpadup`, `dpaddown`, `dpadleft`, `dpadright`, `start`, `back`, `leftthumb`, `rightthumb`, `leftshoulder`, `rightshoulder`, `lefttrigger`, `righttrigger`, `A`, `B`, `X` and `Y`.<br>
 <a name="3"></a><sup>3</sup>This setting should not be directly edited in `doomretro.cfg`. It is read-only.
