@@ -16,7 +16,7 @@
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage, and smear blood as they slide along.
-- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens.
+- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*.
