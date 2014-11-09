@@ -10,12 +10,12 @@
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd>+<kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
-- [x] Cacodemons have blue blood, and Hell Knights and Barons of Hell have green blood.
+- [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
 - [x] Dynamic shadows.
 - [x] Objects are partially submerged, and the player’s view lowered, in liquid sectors.
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
-- [x] Corpses react to splash damage, and smear blood as they slide along.
+- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
