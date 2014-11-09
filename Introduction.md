@@ -12,7 +12,7 @@
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
 - [x] Dynamic shadows.
-- [x] Objects are partially submerged, and the player’s view lowered, in water, slime, lava or blood.
+- [x] Objects are partially submerged, and the player’s view lowered, when in water, slime, lava or blood.
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
