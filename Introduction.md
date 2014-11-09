@@ -12,7 +12,7 @@
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
 - [x] Dynamic shadows.
-- [x] Objects are partially submerged, and the player’s view lowered, in liquid sectors.
+- [x] Objects are partially submerged, and the player’s view lowered, in water, slime, lava or blood.
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
@@ -21,10 +21,10 @@
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*.
 - [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
-- [x] Various rendering improvements (such as less “firelines” and “slime trails”, the removal of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent fuzz effect for Spectres and the partial invisibility power-up).
+- [x] Various rendering improvements such as the removal of many “firelines” and “slime trails”, and of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
-- [x] Better keyboard support (<kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> keys are set by default, use the <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled).
-- [x] Better gamepad support (DirectInput and XInput controllers supported, haptic feedback for XInput controllers when the player is injured or fires a weapon, controllers can be connected/disconnected mid game).
+- [x] Better keyboard support with <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> keys are set by default, the use of <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled.
+- [x] Support  for DirectInput and XInput controllers, with haptic feedback for XInput controllers when the player is injured or fires a weapon, that can be connected in the middle of a game.
 - [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use the mousewheel to change weapons).
 - [x] Several hundred level-specific fixes (missing or wrong textures, stuck monsters, etc).
 - [x] Updated help screens.
