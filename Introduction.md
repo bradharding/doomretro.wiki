@@ -11,7 +11,7 @@
 - [x] A convenient WAD launcher.
 - [x] 640×400 resolution, which is twice the resolution of the original *DOOM*, and accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A widescreen mode with optional heads up display.
-- [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd>+<kbd>ENTER</kbd>.
+- [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
@@ -27,7 +27,7 @@
 - [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
 - [x] Various rendering improvements such as the removal of many “firelines” and “slime trails”, and of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
-- [x] Better keyboard support with <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> keys are set by default, the use of <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled.
+- [x] Better keyboard support with <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default, the use of <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support  for DirectInput and XInput controllers, with haptic feedback for XInput controllers when the player is injured or fires a weapon, that can be connected in the middle of a game.
 - [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use the mousewheel to change weapons).
 - [x] Several hundred level-specific fixes (missing or wrong textures, stuck monsters, etc).
