@@ -1,6 +1,10 @@
->*“DOOM RETRO is the classic, refined DOOM source port for Windows PC. It represents what I want DOOM to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic DOOM experience we all hold dear.”*
+*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Brad Harding, December 10, 2013
+*DOOM RETRO’s* source code is forked from *Chocolate DOOM* with enhancements from other *DOOM* source ports, as well as several original ideas.
+
+*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “Vanilla” and “limit removing” WAD files, but please note that in order to implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+
+*DOOM RETRO* is singleplayer only. It runs in Windows XP and up, and in Linux under Wine.
 <br><br>
 #### Features
 
