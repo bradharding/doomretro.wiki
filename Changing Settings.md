@@ -59,6 +59,7 @@ Setting              |Default                               |Description
 `key_weapon5`        |`5`                                   |The key to switch to the rocket launcher.
 `key_weapon6`        |`6`                                   |The key to switch to the plasma rifle.
 `key_weapon7`        |`7`                                   |The key to switch to the BFG 9000.
+`mapfixes`           |`linedefs`<br>`|sectors`<br>`|things`<br>`|vertexes`|Toggles map-specific fixes by type.
 `messages`<sup>[1](#1)</sup>           |`off`                               |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it.
 `mirrorweapons`      |`off`                               |Toggles weapons dropped by monsters being randomly mirrored on/off.
 `mouse_acceleration` |`2.00`                                |The amount of mouse acceleration when turning.
