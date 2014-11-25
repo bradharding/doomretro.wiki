@@ -87,6 +87,7 @@ Setting              |Default                               |Description
 `shadows`            |`on`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel`<sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
 `smoketrails`        |`on`                                |Toggles the display of smoke trails following the rockets of the player and Cyberdemons.
+`smoketrails`            |`player`<br>`|revenant2`<br>`|cyberdemon`|Any combination of the following flags separated by pipes:<br>`player` = Rockets fired by the player have smoke trails.<br>`revenant1` = Non-homing rockets fired by Revenants have smoke trails.<br>`revenant2` = Homing rockets fired by Revenants have smoke trails.<br>`cyberdemon` = Rockets fired by Cyberdemons have smoke trails.
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
 `translucency`       |`on`                                |Toggles the use of translucency.
