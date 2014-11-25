@@ -10,6 +10,7 @@ Setting              |Default                               |Description
 `dclick_use`         |`off`                               |Toggles the ability to double-click the mouse buttons set by `mouse_forward` or `mouse_strafe` to operate doors and switches.
 `episode`<sup>[1](#1)</sup>            |`"Knee-Deep in the Dead"`             |The last episode to be selected in the menu.
 `expansion`<sup>[1](#1)</sup>          |`"Hell on Earth"`                     |The last expansion to be selected in the menu.
+`floatbob`           |`on`                                |Toggles whether floating powerups bob up and down or not.
 `footclip`           |`on`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
 `fullscreen`<sup>[1](#1)</sup>         |`on`                                |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`    |`back`<sup>[2](#2)</sup>                                |The button on a gamepad to toggle the automap.
