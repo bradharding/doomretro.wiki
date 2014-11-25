@@ -52,6 +52,13 @@ Setting              |Default                               |Description
 `key_up`             |`up`                                  |The key to move forward.
 `key_up2`            |`'w'`                                 |A second key to move forward.
 `key_use`            |`space`                               |The key to operate doors and switches.
+`key_weapon1`        |`1`                                   |The key to switch to the fist/chainsaw.
+`key_weapon2`        |`2`                                   |The key to switch to the pistol.
+`key_weapon3`        |`3`                                   |The key to switch to the shotgun/super shotgun.
+`key_weapon4`        |`4`                                   |The key to switch to the chaingun.
+`key_weapon5`        |`5`                                   |The key to switch to the rocket launcher.
+`key_weapon6`        |`6`                                   |The key to switch to the plasma rifle.
+`key_weapon7`        |`7`                                   |The key to switch to the BFG 9000.
 `messages`<sup>[1](#1)</sup>           |`off`                               |Toggles the display of player messages on/off. Toggle the “MESSAGES” option in the Options menu during a game to change it.
 `mirrorweapons`      |`off`                               |Toggles weapons dropped by monsters being randomly mirrored on/off.
 `mouse_acceleration` |`2.00`                                |The amount of mouse acceleration when turning.
