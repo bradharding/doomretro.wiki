@@ -10,15 +10,15 @@
 <br><br>
 #### Features
 
-- [x] A simple convenient WAD launcher when nothing is specified on the command-line.
+- [x] A simple, convenient WAD launcher.
 - [x] A software renderer in 256 colors.
 - [x] A resolution of 640×400, twice the resolution of the original *DOOM*, and accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
-- [x] A widescreen mode with optional heads up display.
+- [x] A widescreen mode with optional HUD.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
-- [x] Dynamic shadows.
+- [x] Dynamic shadows cast by monsters.
 - [x] Objects are partially submerged, and the player’s view lowered, when in water, slime, lava or blood.
 - [x] Brightmaps.
 - [x] Randomly mirrored corpses.
