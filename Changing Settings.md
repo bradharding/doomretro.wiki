@@ -29,7 +29,7 @@ Setting              |Default                               |Description
 `gamepad_menu`       |`start`<sup>[2](#2)</sup>                               |The button on a gamepad to toggle the menu.
 `gamepad_prevweapon` |`Y`<sup>[2](#2)</sup>                                   |The button on a gamepad to select the previous weapon.
 `gamepad_nextweapon` |`B`<sup>[2](#2)</sup>                                   |The button on a gamepad to select the next weapon.
-`gamepad_sensitivity`<sup>[1](#1)</sup>|`16`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
+`gamepad_sensitivity`<sup>[1](#1)</sup>|`32`                                  |The sensitivity of the gamepad’s right thumbstick when turning. It is a value between `0` (which disables movement with the gamepad completely) and `128`. Move the “GAMEPAD SENSITIVITY” slider in the Options menu during a game while using a gamepad to change it.
 `gamepad_speed`      |`lefttrigger`<sup>[2](#2)</sup>                         |The button on a gamepad to hold down when moving forward to run.
 `gamepad_use`        |`A`<sup>[2](#2)</sup>                                   |The button on a gamepad to operate doors and switches.
 `gamepad_vibrate`    |`on`                                |Toggles whether XInput-compatible gamepads vibrate when the player is hit, or fires a weapon.
@@ -46,6 +46,15 @@ Setting              |Default                               |Description
 `homindicator`       |`off`                               |Toggles the HOM (“hall of mirrors”) indicator on/off.
 `hud`<sup>[1](#1)</sup>                |`on`                                |Toggles the HUD (“heads up display”) in widescreen mode on/off. Press the <kbd>+</kbd> key during a game to switch to widescreen mode, and while in widescreen mode, press the <kbd>+</kbd> and <kbd>–</kbd> keys to toggle the HUD.
 `iwadfolder`<sup>[1](#1)</sup>         |`"."`                                 |The folder where an IWAD file was last opened.
+`key_automap`    |`tab`                                   |The key to clear mark(s) in the automap.
+`key_automap_clearmark`    |`'c'`                                   |The key to clear mark(s) in the automap.
+`gamepad_automap_followmode`    |`'f'`                                   |The key to toggle follow mode in the automap.
+`key_automap_grid`    |`'g'`                                   |The key to toggle the grid in the automap.
+`key_automap_mark`    |`'m'`                                   |The key to add a mark in the automap.
+`key_automap_maxzoom`    |`'0'`                                   |The key to zoom to the maximum in the automap.
+`key_automap_rotatemode`    |`'r'`                                   |The key to toggle rotate mode in the automap.
+`key_automap_zoomin`    |`'+'`                                   |The key to zoom in in the automap.
+`key_automap_zoomout`    |`'—'`                                   |The key to zoom out in the automap.
 `key_down`           |`down`                                |The key to move backward.
 `key_down2`          |`'s'`                                 |A second key to move backward.
 `key_fire`           |`ctrl`                                |The key to fire.
@@ -81,7 +90,7 @@ Setting              |Default                               |Description
 `mouse_strafe`       |`—`                                |The button on a mouse when moving to strafe.
 `mouse_threshold`    |`10`                                  |The mouse’s acceleration threshold.
 `mouse_use`          |`—`                                |The button on a mouse to operate doors and switches.
-`music_volume`<sup>[1](#1)</sup>       |`15`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
+`musicvolume`<sup>[1](#1)</sup>       |`100%`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
 `novert`             |`on`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
 `pixelwidth`         |`2`                                   |The width of the pixels when `graphicdetail` is set to `low`.
 `pixelheight`        |`2`                                   |The height of the pixels when `graphicdetail` is set to `low`.
@@ -93,14 +102,14 @@ Setting              |Default                               |Description
 `screensize`<sup>[1](#1)</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
 `screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
 `screenheight`       |`desktop`                             |The height of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
-`sfx_volume`<sup>[1](#1)</sup>         |`15`                                  |The SFX volume. It is a value between `0` and `15`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
+`sfxvolume`<sup>[1](#1)</sup>         |`100%`                                  |The SFX volume. It is a value between `0` and `15`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
 `shadows`            |`on`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel`<sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
 `smoketrails`            |`player`<br>`|revenant2`<br>`|cyberdemon`|Any combination of the following flags separated by pipes:<br>`player` = Rockets fired by the player have smoke trails.<br>`revenant1` = Non-homing rockets fired by Revenants have smoke trails.<br>`revenant2` = Homing rockets fired by Revenants have smoke trails.<br>`cyberdemon` = Rockets fired by Cyberdemons have smoke trails.
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
 `translucency`       |`on`                                |Toggles the use of translucency.
-`version`<sup>[3](#3)</sup>            |`"1.6.3"`                             |The current version of _DOOM RETRO_.
+`version`<sup>[3](#3)</sup>            |`"1.6.4"`                             |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen`<sup>[1](#1)</sup>         |`off`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
