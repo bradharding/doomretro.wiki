@@ -14,7 +14,17 @@ Setting              |Default                               |Description
 `footclip`           |`on`                                |Toggles the “footclip” feature on/off, where the bottom of most things are clipped, and the player’s view is lowered, when standing in liquid.
 `fullscreen`<sup>[1](#1)</sup>         |`on`                                |Toggles between fullscreen and windowed mode. Press <kbd>ALT</kbd> + <kbd>ENTER</kbd> during a game to change.
 `gamepad_automap`    |`back`<sup>[2](#2)</sup>                                |The button on a gamepad to toggle the automap.
+`gamepad_automap_clearmark`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to clear mark(s) in the automap.
+`gamepad_automap_followmode`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to toggle follow mode in the automap.
+`gamepad_automap_grid`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to toggle the grid in the automap.
+`gamepad_automap_mark`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to add a mark in the automap.
+`gamepad_automap_maxzoom`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to zoom to the maximum in the automap.
+`gamepad_automap_rotatemode`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to toggle rotate mode in the automap.
+`gamepad_automap_zoomin`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to zoom in in the automap.
+`gamepad_automap_zoomout`    |`—`<sup>[2](#2)</sup>                                   |The button on a gamepad to zoom out in the automap.
 `gamepad_fire`       |`righttrigger`<sup>[2](#2)</sup>                        |The button on a gamepad to fire on a gamepad.
+`gamepad_leftdeadzone` |`24%`                               |The amount of “dead zone” of the gamepad’s left thumbstick.
+`gamepad_rightdeadzone` |`26.5%`                               |The amount of “dead zone” of the gamepad’s left thumbstick.
 `gamepad_lefthanded` |`off`                               |Swaps the behavior of the gamepad’s left and right thumbsticks.
 `gamepad_menu`       |`start`<sup>[2](#2)</sup>                               |The button on a gamepad to toggle the menu.
 `gamepad_prevweapon` |`Y`<sup>[2](#2)</sup>                                   |The button on a gamepad to select the previous weapon.
