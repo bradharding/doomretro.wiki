@@ -1,3 +1,5 @@
+Cheats may be entered during a game. Most cheats can’t be entered while the player is dead, and no cheats can be entered if the *Nightmare!* skill level was selected.
+
 Cheat          | Effect
 ---------------|---------------------------------------------------------------------------
 `IDBEHOLDA`  | Toggle the computer area map power-up on or off.
