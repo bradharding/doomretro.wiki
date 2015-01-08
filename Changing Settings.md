@@ -113,8 +113,8 @@ Setting              |Default                               |Description
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen`<sup>[1](#1)</sup>         |`off`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
-`windowwidth`<sup>[1](#1)</sup>        |`640`                                 |The width of the window in windowed mode.
-`windowheight`<sup>[1](#1)</sup>       |`480`                                 |The height of the window in windowed mode.
+`windowwidth`<sup>[1](#1)</sup>        |`640`                                 |The width of the window in windowed mode. Resize the window by clicking and dragging its edges when the menu is open.
+`windowheight`<sup>[1](#1)</sup>       |`480`                                 |The height of the window in windowed mode. Resize the window by clicking and dragging its edges when the menu is open.
 
 <br>
 <br>
