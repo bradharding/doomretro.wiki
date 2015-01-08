@@ -107,7 +107,7 @@ Setting              |Default                               |Description
 `skilllevel`<sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
 `smoketrails`            |`player`<br>`|revenant2`<br>`|cyberdemon`|Any combination of the following flags separated by pipes:<br>`player` = Rockets fired by the player have smoke trails.<br>`revenant1` = Non-homing rockets fired by Revenants have smoke trails.<br>`revenant2` = Homing rockets fired by Revenants have smoke trails.<br>`cyberdemon` = Rockets fired by Cyberdemons have smoke trails.
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
-`timidity_cfg_path`  |`""`                                  |The path of Timidity’s configuration file.
+`timidity_cfg_path`  |`""`                                  |The path of [Timidity’s](http://ieee.uwaterloo.ca/sca/www.cgs.fi/tt/timidity/) configuration file.
 `translucency`       |`on`                                |Toggles the use of translucency.
 `version`<sup>[3](#3)</sup>            |`"1.6.4"`                             |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
