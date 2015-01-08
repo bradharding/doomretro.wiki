@@ -90,7 +90,7 @@ Setting              |Default                               |Description
 `mouse_strafe`       |`—`                                |The button on a mouse when moving to strafe.
 `mouse_threshold`    |`10`                                  |The mouse’s acceleration threshold.
 `mouse_use`          |`—`                                |The button on a mouse to operate doors and switches.
-`musicvolume`<sup>[1](#1)</sup>       |`100%`                                  |The music volume. It is a value between `0` and `15. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
+`musicvolume`<sup>[1](#1)</sup>       |`100%`                                  |The music volume. It is a value between `0%` and `100%`. Move the “MUSIC VOLUME” slider in the Sound Volume menu during a game to change it.
 `novert`             |`on`                                |Toggles whether vertical movement of the mouse will move the player forward and backward or not.
 `pixelwidth`         |`2`                                   |The width of the pixels when `graphicdetail` is set to `low`.
 `pixelheight`        |`2`                                   |The height of the pixels when `graphicdetail` is set to `low`.
@@ -102,7 +102,7 @@ Setting              |Default                               |Description
 `screensize`<sup>[1](#1)</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
 `screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
 `screenheight`       |`desktop`                             |The height of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
-`sfxvolume`<sup>[1](#1)</sup>         |`100%`                                  |The SFX volume. It is a value between `0` and `15`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
+`sfxvolume`<sup>[1](#1)</sup>         |`100%`                                  |The SFX volume. It is a value between `0%` and `100%`. Move the “SFX VOLUME” slider in the Sound Volume menu during a game to change it.
 `shadows`            |`on`                                |Toggles the display of shadows underneath most things in a map on/off.
 `skilllevel`<sup>[1](#1)</sup>         |`"Hurt me plenty."`                   |The last skill level to be selected in the menu.
 `smoketrails`            |`player`<br>`|revenant2`<br>`|cyberdemon`|Any combination of the following flags separated by pipes:<br>`player` = Rockets fired by the player have smoke trails.<br>`revenant1` = Non-homing rockets fired by Revenants have smoke trails.<br>`revenant2` = Homing rockets fired by Revenants have smoke trails.<br>`cyberdemon` = Rockets fired by Cyberdemons have smoke trails.
