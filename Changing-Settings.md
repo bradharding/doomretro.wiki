@@ -3,6 +3,7 @@ In an attempt to keep *DOOM RETRO’s* menu clean and simple, and consistent wit
 Setting              |Default                               |Description
 ---------------------|--------------------------------------|--------------------------------------------------
 `alwaysrun`<sup>[1](#1)</sup>          |`off`                               |Toggles “always run” on/off. Press the <kbd>CAPSLOCK</kbd> key during a game to change.
+`animatedliquid`     |`on`                                  |Toggles whether liquid sectors, and the objects that are on them, animate vertically.
 `bloodsplats`        |`unlimited`                           |The number of blood splats that can appear in a map.
 `brightmaps`         |`on`                                |Toggles “brightmaps” on/off, where parts of wall textures are fully lit regardless of adjacent lighting.
 `centerweapon`       |`on`                                |Toggles whether the player’s weapon is centered horizontally when fired.
