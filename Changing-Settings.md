@@ -49,7 +49,7 @@ Setting              |Default                               |Description
 `iwadfolder`<sup>[1](#1)</sup>         |`"."`                                 |The folder where an IWAD file was last opened.
 `key_automap`    |`tab`                                   |The key to clear mark(s) in the automap.
 `key_automap_clearmark`    |`'c'`                                   |The key to clear mark(s) in the automap.
-`gamepad_automap_followmode`    |`'f'`                                   |The key to toggle follow mode in the automap.
+`key_automap_followmode`    |`'f'`                                   |The key to toggle follow mode in the automap.
 `key_automap_grid`    |`'g'`                                   |The key to toggle the grid in the automap.
 `key_automap_mark`    |`'m'`                                   |The key to add a mark in the automap.
 `key_automap_maxzoom`    |`'0'`                                   |The key to zoom to the maximum in the automap.
