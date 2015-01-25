@@ -1,6 +1,6 @@
 # The DOOM RETRO Wiki
 
-*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, but still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail that isn’t necessarily present in other source ports, while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
 *DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
@@ -19,8 +19,9 @@
 - [x] More blood and blood splats.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
 - [x] Dynamic shadows cast by monsters.
-- [x] Objects are partially submerged, and the player’s view lowered, when in water, slime, lava or blood.
-- [x] Brightmaps.
+- [x] Liquid sectors rise and fall.
+- [x] Objects are partially submerged, and rise and fall, and the player’s view lowered, when in liquid.
+- [x] Brightmaps for wall textures.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as default).
