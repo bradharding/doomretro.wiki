@@ -97,7 +97,7 @@ Setting              |Default                               |Description
 `pixelheight`        |`2`                                   |The height of the pixels when `graphicdetail` is set to `low`.
 `playerbob`          |`75%`                                 |The amount of player bob. It is a value between `0%` and `100%`.
 `rotatemode`<sup>[1](#1)</sup>             |`on`                                |Toggles “rotate mode” on/off in the automap. Press the <kbd>R</kbd> key in the automap during a game to change it.
-`runcount`<sup>[1](#1)</sup>           |`0`                                   |The number of times _DOOM RETRO_ is run. An introductory message is displayed when it is set to `0`.
+`runcount`<sup>[1](#1)</sup>           |`0`                                   |The number of times _DOOM RETRO_ is run. An introductory message is displayed when it is `0`.
 `saturation`         |`1.00`                                |The amount of color saturation. It is value between `0.00` (grayscale) and `1.00` (full color).
 `savegame`           |`0`                                   |The last savegame slot to be selected in the menu.
 `screensize`<sup>[1](#1)</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
