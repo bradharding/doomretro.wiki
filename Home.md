@@ -31,12 +31,28 @@
 - [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
 - [x] Various rendering improvements such as the removal of many “firelines” and “slime trails”, and of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
-- [x] Better keyboard support with <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default, the use of <kbd>CAPSLOCK</kbd> to always run, and the <kbd>WINDOWS</kbd> key is disabled.
+- [x] Better keyboard support:
+  - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
+  - Use of the <kbd>CAPSLOCK</kbd> key to “always run”,
+  - The <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support  for DirectInput and XInput controllers, with haptic feedback for XInput controllers when the player is injured or fires a weapon, that can be connected in the middle of a game.
-- [x] Better mouse support (higher allowable mouse sensitivity, no vertical movement, use the mousewheel to change weapons).
-- [x] Several hundred level-specific fixes (missing or wrong textures, stuck monsters, etc).
+- [x] Better mouse support:
+  - Higher allowable mouse sensitivity,
+  - Vertical mouse movement is disabled by default,
+  - Use of the mousewheel to change weapons.
+- [x] Several hundred level-specific fixes:
+  - Missing textures that cause floors and ceilings to“bleed”,
+  - Wrong textures,
+  - Monsters stuck in walls,
+  - Monsters stuck in each other.
 - [x] Updated help screens.
-- [x] Significant changes to automap (dynamically updates, a rotate mode, scaled thing triangles, wider solid walls and drawn over other walls, lines don’t glitch along edges of the screen, secrets drawn correctly as they are discovered).
+- [x] Significant changes have been made to the automap:
+  - The automap now updates dynamically,
+  - A rotate mode toggled on/off using the <kbd>R</kbd> key, 
+  - Thing triangles are scaled based on the things’ sizes,
+  - Wider solid walls that are drawn over other walls,
+  - Lines don’t glitch along edges of the screen,
+  - Secrets are drawn correctly as they are discovered.
 - [x] Several improvements to the menu and message systems.
 - [x] Better screenshots (saved as BMP instead of PCX, actual size of screen resolution, limit removed).
 - [x] Several improvements to monster animations.
