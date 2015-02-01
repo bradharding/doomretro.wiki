@@ -10,26 +10,34 @@
 <br><br>
 #### Features
 
-- [x] A simple, convenient WAD launcher.
-- [x] A software renderer in 256 colors.
-- [x] A resolution of 640×400, twice the resolution of the original *DOOM*, and accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
-- [x] A widescreen mode with optional HUD.
+- [x] A simple and convenient WAD launcher.
+- [x] A 256-color software renderer.
+- [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
+- [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] Alpha, additive and per-pixel translucency effects.
-- [x] More blood and blood splats.
+- [x] More blood.
+- [x] All blood spilt leaves splats on the floor.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
-- [x] Dynamic shadows cast by monsters.
+- [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors rise and fall.
 - [x] Objects are partially submerged, and rise and fall, and the player’s view lowered, when in liquid.
 - [x] Brightmaps for wall textures.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
-- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as default).
+- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*.
 - [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
-- [x] Various rendering improvements such as the removal of many “firelines” and “slime trails”, and of “sparkles” along the bottom edge of doors, better drawn floors and ceilings, changes in height are drawn more accurately, tweaks to the status bar, and a better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
+- [x] All additional settings can be changed in a `doomretro.cfg` file, keeping the options menu barebones, and consistent with the original *DOOM*.
+- [x] Various rendering improvements:
+  - The removal of many “firelines” and “slime trails”,
+  - The removal of “sparkles” along the bottom edge of doors,
+  - Better drawn floors and ceilings,
+  - Changes in height are drawn more accurately,
+  - Tweaks have been made to the status bar,
+ - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Better keyboard support:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
@@ -41,7 +49,7 @@
   - Vertical mouse movement is disabled by default,
   - Use of the mousewheel to change weapons.
 - [x] Several hundred level-specific fixes:
-  - Missing textures that cause floors and ceilings to“bleed”,
+  - Missing textures that cause floors and ceilings to “bleed”,
   - Wrong textures,
   - Monsters stuck in walls,
   - Monsters stuck in each other.
