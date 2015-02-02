@@ -64,3 +64,6 @@
 - [x] Several improvements to the menu and message systems.
 - [x] Better screenshots (saved as BMP instead of PCX, actual size of screen resolution, limit removed).
 - [x] Several improvements to monster animations.
+<br><br>
+#### Screenshots
+*Under construction...*
