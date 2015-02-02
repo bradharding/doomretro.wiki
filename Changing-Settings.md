@@ -110,7 +110,7 @@ Setting              |Default                               |Description
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of [Timidity’s](http://ieee.uwaterloo.ca/sca/www.cgs.fi/tt/timidity/) configuration file.
 `translucency`       |`on`                                |Toggles the use of translucency.
-`version`<sup>[3](#3)</sup>            |`"1.6.5"`                             |The current version of _DOOM RETRO_.
+`version`<sup>[3](#3)</sup>            |`"1.6.6"`                             |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen`<sup>[1](#1)</sup>         |`off`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
