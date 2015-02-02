@@ -9,7 +9,7 @@ Cheat          | Effect
 `IDBEHOLDS`  | Toggle the berserk power-up on or off.
 `IDBEHOLDV`  | Toggle the invulnerability power-up on or off.
 `IDCHOPPERS` | Receive a chainsaw and an invulnerability power-up.
-`IDCLEVxy`   | Change map to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
+`IDCLEVxy`   | Warp to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 `IDCLIP`     | Toggle no clipping mode on or off<sup>1</sup>.
 `IDDT`       | Toggle between a full automap, a full automap with things, and the normal automap<sup>2</sup>.
 `IDDQD`      | Toggle degreelessness mode on or off. If entered while the player is dead, the player is resurrected.
