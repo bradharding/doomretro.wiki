@@ -98,7 +98,6 @@ Setting              |Default                               |Description
 `playerbob`          |`75%`                                 |The amount of player bob. It is a value between `0%` and `100%`.
 `rotatemode`<sup>[1](#1)</sup>             |`on`                                |Toggles “rotate mode” on/off in the automap. Press the <kbd>R</kbd> key in the automap during a game to change it.
 `runcount`<sup>[1](#1)</sup>           |`0`                                   |The number of times _DOOM RETRO_ is run. An introductory message is displayed when it is `0`.
-`saturation`         |`1.00`                                |The amount of color saturation. It is value between `0.00` (grayscale) and `1.00` (full color).
 `savegame`           |`0`                                   |The last savegame slot to be selected in the menu.
 `screensize`<sup>[1](#1)</sup>         |`7`                                   |The size of the screen. It is a value between `0` and `8`. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change it.
 `screenwidth`        |`desktop`                             |The width of the screen resolution to use when starting _DOOM RETRO_. When set to the default, the desktop’s screen resolution is used.
@@ -110,7 +109,7 @@ Setting              |Default                               |Description
 `snd_maxslicetime_ms`|`28`                                  |The maximum slice time in milliseconds.
 `timidity_cfg_path`  |`""`                                  |The path of [Timidity’s](http://ieee.uwaterloo.ca/sca/www.cgs.fi/tt/timidity/) configuration file.
 `translucency`       |`on`                                |Toggles the use of translucency.
-`version`<sup>[3](#3)</sup>            |`"1.6.6"`                             |The current version of _DOOM RETRO_.
+`version`<sup>[3](#3)</sup>            |`"1.6.7"`                             |The current version of _DOOM RETRO_.
 `videodriver`        |`"directx"`                           |The video driver. If the initialization of video fails using `"directx"` at startup, the `"windib"` video driver is tried instead, and vice versa.
 `widescreen`<sup>[1](#1)</sup>         |`off`                               |Toggles whether widescreen mode is on/off. Press the <kbd>+</kbd> and <kbd>–</kbd> keys during a game to change to/from widescreen mode.
 `windowposition` <sup>[1](#1)</sup>     |`""`                                  |The position of the window in windowed mode. When set to the default, the window is centered on the screen.
