@@ -28,7 +28,7 @@ Alternatively, you may want to create shortcuts for each WAD that you own. To do
 ```
 doomretro.exe -iwad "C:\DOOM\doom.wad"
 ```
-To load a PWAD as well, use the **–file** command-line parameter, like in the following example:
+To load a PWAD as well, use the `–file` command-line parameter, like in the following example:
 ```
 doomretro.exe -iwad "C:\DOOM2\doom2.wad" -file "C:\Downloads\btsx_e1.wad"
 ```
