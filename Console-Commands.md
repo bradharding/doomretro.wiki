@@ -1,3 +1,5 @@
+### This page is under construction.
+
 <code><b>bind</b> [<i>control</i> [<b>+</b><i>action</i>]]</code><br>
 Bind an action to a control.
 
