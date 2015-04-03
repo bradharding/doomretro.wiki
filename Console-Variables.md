@@ -1,31 +1,31 @@
 ### This page is under construction.
 
 <code><b>am_followmode</b></code><br>
-Toggle follow mode in the automap. The default is <code><b>off</b></code>, is not archived and is reset at the start of each map. It may also be changed by pressing <kbd>F</kbd> in the automap.
+Toggle follow mode in the automap. The default is <code><b>off</b></code>, is not archived and is reset at the start of each map. It is preferable to change this CVAR by pressing <kbd>F</kbd> in the automap.
 
 <code><b>am_grid</b></code><br>
-Toggle the grid in the automap. The default is <code><b>off</b></code>. It may also be changed by pressing <kbd>G</kbd> in the automap.
+Toggle the grid in the automap. The default is <code><b>off</b></code>. It is preferable to change this CVAR by pressing <kbd>G</kbd> in the automap.
 
 <code><b>am_rotatemode</b></code><br>
-Toggle rotate mode in the automap. The default is <code><b>on</b></code>. It may also be changed by pressing <kbd>R</kbd> in the automap.
+Toggle rotate mode in the automap. The default is <code><b>on</b></code>. It is preferable to change this CVAR by pressing <kbd>R</kbd> in the automap.
 
 <code><b>com_allowconsole</b></code><br>
-Toggle allowing the console to be opened with only the <kbd>~</kbd> key. The default is <code><b>off</b></code>.
+Toggle allowing the console to be opened with only the <kbd>~</kbd> key, rather than <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>~</kbd>. The default is <code><b>off</b></code>.
 
 <code><b>com_showfps</b></code><br>
-Toggle showing the average frames per second. The default is <code><b>off</b></code> and is not archived.
+Toggle showing the average frames per second in the top right corner of the screen. The default is <code><b>off</b></code> and is not archived.
 
 <code><b>com_showmemoryusage</b></code><br>
-Toggle showing the memory usage. The default is <code><b>off</b></code> and is not archived.
+Toggle showing the memory usage in kilobytes in the top right corner of the screen. The default is <code><b>off</b></code> and is not archived.
 
 <code><b>conback</b></code><br>
-The flat used for the console’s background. The default is <code><b>FLOOR7_2</b></code> in <i>DOOM</i>, <code><b>GRNROCK</b></code> in <i>DOOM II</i>, and is reset if invalid.
+The flat used for the console’s background. The default is <code><b>“FLOOR7_2”</b></code> in <i>DOOM</i>, <code><b>“GRNROCK”</b></code> in <i>DOOM II</i>, and is reset if invalid.
 
 <code><b>episode</b></code><br>
-The currently selected episode in the menu.
+The currently selected episode in the menu. It is preferable to change this CVAR by selecting the episode in the menu.
 
 <code><b>expansion</b></code><br>
-The currently selected expansion in the menu.
+The currently selected expansion in the menu. It is preferable to change this CVAR by selecting the expansion in the menu.
 
 <code><b>gametime</b></code><br>
 The amount of time since <i>DOOM RETRO</i> started. It is read-only.
@@ -37,16 +37,16 @@ The dead zone of the gamepad’s left thumbstick. The default is <code><b>24%</b
 The dead zone of the gamepad’s right thumbstick. The default is <code><b>26.5%</b></code>.
 
 <code><b>gp_sensitivity</b></code><br>
-The gamepad’s sensitivity. The default is <code><b>32</b></code> and can be a value between <code><b>0</b></code> (which disables the gamepad) and <code><b>128</b></code>.
+The gamepad’s sensitivity. The default is <code><b>32</b></code> and can be a value between <code><b>0</b></code> (which disables the gamepad) and <code><b>128</b></code>. It is preferable to change this CVAR through the options menu when a gamepad is being used.
 
 <code><b>gp_swapthumbsticks</b></code><br>
-Toggle whether the gamepad’s left and right thumbsticks are swapped. The default is <code><b>off</b></code>.
+Toggle swapping the gamepad’s left and right thumbsticks. The default is <code><b>off</b></code>, where the left thumbstick moves, and the right thumbstick turns, the player.
 
 <code><b>gp_vibrate</b></code><br>
-Toggle whether the gamepad vibrates. The default is <code><b>on</b></code>.
+Toggle whether XInput gamepads vibrate when the player fires a weapon, or is injured. The default is <code><b>on</b></code>.
 
 <code><b>iwadfolder</b></code><br>
-The folder where an IWAD file was last found.
+The folder where an IWAD file was last found. It is preferable to change this CVAR by navigating the IWAD launcher.
 
 <code><b>m_acceleration</b></code><br>
 The amount the mouse accelerates. The default is <code><b>2.0</b></code>.
@@ -58,7 +58,7 @@ Toggle double-clicking a mouse button for the +use action. The default is <code>
 Toggle no vertical movement of the mouse. The default is <code><b>on</b></code>.
 
 <code><b>m_sensitivity</b></code><br>
-The mouse’s sensitivity. The default is <code><b>16</b></code> and can be a value between <code><b>0</b></code> (which disables the mouse) and <code><b>128</b></code>.
+The mouse’s sensitivity. The default is <code><b>16</b></code> and can be a value between <code><b>0</b></code> (which disables the mouse) and <code><b>128</b></code>. It is preferable to change this CVAR through the options menu.
 
 <code><b>m_threshold</b></code><br>
 The mouse’s acceleration threshold. The default is <code><b>10</b></code>.
@@ -70,10 +70,10 @@ Toggle whether fixes are applied to maps when they are loaded. The default is <c
 The time spent in the current or previous map. It is read-only.
 
 <code><b>messages</b></code><br>
-Toggle messages. The default is <code><b>off</b></code>.
+Toggle messages. The default is <code><b>off</b></code>. It is preferable to change this CVAR through the options menu.
 
 <code><b>pm_alwaysrun</b></code><br>
-Toggle always run. The default is <code><b>off</b></code>. It may also be changed by pressing <kbd>CAPSLOCK</kbd> during a game.
+Toggle always run. The default is <code><b>off</b></code>.  It is preferable to change this CVAR by pressing <kbd>CAPSLOCK</kbd> during a game.
 
 <code><b>pm_centerweapon</b></code><br>
 Toggle the centering of the player’s weapon when firing. The default is <code><b>on</b></code>.
@@ -100,19 +100,19 @@ Toggle corpses reacting to barrel and rocket explosions. The default is <code><b
 Toggle corpses producing blood splats as they slide. The default is <code><b>on</b></code>.
 
 <code><b>r_detail</b></code><br>
-Toggle the graphic detail. The default is <code><b>high</b></code>.
+Toggle the graphic detail. The default is <code><b>high</b></code>. It is preferable to change this CVAR through the options menu.
 
 <code><b>r_floatbob</b></code><br>
 Toggle powerups bobbing up and down. The default is <code><b>on</b></code>.
 
 <code><b>r_gamma</b></code><br>
-The gamma correction level. The default is <code><b>0.75</b></code>.
+The gamma correction level. The default is <code><b>0.75</b></code>. It is preferable to change this CVAR by pressing <kbd>F11</kbd>.
 
 <code><b>r_homindicator</b></code><br>
 Toggle the “Hall of Mirrors” indicator. The default is <code><b>off</b></code>.
 
 <code><b>r_hud</b></code><br>
-Toggle the heads-up display when in widescreen mode. The default is <code><b>on</b></code>.
+Toggle the heads-up display when in widescreen mode. The default is <code><b>on</b></code>. It is preferable to change this CVAR by pressing <kbd>+</kbd> and <kbd>&ndash;</kbd> during a game.
 
 <code><b>r_liquid_animatedheight</b></code><br>
 Toggle vertically animated liquid sectors. The default is <code><b>on</b></code>.
@@ -188,4 +188,3 @@ The position of the window on the desktop. The default is <code><b>centered</b><
 
 <code><b>vid_windowsize</b></code><br>
 The size of the window on the desktop. The default is <code><b>640×480</b></code>.
-
