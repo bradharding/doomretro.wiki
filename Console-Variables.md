@@ -92,7 +92,7 @@ Toggle corpses being randomly mirrored.
 Toggle blood splats around corpses when a map is loaded.
 
 <code><b>r_corpses_slide</b></code><br>
-Toggle corpses reacting to explosions from rockets and barrels.
+Toggle corpses reacting to barrel and rocket explosions.
 
 <code><b>r_corpses_smearblood</b></code><br>
 Toggle corpses producing blood splats as they slide.
