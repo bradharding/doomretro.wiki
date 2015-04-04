@@ -49,7 +49,7 @@ CVAR | Default | Description
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggle sprites casting shadows.
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggle translucency in sprites.
 <code><b>runcount</b></code> | <code><b>0</b></code> | The number of times <i>DOOM RETRO</i> has been run.
-<code><b>s_maxslicetime</b></code> | <code><b>28</b></code> | The maximum slice time of sound effects in milliseconds..
+<code><b>s_maxslicetime</b></code> | <code><b>28</b></code> | The maximum slice time of sound effects in milliseconds.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>“”</b></code> | The path of Timidity’s configuration file.
