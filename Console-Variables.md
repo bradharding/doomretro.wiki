@@ -5,7 +5,6 @@ CVAR | Default | Description
 <code><b>am_followmode</b></code> | <code><b>off</b></code> | Toggle follow mode in the automap.
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggle the grid in the automap.
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggle rotate mode in the automap.
-<code><b>com_allowconsole</b></code> | <code><b>off</b></code> | Toggle allowing the console to be opened with only the <kbd>~</kbd> key.
 <code><b>com_showfps</b></code> | <code><b>off</b></code> | Toggle showing the average frames per second.
 <code><b>com_showmemoryusage</b></code> | <code><b>off</b></code> | Toggle showing the memory usage.
 <code><b>conback</b></code> | <code><b>“FLOOR7_2”</b></code> or <code><b>“GRNROCK”</b></code> | The flat used for the console’s background.
