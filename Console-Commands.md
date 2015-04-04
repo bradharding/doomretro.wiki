@@ -25,22 +25,22 @@ Exit the current map.
 Give items to the player.
 
 <code><b>god</b> [<b>on</b>|<b>off</b>]</code><br>
-Toggle god mode on/off.
+Toggle god mode.
 
 <code><b>help</b></code><br>
 Display the help screen.
 
-<code><b>kill</b> [<b>monsters</b>|<i>type</i>]</code><br>
+<code><b>kill</b> [<b>all</b>|<i>type</i>]</code><br>
 Kill the player, all monsters or a type of monster.
 
 <code><b>map</b> <b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code><br>
 Warp to a map.
 
 <code><b>noclip</b> [<b>on</b>|<b>off</b>]</code><br>
-Toggle no clipping mode on/off.
+Toggle no clipping mode.
 
 <code><b>notarget</b> [<b>on</b>|<b>off</b>]</code><br>
-Toggle no target mode on/off.
+Toggle no target mode.
 
 <code><b>quit</b></code><br>
 Quit <i>DOOM RETRO</i>.
