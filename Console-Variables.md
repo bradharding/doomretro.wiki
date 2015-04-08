@@ -7,7 +7,6 @@ CVAR | Default | Description
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggle rotate mode in the automap.
 <code><b>com_showfps</b></code> | <code><b>off</b></code> | Toggle showing the average frames per second.
 <code><b>com_showmemoryusage</b></code> | <code><b>off</b></code> | Toggle showing the memory usage.
-<code><b>conback</b></code> | <code><b>“FLOOR7_2”</b></code> or <code><b>“GRNROCK”</b></code> | The flat used for the console’s background.
 <code><b>episode</b></code> | 0 | The currently selected episode in the menu.
 <code><b>expansion</b></code> | 0 | The currently selected expansion in the menu.
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since <i>DOOM RETRO</i> started.
