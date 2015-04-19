@@ -7,25 +7,26 @@ CVAR | Default | Description
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggle rotate mode in the automap.
 <code><b>com_showfps</b></code> | <code><b>off</b></code> | Toggle showing the average frames per second.
 <code><b>com_showmemoryusage</b></code> | <code><b>off</b></code> | Toggle showing the memory usage.
-<code><b>episode</b></code> | 0 | The currently selected episode in the menu.
-<code><b>expansion</b></code> | 0 | The currently selected expansion in the menu.
+<code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
+<code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since <i>DOOM RETRO</i> started.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggle swapping the gamepad’s left and right thumbsticks.
-<code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggle whether XInput gamepads vibrate when the player fires a weapon, or is injured..
+<code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggle vibration for XInput gamepads.
 <code><b>iwadfolder</b></code> | <code><b>“”</b></code> | The folder where an IWAD file was last opened.
 <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the +use action.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
-<code><b>mapfixes</b></code> | <code><b>on</b></code> | Toggle whether fixes are applied to maps when they are loaded.
+<code><b>mapfixes</b></code> | <code><b>on</b></code> | Toggle applying of fixes to maps when they are loaded.
 <code><b>maptime</b></code> | <code><b>00:00:00</b></code> | The time spent in the current or previous map.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggle messages.
+<code><b>playername</b></code> | <code><b>“you”</b></code> | The name of the player used in messages.
 <code><b>pm_alwaysrun</b></code> | <code><b>off</b></code> | Toggle always run.
-<code><b>pm_centerweapon</b></code> | <code><b>on</b></code> | Toggle the centering of the player’s weapon when firing..
+<code><b>pm_centerweapon</b></code> | <code><b>on</b></code> | Toggle the centering of the player’s weapon when firing.
 <code><b>pm_walkbob</b></code> | <code><b>75%</b></code> | The amount the player bobs when walking.
 <code><b>r_bloodsplats</b></code> | <code><b>unlimited</b></code> | The maximum amount of blood splats in a map.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggle brightmaps on certain wall textures.
@@ -52,14 +53,14 @@ CVAR | Default | Description
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>“”</b></code> | The path of Timidity’s configuration file.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
-<code><b>spritefixes</b></code> | <code><b>on</b></code> | Toggle whether fixes are applied to sprites.
-<code><b>vid_capfps</b></code> | <code><b>on</b></code> | Toggle whether the framerate is capped at 35 FPS.
+<code><b>spritefixes</b></code> | <code><b>on</b></code> | Toggle applying fixes to sprite offsets.
+<code><b>vid_capfps</b></code> | <code><b>on</b></code> | Toggle capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggle between fullscreen and a window.
 <code><b>vid_scaledriver</b></code> | <code><b>“opengl”</b></code> | The driver used to scale the display.
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale the display.
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen.
-<code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization.
+<code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization with display’s refresh rate.
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggle widescreen mode.
 <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop. 
 <code><b>vid_windowsize</b></code> | <code><b>640×480</b></code> | The size of the window on the desktop.
