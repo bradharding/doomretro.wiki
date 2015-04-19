@@ -9,7 +9,7 @@ CMD | Description
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Display a list of console variables.
 <code><b>endgame</b></code> | End a game.
 <code><b>exitmap</b></code> | Exit the current map.
-<code><b>give</b> <b>all</b>&#124;<b>backpack</b>&#124;<b>health</b>&#124;<b>weapon</b>&#124;<b>ammo</b>&#124;<b>armor</b>&#124;<b>keys</b> </code> | Give items to the player.
+<code><b>give</b> <i>items</i> </code> | Give items to the player.
 <code><b>god</b> [<b>on</b>&#124;<b>off</b>]</code> | Toggle god mode.
 <code><b>help</b></code> | Display the help screen.
 <code><b>kill</b> [<b>all</b>&#124;<i>type</i>]</code> | Kill the player, all monsters or a type of monster.
