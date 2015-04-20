@@ -11,7 +11,9 @@
 4.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
 4.2. [Using a Mouse](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-mouse)<br>
 4.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)
-5. [Changing Settings](https://github.com/bradharding/doomretro/wiki/Changing-Settings)<br>
+5. [The Console](https://github.com/bradharding/doomretro/wiki/The-Console)<br>
+5.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
+5.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
 6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
 7. [Support](https://github.com/bradharding/doomretro/wiki/Support)
 8. [License](https://github.com/bradharding/doomretro/wiki/License)
