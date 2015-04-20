@@ -15,6 +15,8 @@
 - [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
+- [x] A console.
+- [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
 - [x] All blood spilt leaves splats on the floor.
