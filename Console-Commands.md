@@ -12,7 +12,7 @@ Command | Description
 <code><b>give</b>&nbsp;<i>items</i></code> | Give items to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle god mode.
 <code><b>help</b></code> | Display the help screen.
-<code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>type</i>]</code> | Kill the player, all monsters or a type of monster.
+<code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[type](https://github.com/bradharding/doomretro/wiki/Types-of-Monsters)</i>]</code> | Kill the player, all monsters or a [type of monster](https://github.com/bradharding/doomretro/wiki/Types-of-Monsters).
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warp to a map.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no clipping mode.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no target mode.
