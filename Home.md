@@ -15,7 +15,7 @@
 - [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A console.
+- [x] A console where all additional settings can be changed, keeping the options menu barebones and consistent with the original *DOOM*.
 - [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
@@ -32,7 +32,6 @@
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*.
 - [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
-- [x] All additional settings can be changed in a `doomretro.cfg` file, keeping the options menu barebones, and consistent with the original *DOOM*.
 - [x] Various rendering improvements:
   - The removal of many “firelines” and “slime trails”,
   - The removal of “sparkles” along the bottom edge of doors,
