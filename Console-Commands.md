@@ -1,5 +1,3 @@
-### This page is under construction.
-
 Command | Description
 ------- | -----------
 <code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Bind an [<i>action</i>](#action) to a [<i>control</i>](#control).
@@ -9,7 +7,7 @@ Command | Description
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Display a list of console variables.
 <code><b>endgame</b></code> | End a game.
 <code><b>exitmap</b></code> | Exit the current map.
-<code><b>give</b>&nbsp;<i>[items](#items)</i></code> | Give <i>[items](#items)</i> to the player.
+<code><b>give</b>&nbsp;<i>item</i></code> | Give <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code> or <code><b>all</b></code> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle god mode.
 <code><b>help</b></code> | Display the help screen.
 <code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[monster](#monster)</i>]</code> | Kill the player, all monsters or a type of <i>[monster](#monster)</i>.
