@@ -1,5 +1,3 @@
-### This page is under construction.
-
 CVAR | Default | Description
 ---- | ------- | -----------
 <code><b>am_followmode</b></code> | <code><b>off</b></code> | Toggle follow mode in the automap.
