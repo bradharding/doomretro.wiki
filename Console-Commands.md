@@ -12,7 +12,7 @@ Command | Description
 <code><b>give</b>&nbsp;<i>[items](#items)</i></code> | Give <i>[items](#items)</i> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle god mode.
 <code><b>help</b></code> | Display the help screen.
-<code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[type](#type)</i>]</code> | Kill the player, all monsters or a <i>[type](#type)</i> of monster.
+<code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[monster](#monster)</i>]</code> | Kill the player, all monsters or a type of <i>[monster](#monster)</i>.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warp to a map.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no clipping mode.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no target mode.
@@ -36,3 +36,9 @@ Command | Description
 <i><a name="control"></a>[control](#control)</i> |
 ---------------------------------- |
 <code><b>0</b></code> to <code><b>9</b></code>, <code><b>a</b></code> to <code><b>z</b></code>, <code><b>-</b></code>, <code><b>+</b></code>, <code><b>=</b></code>, <code><b>backspace</b></code>, <code><b>tab</b></code>, <code><b>[</b></code>, <code><b>enter</b></code>, <code><b>]</b></code>, <code><b>ctrl</b></code>, <code><b>;</b></code>, <code><b>'</b></code>, <code><b>shift</b></code>, <code><b>\</b></code>, <code><b>,</b></code>, <code><b>.</b></code>, <code><b>/</b></code>, <code><b>alt</b></code>, <code><b>space</b></code>, <code><b>scrolllock</b></code>, <code><b>home</b></code>, <code><b>up</b></code>, <code><b>pageup</b></code>, <code><b>left</b></code>, <code><b>right</b></code>, <code><b>end</b></code>, <code><b>down</b></code>, <code><b>pagedown</b></code>, <code><b>insert</b></code>, <code><b>delete</b></code>, <code><b>mouse1</b></code>, <code><b>mouse2</b></code>, <code><b>mouse3</b></code>, <code><b>mouse4</b></code>, <code><b>mouse5</b></code>, <code><b>mouse6</b></code>, <code><b>mouse7</b></code>, <code><b>mouse8</b></code>, <code><b>wheelup</b></code>, <code><b>wheeldown</b></code>, <code><b>dpadup</b></code>, <code><b>dpaddown</b></code>, <code><b>dpadleft</b></code>, <code><b>dpadright</b></code>, <code><b>start</b></code>, <code><b>back</b></code>, <code><b>leftthumb</b></code>, <code><b>rightthumb</b></code>, <code><b>leftshoulder</b></code>, <code><b>rightshoulder</b></code>, <code><b>lefttrigger</b></code>, <code><b>righttrigger</b></code>, <code><b>gamepad1</b></code>, <code><b>gamepad2</b></code>, <code><b>gamepad3</b></code>, <code><b>gamepad4</b></code> |
+
+<br>
+
+<i><a name="monster"></a>[monster](#monster)</i> |
+---------------------------------- |
+<code><b>arachnotron</b></code>, <code><b>archvile</b></code>, <code><b>baronofhell</b></code>, <code><b>cacodemon</b></code>, <code><b>cyberdemon</b></code>, <code><b>demon</b></code>, <code><b>heavyweapondude</b></code>, <code><b>hellknight</b></code>, <code><b>iconofsin</b></code>, <code><b>imp</b></code>, <code><b>lostsoul</b></code>, <code><b>mancubus</b></code>, <code><b>painelemental</b></code>, <code><b>revenant</b></code>, <code><b>shotgunguy</b></code>, <code><b>spectre</b></code>, <code><b>spidermastermind</b></code>, <code><b>wolfensteinss</b></code>, <code><b>zombieman</b></code> |
