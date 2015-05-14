@@ -11,12 +11,16 @@ Command | Description
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle god mode.
 <code><b>help</b></code> | Display the help screen.
 <code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[monster](#monster)</i>]</code> | Kill the player, all monsters or a type of <i>[monster](#monster)</i>.
+<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Load a game from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warp to a map.
+<code><b>maplist</b></code> | Display a list of the available maps.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no clipping mode.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no target mode.
 <code><b>quit</b></code> | Quit <i>DOOM RETRO</i>.
 <code><b>resurrect</b></code> | Resurrect the player.
+<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Save a game to a file.
 <code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawn a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
+<code><b>thinglist</b></code> | Display a list of things in the current map.
 <code><b>totalitems</b></code> | Show the number of items in the current map.
 <code><b>totalkills</b></code> | Show the number of monsters to kill in the current map.
 <code><b>totalmapped</b></code> | Show the amount of the current map that has been mapped.
