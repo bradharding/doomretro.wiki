@@ -1,6 +1,3 @@
-![](http://1.bp.blogspot.com/-XcEjTtLugTQ/Uwey9Mms14I/AAAAAAAAEno/Z9_8h5mzHH4/s1600/title.png)
-<br>
-
 1. [Introduction](https://github.com/bradharding/doomretro/wiki)<br>
 1.1. [Features](https://github.com/bradharding/doomretro/wiki#features)<br>
 1.2. [Screenshots](https://github.com/bradharding/doomretro/wiki#screenshots)<br>
