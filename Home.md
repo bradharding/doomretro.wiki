@@ -12,9 +12,9 @@
 #### Features
 
 - [x] A simple and convenient WAD launcher.
-- [x] A 256-color software renderer.
 - [x] Uses version 2.0.3 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
+- [x] A 256-color software renderer, displayed using hardware acceleration (OpenGL or DirectX).
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A console where all additional settings can be changed, keeping the options menu barebones and consistent with the original *DOOM*.
