@@ -13,6 +13,7 @@
 
 - [x] A simple and convenient WAD launcher.
 - [x] A 256-color software renderer.
+- [x] Uses version 2.0.3 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
@@ -23,29 +24,36 @@
 - [x] All blood spilt leaves splats on the floor.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
 - [x] Dynamic shadows are cast by monsters.
-- [x] Liquid sectors rise and fall.
-- [x] Objects are partially submerged, and rise and fall, and the player’s view lowered, when in liquid.
-- [x] Brightmaps for wall textures.
+- [x] Liquid sectors bob up and down.
+- [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
+- [x] Brightmaps for certain wall textures.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
-- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*.
-- [x] Specific support for *Chex Quest*, *HacX: Twitch ‘n Kill*, and episodes 1 and 2 of *Back to Saturn X*.
+- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes *No Rest For The Living*.
+- [x] Specific support for:
+  - *Chex Quest*,
+  - *HacX: Twitch ‘n Kill*,
+  - *Back To Saturn X E1: Get Out Of My Stations*,
+  - *Back To Saturn X E2: Tower In The Fountain Of Sparks*.
 - [x] Various rendering improvements:
   - The removal of many “firelines” and “slime trails”,
   - The removal of “sparkles” along the bottom edge of doors,
   - Better drawn floors and ceilings,
   - Changes in height are drawn more accurately,
+  - Smoother lighting,
   - Tweaks have been made to the status bar,
- - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
+  - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Better keyboard support:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - Use of the <kbd>CAPSLOCK</kbd> key to “always run”,
   - The <kbd>WINDOWS</kbd> key is disabled.
-- [x] Support  for DirectInput and XInput controllers, with haptic feedback for XInput controllers when the player is injured or fires a weapon, that can be connected in the middle of a game.
+- [x] Support for DirectInput and XInput gamepads:
+  - Haptic feedback for XInput gamepads when the player is injured or fires a weapon,
+  - Gamepads can be connected in the middle of a game.
 - [x] Better mouse support:
   - Higher allowable mouse sensitivity,
   - Vertical mouse movement is disabled by default,
