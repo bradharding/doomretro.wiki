@@ -62,5 +62,5 @@ CVAR | Default | Description
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>x</b><i>height</i></code>).
 <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization with display’s refresh rate.
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggle widescreen mode.
-<code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop(<code><b>centered</b></code> or <code><i>width</i><b>,</b><i>height</i></code>). 
+<code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><i>width</i><b>,</b><i>height</i></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>640×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>x</b><i>height</i></code>).
