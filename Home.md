@@ -31,13 +31,13 @@
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *Doom* are either raised or removed completely.
-- [x] Support for *DeHackEd* files and lumps, including those with *Boom* extensions.
+- [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*Boom* extensions](http://doomwiki.org/wiki/BEX).
 - [x] Specific support for the *BFG Editions* of *Doom* and *Doom II*, which includes *No Rest For The Living*.
 - [x] Specific support for:
-  - *Chex Quest*,
-  - *HacX: Twitch ‘n Kill*,
-  - *Back To Saturn X E1: Get Out Of My Stations*,
-  - *Back To Saturn X E2: Tower In The Fountain Of Sparks*.
+  - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
+  - [*HacX: Twitch ‘n Kill*](http://doomwiki.org/wiki/Hacx),
+  - [*Back To Saturn X E1: Get Out Of My Stations*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_1),
+  - [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_2).
 - [x] Various rendering improvements:
   - The removal of many “firelines” and “slime trails”,
   - The removal of “sparkles” along the bottom edge of doors,
