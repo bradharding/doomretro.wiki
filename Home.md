@@ -1,28 +1,28 @@
 ![](http://4.bp.blogspot.com/-6HUkUFoRtKU/VWAwZAFkQfI/AAAAAAAAFLM/fGD-zcr8eTQ/s1600/wikititle.png)
 
 #### Introduction
-*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail and restraint that isn’t necessarily present in other source ports, while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*Doom Retro* is the classic, refined *Doom* source port. It represents what I want *Doom* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail and restraint that isn’t necessarily present in other source ports, while still upholding a deference for that classic, nostalgic *Doom* experience we all hold dear.
 
-*DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
+*Doom Retro’s* source code is forked from [*Chocolate Doom*](http://www.chocolate-doom.org) with enhancements from other *Doom* source ports, as well as several original ideas.
 
-*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “vanilla” and “limit removing” WAD files, but please note that in order to implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+*Doom Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “vanilla” and “limit removing” WAD files. Please note that in order to implement certain features, and due to the nature of *Doom* demos, demo recording and playback have been disabled.
 
-*DOOM RETRO* is singleplayer only. It runs in Windows XP and up, and in Linux under Wine.
+*Doom Retro* is singleplayer only. It runs in Windows XP and up, and in Linux under Wine.
 <br><br>
 #### Features
 
 - [x] A simple and convenient WAD launcher.
 - [x] Uses version 2.0.3 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
-- [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
+- [x] A resolution of 640×400 that is twice the resolution of the original *Doom*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, displayed using hardware acceleration (OpenGL or Direct3D).
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A console where all additional settings can be changed, keeping the options menu barebones and consistent with the original *DOOM*.
+- [x] A console where all additional settings can be changed, keeping the options menu barebones and consistent with the original *Doom*.
 - [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
 - [x] All blood spilt leaves splats on the floor.
-- [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, and Spectres have “fuzzy” blood.
+- [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, Spectres have “fuzzy” blood, and Lost Souls have no blood.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
@@ -30,9 +30,9 @@
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
-- [x] The limits of the original *DOOM* are either raised or removed completely.
-- [x] Support for DeHackEd files and lumps, including those with BOOM extensions.
-- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes *No Rest For The Living*.
+- [x] The limits of the original *Doom* are either raised or removed completely.
+- [x] Support for *DeHackEd* files and lumps, including those with *Boom* extensions.
+- [x] Specific support for the *BFG Editions* of *Doom* and *Doom II*, which includes *No Rest For The Living*.
 - [x] Specific support for:
   - *Chex Quest*,
   - *HacX: Twitch ‘n Kill*,
@@ -46,7 +46,7 @@
   - Smoother lighting,
   - Tweaks have been made to the status bar,
   - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
-- [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] A majority of the [“bugs” from the original *Doom*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Better keyboard support:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - Use of the <kbd>CAPSLOCK</kbd> key to “always run”,
