@@ -7,7 +7,7 @@ CVAR | Default | Description
 <code><b>com_showmemoryusage</b></code> | <code><b>off</b></code> | Toggle showing the memory usage.
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
-<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since <i>DOOM RETRO</i> started.
+<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *Doom Retro* started.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
@@ -45,7 +45,7 @@ CVAR | Default | Description
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size.
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggle sprites casting shadows.
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggle translucency in sprites.
-<code><b>runcount</b></code> | <code><b>0</b></code> | The number of times <i>DOOM RETRO</i> has been run.
+<code><b>runcount</b></code> | <code><b>0</b></code> | The number of times *Doom Retro* has been run.
 <code><b>s_maxslicetime</b></code> | <code><b>28</b></code> | The maximum slice time of sound effects in milliseconds.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
