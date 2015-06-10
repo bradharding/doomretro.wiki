@@ -1,14 +1,14 @@
 Parameter              | Description
 -----------------------|---------------------------------------------------------------------------
-<code><b>–BEX</b> <i>filename</i><b>.bex</b></code>        |Load a DeHackEd file with BOOM extensions.
-<code><b>–DEH</b> <i>filename</i><b>.deh</b></code>        |Load a DeHackEd file.
+<code><b>–BEX</b> <i>filename</i><b>.bex</b></code>        |Load a *DeHackEd* file with *Boom* extensions.
+<code><b>–DEH</b> <i>filename</i><b>.deh</b></code>        |Load a *DeHackEd* file.
 <code><b>–EPISODE</b> <i>episode</i></code>     |Autostart a game on a specific episode.
 <code><b>–EXPANSION</b> <i>expansion</i></code> |Autostart a game on a specific expansion.
 <code><b>–FAST</b></code>                |Fast monsters.
 <code><b>–FILE</b> <i>filename</i><b>.wad</b></code>       |Load a PWAD file.
 <code><b>–IWAD</b> <i>filename</i><b>.wad</b></code>       |Load an IWAD file.
 <code><b>–LOADGAME</b> savegame</code>   |Load a previously saved game.
-<code><b>–NODEH</b></code>               |Disable loading of DEHACKED lumps.
+<code><b>–NODEH</b></code>               |Disable loading of `DEHACKED` lumps.
 <code><b>–NOMONSTERS</b></code>          |Disable monsters.
 <code><b>–NOMUSIC</b></code>             |Disable music.
 <code><b>–NOSFX</b></code>               |Disable SFX.
