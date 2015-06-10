@@ -16,7 +16,7 @@ Command | Description
 <code><b>maplist</b></code> | Display a list of the available maps.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no clipping mode.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggle no target mode.
-<code><b>quit</b></code> | Quit <i>DOOM RETRO</i>.
+<code><b>quit</b></code> | Quit <i>Doom Retro</i>.
 <code><b>resurrect</b></code> | Resurrect the player.
 <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Save a game to a file.
 <code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawn a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
