@@ -6,7 +6,7 @@ CVAR | Default | Description
 <code><b>configfile</b></code> | <code><b>“doomretro.cfg”</b></code> | The path of the configuration file.
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
-<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *Doom Retro* started.
+<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM RETRO* started.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
