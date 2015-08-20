@@ -60,7 +60,7 @@ CVAR | Default | Description
 <code><b>vid_capfps</b></code> | <code><b>on</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<code><b>vid_scaledriver</b></code> | <code><b>“”</b></code> | The driver used to scale the display (<code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
+<code><b>vid_scaledriver</b></code> | <code><b>“”</b></code> | The driver used to scale the display (<code><b>“”</b></code>, <code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale the display (<code><b>“nearest”</b></code> or <code><b>“linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>x</b><i>height</i></code>).
 <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles the display of the average frames per second.
