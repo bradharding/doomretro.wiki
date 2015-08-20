@@ -52,7 +52,7 @@ CVAR | Default | Description
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles translucency in sprites.
 <code><b>runcount</b></code> | <code><b>0</b></code> | The number of times *DOOM RETRO* has been run.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
-<code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of sound effects.
+<code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>“”</b></code> | The path of Timidity’s configuration file.
 <code><b>savegamefolder</b></code> | <code><b>“”</b></code> | The folder where savegames are saved.
