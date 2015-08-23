@@ -6,7 +6,11 @@ While the console is open, there are a few keys and key combinations that have a
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
-<kbd>PGUP</kbd> and <kbd>PGDN</kbd>                  | Scroll the console up and down.
-<kbd>&uarr;</kbd> and <kbd>&darr;</kbd>              | Cycle through a history of recently typed commands.
+<kbd>PGUP</kbd>                                      | Scroll the console up.
+<kbd>PGDN</kbd>                                      | Scroll the console down.
+<kbd>HOME</kbd>                                      | Move the text caret to the start of the input, or scroll to the top of the console.
+<kbd>HOME</kbd>                                      | Move the text caret to the end of the input, or scroll to the end of the console.
+<kbd>&uarr;</kbd>                                    | Cycle up through a history of recently typed commands.
+<kbd>&darr;</kbd>                                    | Cycle down through a history of recently typed commands.
 <kbd>TAB</kbd>                                       | You can type the first part of a command or CVARs and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete the partial command with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all matching commands and CVARs until you find the one you want.
 <kbd>~</kbd>                                         | Close the console and return to the game.
