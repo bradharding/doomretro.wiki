@@ -34,6 +34,7 @@
 - [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*Boom* extensions](http://doomwiki.org/wiki/BEX).
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes *No Rest For The Living*.
 - [x] Specific support for:
+  - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [*HacX: Twitch ‘n Kill*](http://doomwiki.org/wiki/Hacx),
   - [*Back To Saturn X E1: Get Out Of My Stations*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_1),
