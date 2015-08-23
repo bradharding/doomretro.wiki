@@ -31,7 +31,7 @@
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
-- [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*Boom* extensions](http://doomwiki.org/wiki/BEX).
+- [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
 - [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes *No Rest For The Living*.
 - [x] Specific support for:
   - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
