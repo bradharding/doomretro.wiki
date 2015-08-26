@@ -3,7 +3,7 @@ As with all *DOOM* source ports, *DOOM RETRO* doesn’t come with any actual map
 <br>
 <br>
 #### Using the WAD Launcher
-![](http://1.bp.blogspot.com/-TWpclD8a6WQ/VdbfLs47EjI/AAAAAAAAFQg/ZFVk5SyQMh4/s1600/wads.png)<br>
+![](http://1.bp.blogspot.com/-SUJSfonmwXw/Vd2bwNXxp9I/AAAAAAAAFQ4/8fKa1jeRf3o/s1600/wads.png)<br>
 The simplest way to start a game in *DOOM RETRO* is to just double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM RETRO* supports:
 
 IWAD File<sup>[1](#1)</sup>   |Game
