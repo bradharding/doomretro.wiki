@@ -3,6 +3,7 @@ CVAR | Default | Description
 <code><b>am_followmode</b></code> | <code><b>off</b></code> | Toggles follow mode in the automap.
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the automap.
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the automap.
+<code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the console.
 <code><b>configfile</b></code> | <code><b>“doomretro.cfg”</b></code> | The path of the configuration file.
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
@@ -42,6 +43,7 @@ CVAR | Default | Description
 <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles the bottom of sprites being clipped in liquid sectors.
+<code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player's view in liquid sectors.
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>x</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring weapons dropped by monsters.
