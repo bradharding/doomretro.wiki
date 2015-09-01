@@ -1,6 +1,6 @@
 *DOOM RETRO’s* console is a command-line interface that displays system and player messages, and allows the player to enter [commands](https://github.com/bradharding/doomretro/wiki/Console-Commands) and change [variables](https://github.com/bradharding/doomretro/wiki/Console-Variables). It may be accessed at any time by pressing the <kbd>~</kbd> key. When pressed, the console will appear from the top of the screen and extend downwards to cover half the player’s view, halting any gameplay. Commands may then be typed directly at the prompt in the console.
 
-![](http://1.bp.blogspot.com/-qk6c7y_bR9U/VdbfLg5SexI/AAAAAAAAFQc/DB20VWJW6wk/s1600/console.png)
+![](http://3.bp.blogspot.com/-1rrQ26rEbso/VeYnJu0LhuI/AAAAAAAAFRo/nhx_wbPivsA/s1600/4.png)
 
 While the console is open, there are a few keys and key combinations that have a special function:
 
