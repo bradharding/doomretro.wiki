@@ -1,7 +1,7 @@
 ![](http://4.bp.blogspot.com/-6HUkUFoRtKU/VWAwZAFkQfI/AAAAAAAAFLM/fGD-zcr8eTQ/s1600/wikititle.png)
 
 #### Introduction
-*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. It’s a meticulously crafted expression in restrained design. I’ve strived to implement a set of features and a certain level of attention to detail and restraint that isn’t necessarily present in other source ports, while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
 *DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
