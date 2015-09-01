@@ -5,7 +5,7 @@
 
 *DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
-*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “vanilla”, “limit removing” and “*BOOM*-compatible” WAD files. Please note that in order to implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “vanilla”, “limit removing” and “*BOOM*-compatible” WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
 *DOOM RETRO* is singleplayer only. It runs in Windows XP and up, and its source code is compilable under Linux and OSX.
 <br><br>
@@ -17,7 +17,7 @@
 - [x] A 256-color software renderer, displayed using hardware acceleration (Direct3D or OpenGL).
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A console where all additional settings can be changed, keeping the options menu barebones and consistent with the original *DOOM*.
+- [x] A powerful console where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
 - [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
