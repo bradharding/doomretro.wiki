@@ -57,9 +57,9 @@ Turning is handled by moving the mouse left and right, or strafing while holding
 <br>
 <br>
 #### Using a Gamepad
-*DOOM RETRO* supports modern XInput and DirectInput gamepads such as the [Microsoft XBOX 360 Controller](http://www.xbox.com/en-US/Xbox360/Accessories/Controllers/xbox360controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
+*DOOM RETRO* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox One Wireless Controller](http://www.xbox.com/en-AU/xbox-one/accessories/controllers/wireless-controller-and-play-and-charge-kit) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
 
-![](http://1.bp.blogspot.com/-2CTYiGLHzNc/Uie-Th3a6jI/AAAAAAAAD7k/FBVPxpXEU3c/s1600/gamepad.png)
+![](http://1.bp.blogspot.com/-mT0u5H20djY/Vedv1mc2YSI/AAAAAAAAFR8/GdonEh03_XY/s1600/gamepad.png)
 <br>
 <br>
 ---
