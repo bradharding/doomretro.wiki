@@ -1,5 +1,5 @@
 <br>
-You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of the controls can be [configured](https://github.com/bradharding/doomretro/wiki/The-Console) by using the `bind` command in *DOOM RETRO’s* console.
+You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` command in *DOOM RETRO’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <br>
 <br>
 #### Using the Keyboard
@@ -53,12 +53,7 @@ Control                                              | Action
 <br>
 <br>
 #### Using a Mouse
-Turning is handled by moving the mouse left and right, or strafing while holding down the <kbd>ALT</kbd> key. There is no forward or back mouse movement. Here’s a list of the default mouse controls:
-
-Control                                | Action
--------------------------------------- | ---------------------
-MOUSEWHEEL UP/DOWN                     | Previous/Next Weapon
-LEFT MOUSE BUTTON                      | Fire
+Turning is handled by moving the mouse left and right, or strafing while holding down the <kbd>ALT</kbd> key. By default, there is no forward or back mouse movement. The left mouse button is used to fire, and the mousewheel is used to select the next/previous weapon.
 <br>
 <br>
 #### Using a Gamepad
