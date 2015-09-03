@@ -5,13 +5,15 @@
 
 *DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
-*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports “vanilla”, “limit removing” and “*BOOM*-compatible” WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
 *DOOM RETRO* is singleplayer only. It runs in Windows XP and up, and its source code is compilable under Linux and OSX.
+
+The latest version of *DOOM RETRO* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br><br>
 #### Features
 
-- [x] A simple and convenient WAD launcher.
+- [x] A simple and convenient built-in WAD launcher.
 - [x] Uses version 2.0.4 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, displayed using hardware acceleration (Direct3D or OpenGL).
