@@ -7,7 +7,7 @@
 
 *DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
-*DOOM RETRO* is singleplayer only. It runs in Windows XP and up, and its source code is compilable under Linux and OSX.
+*DOOM RETRO* is singleplayer only. It is compiled using [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) and runs in Windows XP and above. Its source code is compilable under Linux and OSX.
 
 The latest version of *DOOM RETRO* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br><br>
@@ -68,13 +68,13 @@ The latest version of *DOOM RETRO* may be downloaded [here](https://github.com/b
   - Monsters stuck in each other.
 - [x] Updated help screens.
 - [x] Significant changes have been made to the automap:
-  - The automap now updates dynamically,
-  - A rotate mode toggled on/off using the <kbd>R</kbd> key, 
-  - Thing triangles are scaled based on the things’ sizes,
-  - Wider solid walls that are drawn over other walls,
-  - Lines don’t glitch along edges of the screen,
-  - Secrets are drawn correctly as they are discovered.
-- [x] Several improvements to the menu and message systems.
+  - The automap updates dynamically,
+  - A rotate mode that can be toggled on/off using the <kbd>R</kbd> key, 
+  - Thing triangles are scaled based on the sizes of the things they represent,
+  - Solid walls are twice as wide and are drawn over other walls,
+  - Lines don’t glitch along the edges of the screen,
+  - Secrets are drawn correctly as they are discovered by the player.
+- [x] Several improvements have been made to the menu and message systems.
 - [x] Better screenshots (saved as BMP instead of PCX, actual size of screen resolution, limit removed).
 - [x] Several improvements to monster animations.
 
