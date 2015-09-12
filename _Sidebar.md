@@ -13,5 +13,6 @@
 5.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 5.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
 6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-7. [Support](https://github.com/bradharding/doomretro/wiki/Support)
-8. [License](https://github.com/bradharding/doomretro/wiki/License)
+7. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
+8. [Support](https://github.com/bradharding/doomretro/wiki/Support)
+9. [License](https://github.com/bradharding/doomretro/wiki/License)
