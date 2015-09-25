@@ -1,15 +1,15 @@
 ![](http://4.bp.blogspot.com/-6HUkUFoRtKU/VWAwZAFkQfI/AAAAAAAAFLM/fGD-zcr8eTQ/s1600/wikititle.png)
 
 #### Introduction
-*DOOM RETRO* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM RETRO’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
+*DOOM Retro’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
-*DOOM RETRO* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+*DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
-*DOOM RETRO* is singleplayer only. It is compiled using [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) and runs in Windows XP and above. Its source code is compilable under Linux and OSX.
+*DOOM Retro* is singleplayer only. It is compiled using [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) and runs in Windows XP and above. Its source code is compilable under Linux and OSX.
 
-The latest version of *DOOM RETRO* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
+The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br><br>
 #### Features
 
