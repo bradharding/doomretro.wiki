@@ -1,6 +1,6 @@
 Parameter              | Description
 -----------------------|---------------------------------------------------------------------------
-<code><b>–BEX</b> <i>filename</i><b>.bex</b></code>        |Load a *DeHackEd* file with *Boom* extensions.
+<code><b>–BEX</b> <i>filename</i><b>.bex</b></code>        |Load a *DeHackEd* file with *BOOM* extensions.
 <code><b>–DEH</b> <i>filename</i><b>.deh</b></code>        |Load a *DeHackEd* file.
 <code><b>–EPISODE</b> <i>episode</i></code>     |Autostart a game on a specific episode.
 <code><b>–EXPANSION</b> <i>expansion</i></code> |Autostart a game on a specific expansion.
