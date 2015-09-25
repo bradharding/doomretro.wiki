@@ -1,4 +1,4 @@
-Here’s a list of high-quality WADs that I recommend to play with *DOOM RETRO*:
+Here’s a list of high-quality WADs that I recommend to play with *DOOM Retro*:
 
 * [*Back To Basics*](http://www.doomworld.com/idgames/levels/doom/a-c/b2b.zip)
 * [*Back To Saturn X E1: Get Out Of My Stations*](http://www.doomworld.com/vb/thread/62529)
