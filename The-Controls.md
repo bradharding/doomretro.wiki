@@ -1,5 +1,5 @@
 <br>
-You can play *DOOM RETRO* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` command in *DOOM RETRO’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` command in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <br>
 <br>
 #### Using the Keyboard
@@ -57,7 +57,7 @@ Turning is handled by moving the mouse left and right, or strafing while holding
 <br>
 <br>
 #### Using a Gamepad
-*DOOM RETRO* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox One Wireless Controller](http://www.xbox.com/en-AU/xbox-one/accessories/controllers/wireless-controller-and-play-and-charge-kit) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
+*DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox One Wireless Controller](http://www.xbox.com/en-AU/xbox-one/accessories/controllers/wireless-controller-and-play-and-charge-kit) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
 
 ![](http://1.bp.blogspot.com/-mT0u5H20djY/Vedv1mc2YSI/AAAAAAAAFR8/GdonEh03_XY/s1600/gamepad.png)
 <br>
