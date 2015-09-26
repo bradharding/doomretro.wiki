@@ -1,4 +1,4 @@
-Here’s a list of assorted WADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*:
+Here’s a concise list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*:
 
 * [*Back To Basics*](http://www.doomworld.com/idgames/levels/doom/a-c/b2b.zip)
 * [*Back To Saturn X E1: Get Out Of My Stations*](http://www.doomworld.com/vb/thread/62529)
