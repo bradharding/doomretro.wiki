@@ -1,0 +1,1 @@
+If you enjoy *DOOM Retro* and would like to support its development by way of a donation, you may do so securely by visiting [paypal.me/doomretro](https://www.paypal.me/doomretro). Any amount will be greatly appreciated.
