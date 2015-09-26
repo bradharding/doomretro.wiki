@@ -15,4 +15,5 @@
 6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
 7. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
 8. [Support](https://github.com/bradharding/doomretro/wiki/Support)
-9. [License](https://github.com/bradharding/doomretro/wiki/License)
+9. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
+10. [License](https://github.com/bradharding/doomretro/wiki/License)
