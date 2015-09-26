@@ -61,7 +61,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Higher allowable mouse sensitivity,
   - Vertical mouse movement is disabled by default,
   - Use of the mousewheel to change weapons.
-- [x] Several hundred level-specific fixes:
+- [x] Several hundred level-specific fixes for the original *DOOM* IWADs:
   - Missing textures that cause floors and ceilings to “bleed”,
   - Wrong textures,
   - Monsters stuck in walls,
@@ -76,7 +76,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Secrets are drawn correctly as they are discovered by the player.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Better screenshots (saved as BMP instead of PCX, actual size of screen resolution, limit removed).
-- [x] Several improvements to monster animations.
+- [x] Several improvements have been made to monster animations.
 
 
 #### Screenshots
