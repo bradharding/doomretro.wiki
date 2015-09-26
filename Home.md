@@ -1,4 +1,4 @@
-![](http://4.bp.blogspot.com/-6HUkUFoRtKU/VWAwZAFkQfI/AAAAAAAAFLM/fGD-zcr8eTQ/s1600/wikititle.png)
+![](http://2.bp.blogspot.com/-l5DxDbQaMS4/VgYDyedjn2I/AAAAAAAAFUY/UqIPiuIbU9Q/s1600/wiki.png)
 
 #### Introduction
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
