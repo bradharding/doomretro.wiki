@@ -7,7 +7,7 @@ CVAR | Default | Description
 <code><b>configfile</b></code> | <code><b>“doomretro.cfg”</b></code> | The path of the configuration file.
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
-<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM RETRO* started.
+<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM Retro* started.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
@@ -52,7 +52,7 @@ CVAR | Default | Description
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size.
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles translucency in sprites.
-<code><b>runcount</b></code> | <code><b>0</b></code> | The number of times *DOOM RETRO* has been run.
+<code><b>runcount</b></code> | <code><b>0</b></code> | The number of times *DOOM Retro* has been run.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
