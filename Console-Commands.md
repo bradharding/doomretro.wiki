@@ -14,10 +14,10 @@ Command | Description
 <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warps to a map.
 <code><b>maplist</b></code> | Shows a list of the available maps.
-<code><b>mapstats</b></code> | Shows stats on the current map.
+<code><b>mapstats</b></code> | Shows statistics about the current map.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
-<code><b>playerstats</b></code> | Shows the player’s stats.
+<code><b>playerstats</b></code> | Shows statistics about the player.
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
 <code><b>resurrect</b></code> | Resurrects the player.
 <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
