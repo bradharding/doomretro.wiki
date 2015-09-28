@@ -1,6 +1,6 @@
 CVAR | Default | Description
 ---- | ------- | -----------
-<code><b>am_followmode</b></code> | <code><b>off</b></code> | Toggles follow mode in the automap.
+<code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the automap.
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the automap.
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the automap.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the console.
