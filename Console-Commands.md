@@ -18,7 +18,7 @@ Command | Description
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
 <code><b>playerstats</b></code> | Shows the player’s stats.
-<code><b>quit</b></code> | Quits <i>DOOM RETRO</i>.
+<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
 <code><b>resurrect</b></code> | Resurrects the player.
 <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
 <code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
