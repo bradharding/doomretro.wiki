@@ -1,0 +1,1 @@
+<sub>The information provided in this wiki is current as of *DOOM Retro v1.8.5*.</sub>
