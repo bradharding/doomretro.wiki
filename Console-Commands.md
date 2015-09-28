@@ -7,7 +7,7 @@ Command | Description
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of console variables.
 <code><b>endgame</b></code> | Ends a game.
 <code><b>exitmap</b></code> | Exits the current map.
-<code><b>give</b>&nbsp;<i>item</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code> or <code><b>all</b></code> to the player.
+<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code> or <code><b>all</b></code> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 <code><b>help</b></code> | Shows the help screen.
 <code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[monster](#monster)</i>]</code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
