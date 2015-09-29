@@ -53,7 +53,7 @@ Control                                              | Action
 <br>
 <br>
 #### Using a Mouse
-Turning is handled by moving the mouse left and right, or strafing while holding down the <kbd>ALT</kbd> key. By default, there is no forward or back mouse movement. The left mouse button is used to fire, and the mousewheel is used to select the next/previous weapon.
+Moving the mouse left and right will turn the player, or strafe while holding down the <kbd>ALT</kbd> key. By default, there is no forward or back mouse movement. The left mouse button is used to fire, and the mousewheel is used to select the next/previous weapon.
 <br>
 <br>
 #### Using a Gamepad
