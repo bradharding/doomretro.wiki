@@ -5,7 +5,7 @@
 
 *DOOM Retro’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
 
-*DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible WAD files. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
+*DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
 *DOOM Retro* is singleplayer only. It is compiled using [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) and runs in Windows XP and above. Its source code is compilable under Linux and OSX.
 
