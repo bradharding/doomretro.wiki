@@ -11,5 +11,5 @@ Here’s a concise list of assorted PWADs that I consider to be of a high standa
 * [*Reconstruction/Decomposition*](http://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc.zip) by Da Werecat,
 * [*Sunlust*](http://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust.zip) by Ribbiks and Dannebubinga,
 * [*Suspended In Dusk*](http://www.doomworld.com/idgames/levels/doom2/s-u/sid.zip) by Espi,
-* [*UAC Ultra*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra.zip) by 40oz and Super Jamie.
+* [*UAC Ultra*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra.zip) by 40oz and Super Jamie,
 * [*Valiant*](http://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant.zip) by Paul “skillsaw” DeBruyne.
