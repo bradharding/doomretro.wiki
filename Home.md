@@ -15,7 +15,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 
 - [x] A simple and convenient built-in WAD launcher.
 - [x] Uses version 2.0.4 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
-- [x] A resolution of 640×400 that is twice the resolution of the original *DOOM*, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
+- [x] A resolution of 640×400 (twice the resolution of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, displayed using hardware acceleration (Direct3D or OpenGL).
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
@@ -34,11 +34,11 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
-- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes *No Rest For The Living*.
+- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
 - [x] Specific support for:
   - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
-  - [*HacX: Twitch ‘n Kill*](http://doomwiki.org/wiki/Hacx),
+  - [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/),
   - [*Back To Saturn X E1: Get Out Of My Stations*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_1),
   - [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_2).
 - [x] Various rendering improvements:
@@ -55,7 +55,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Use of the <kbd>CAPSLOCK</kbd> key to “always run”,
   - The <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support for DirectInput and XInput gamepads:
-  - Haptic feedback for XInput gamepads when the player is injured or fires a weapon,
+  - Vibration of XInput gamepads when the player is injured or fires a weapon,
   - Gamepads can be connected in the middle of a game.
 - [x] Better mouse support:
   - Higher allowable mouse sensitivity,
