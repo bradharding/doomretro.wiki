@@ -4,7 +4,7 @@ CVAR | Default | Description
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the automap.
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the automap.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the console.
-<code><b>configfile</b></code> | <code><b>“doomretro.cfg”</b></code> | The path of the configuration file.
+<code><b>configfile</b></code> | <code><b>"doomretro.cfg"</b></code> | The path of the configuration file.
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM Retro* started.
@@ -13,14 +13,14 @@ CVAR | Default | Description
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 <code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for XInput gamepads.
-<code><b>iwadfolder</b></code> | <code><b>“C:\”</b></code> | The folder where an IWAD file was last opened.
+<code><b>iwadfolder</b></code> | <code><b>"C:\"</b></code> | The folder where an IWAD file was last opened.
 <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles messages.
-<code><b>playername</b></code> | <code><b>“you”</b></code> | The name of the player used in messages.
+<code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>pm_alwaysrun</b></code> | <code><b>off</b></code> | Toggles always run.
 <code><b>pm_centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 <code><b>pm_walkbob</b></code> | <code><b>75%</b></code> | The amount the player bobs when walking.
@@ -56,13 +56,13 @@ CVAR | Default | Description
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
-<code><b>s_timiditycfgpath</b></code> | <code><b>“”</b></code> | The path of Timidity’s configuration file.
+<code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of Timidity’s configuration file.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
 <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<code><b>vid_scaledriver</b></code> | <code><b>“”</b></code> | The driver used to scale the display (<code><b>“”</b></code>, <code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
-<code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale the display (<code><b>“nearest”</b></code> or <code><b>“linear”</b></code>).
+<code><b>vid_scaledriver</b></code> | <code><b>""</b></code> | The driver used to scale the display (<code><b>""</b></code>, <code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
+<code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code> or <code><b>"linear"</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>x</b><i>height</i></code>).
 <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles the display of the average frames per second.
 <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization with display’s refresh rate.
