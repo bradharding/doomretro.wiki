@@ -1,1 +1,1 @@
-If you enjoy *DOOM Retro* and would like to support its development by way of a donation, you may do so securely by visiting [paypal.me/doomretro](https://www.paypal.me/doomretro). Any amount will be greatly appreciated.
+If you enjoy *DOOM Retro* and would like to support its development by way of a donation, you may do so securely through **[paypal.me/doomretro](https://www.paypal.me/doomretro)**, or using [Bitcoin](https://bitcoin.org) <code>**1MCT c4Ek Qvoj FEJh asnv 8Rwu nxcn 2hTX xH**</code>.
