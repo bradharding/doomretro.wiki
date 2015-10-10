@@ -57,7 +57,6 @@ CVAR | Default | Description
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>“”</b></code> | The path of Timidity’s configuration file.
-<code><b>savegamefolder</b></code> | <code><b>“”</b></code> | The folder where savegames are saved.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
 <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
