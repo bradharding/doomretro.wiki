@@ -38,9 +38,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Specific support for:
   - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
-  - [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/),
-  - [*Back To Saturn X E1: Get Out Of My Stations*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_1),
-  - [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](http://doomwiki.org/wiki/Back_to_Saturn_X:_Episode_2).
+  - [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
 - [x] Various rendering improvements:
   - The removal of many “firelines” and “slime trails”,
   - The removal of “sparkles” along the bottom edge of doors,
