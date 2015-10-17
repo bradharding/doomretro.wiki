@@ -48,32 +48,33 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Tweaks have been made to the status bar,
   - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
-- [x] Better keyboard support:
+- [x] Improved keyboard support:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
-  - Use of the <kbd>CAPSLOCK</kbd> key to “always run”,
+  - The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
   - The <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support for DirectInput and XInput gamepads:
-  - Vibration of XInput gamepads when the player is injured or fires a weapon,
+  - XInput gamepads vibrate when the player is injured or fires a weapon,
   - Gamepads can be connected in the middle of a game.
-- [x] Better mouse support:
-  - Higher allowable mouse sensitivity,
+- [x] Improved mouse support:
+  - Higher mouse sensitivity is allowed,
   - Vertical mouse movement is disabled by default,
-  - Use of the mousewheel to change weapons.
+  - The mousewheel can be used to change weapons.
 - [x] Several hundred level-specific fixes for the original *DOOM* IWADs:
   - Missing textures that cause floors and ceilings to “bleed”,
-  - Wrong textures,
-  - Monsters stuck in walls,
-  - Monsters stuck in each other.
-- [x] Updated help screens.
+  - Incorrect textures,
+  - Monsters stuck in walls or each other.
+- [x] The help screen has been updated.
 - [x] Significant changes have been made to the automap:
   - The automap updates dynamically,
-  - A rotate mode that can be toggled on/off using the <kbd>R</kbd> key, 
+  - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
-  - Lines don’t glitch along the edges of the screen,
   - Secrets are drawn correctly as they are discovered by the player.
 - [x] Several improvements have been made to the menu and message systems.
-- [x] Better screenshots (saved as BMP instead of PCX, actual size of screen resolution, limit removed).
+- [x] Enhanced screenshots:
+  - Screenshots are saved as Windows BMP instead of the now obsolete PCX format,
+  - Screenshots are the same size as the screen,
+  - There is no limit on the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
 
 
