@@ -1,4 +1,4 @@
-![](http://2.bp.blogspot.com/-B31SnmztoNY/ViN7p0X9KyI/AAAAAAAAFZw/eRfYm-yXB2U/s1600/wiki.png)
+#### The DOOM Retro Wiki
 
 1. [Introduction](https://github.com/bradharding/doomretro/wiki)<br>
 1.1. [Features](https://github.com/bradharding/doomretro/wiki#features)<br>
