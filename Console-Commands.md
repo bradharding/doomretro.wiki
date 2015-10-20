@@ -7,15 +7,16 @@ Command | Description
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of console variables.
 <code><b>endgame</b></code> | Ends a game.
 <code><b>exitmap</b></code> | Exits the current map.
-<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code> or <code><b>all</b></code> to the player.
+<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 <code><b>help</b></code> | Shows the help screen.
-<code><b>kill</b>&nbsp;[<b>all</b>&#124;<i>[monster](#monster)</i>]</code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
+<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
 <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warps to a map.
 <code><b>maplist</b></code> | Shows a list of the available maps.
 <code><b>mapstats</b></code> | Shows statistics about the current map.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
+<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
 <code><b>playerstats</b></code> | Shows statistics about the player.
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
