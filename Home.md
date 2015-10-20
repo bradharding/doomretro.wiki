@@ -3,7 +3,7 @@
 #### Introduction
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM Retro’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as several original ideas.
+*DOOM Retro’s* source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) with enhancements from other *DOOM* source ports, as well as many original features.
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
@@ -31,6 +31,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Brightmaps for certain wall textures.
 - [x] Randomly mirrored corpses.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
+- [x] The screen shakes when the player is injured.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
@@ -66,6 +67,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] The help screen has been updated.
 - [x] Significant changes have been made to the automap:
   - The automap updates dynamically,
+  - The automap may be displayed on a second screen,
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
