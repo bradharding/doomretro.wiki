@@ -64,6 +64,6 @@ Moving the mouse left and right will turn the player, or strafe while holding do
 <br>
 ---
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
-<a name="2"></a><sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw.<br>
+<a name="2"></a><sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
 <a name="3"></a><sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
 <a name="4"></a><sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
