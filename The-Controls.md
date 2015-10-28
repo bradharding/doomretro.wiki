@@ -57,9 +57,9 @@ Moving the mouse left and right will turn the player, or strafe while holding do
 <br>
 <br>
 #### Using a Gamepad
-*DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox One Wireless Controller](http://www.xbox.com/en-AU/xbox-one/accessories/controllers/wireless-controller-and-play-and-charge-kit) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
+*DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox Elite Wireless Controller](http://www.xbox.com/xbox-one/accessories/controllers/elite-wireless-controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
 
-![](http://1.bp.blogspot.com/-mT0u5H20djY/Vedv1mc2YSI/AAAAAAAAFR8/GdonEh03_XY/s1600/gamepad.png)
+![](http://2.bp.blogspot.com/-gfsPJdQvBW0/VjB3_UvENOI/AAAAAAAAFbI/1119XyQfbC0/s1600/gamepad.png)
 <br>
 <br>
 ---
