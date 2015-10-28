@@ -24,7 +24,7 @@ Control                                              | Action
 <kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit Game
 <kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Gamma Correction Level
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Window/Fullscreen
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Screen Size
+<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Screen Size/Widescreen/HUD
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zoom In/Out (Automap)
 <kbd>F</kbd>                                         | Follow Mode (Automap)
 <kbd>R</kbd>                                         | Rotate Mode (Automap)
