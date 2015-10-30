@@ -11,11 +11,12 @@
 4.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
 4.2. [Using a Mouse](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-mouse)<br>
 4.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)
-5. [The Console](https://github.com/bradharding/doomretro/wiki/The-Console)<br>
-5.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
-5.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
-6. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-7. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
-8. [Support](https://github.com/bradharding/doomretro/wiki/Support)
-9. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
-10. [License](https://github.com/bradharding/doomretro/wiki/License)
+5. [The Automap](https://github.com/bradharding/doomretro/wiki/The-Automap)<br>
+6. [The Console](https://github.com/bradharding/doomretro/wiki/The-Console)<br>
+6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
+6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
+7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
+8. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
+9. [Support](https://github.com/bradharding/doomretro/wiki/Support)
+10. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
+11. [License](https://github.com/bradharding/doomretro/wiki/License)
