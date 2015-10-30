@@ -1,6 +1,6 @@
 Under construction.
 
-![](http://4.bp.blogspot.com/-fLLrC2l5HQ8/VjMluIE8alI/AAAAAAAAFbo/JHMGw5Ua6Oo/s1600/automap.png)
+![](http://3.bp.blogspot.com/-aOIrAVGL_50/VjPPjhmH_kI/AAAAAAAAFb4/KVJGdVj0p_k/s1600/automap.png)
 
 While the automap is open, there are a few keys that have a special function:
 
