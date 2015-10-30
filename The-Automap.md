@@ -13,7 +13,8 @@ Control                                              | Action
 <kbd>M</kbd>                                         | Mark Spot
 <kbd>C</kbd>                                         | Clear Mark(s)<sup>[1](#1)</sup>
 <kbd>0</kbd>                                         | Full Zoom
-<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> and <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pan<sup>[2](#2)</sup>
+<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pan<sup>[2](#2)</sup>
+<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pan<sup>[2](#2)</sup>
 <br>
 <br>
 ---
