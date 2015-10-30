@@ -1,9 +1,9 @@
 CVAR | Default | Description
 ---- | ------- | -----------
-<code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the automap on an external display.
-<code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the automap.
-<code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the automap.
-<code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the automap.
+<code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
+<code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the console when monsters are killed.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the console.
 <code><b>configfile</b></code> | <code><b>"doomretro.cfg"</b></code> | The path of the configuration file.
