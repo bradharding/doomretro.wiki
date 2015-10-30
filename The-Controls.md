@@ -12,7 +12,7 @@ Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
 <kbd>PAUSE</kbd>                                     | Pause
 <kbd>ESC</kbd>                                       | Menu
-<kbd>~</kbd>                                         | Console
+<kbd>~</kbd>                                         | [console](https://github.com/bradharding/doomretro/wiki/The-Console)
 <kbd>TAB</kbd>                                       | Automap
 <kbd>PRINTSCREEN</kbd>                               | Screenshot
 <kbd>F1</kbd>                                        | Help
