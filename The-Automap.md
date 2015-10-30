@@ -1,7 +1,8 @@
-<br>
 Under construction.
-<br>
-<br>
+
+![](http://4.bp.blogspot.com/-fLLrC2l5HQ8/VjMluIE8alI/AAAAAAAAFbo/JHMGw5Ua6Oo/s1600/automap.png)
+
+While the automap is open, there are a few keys that have a special function:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
