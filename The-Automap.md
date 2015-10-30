@@ -1,4 +1,4 @@
-Under construction.
+The automap is a top-down representation of the current map.
 
 ![](http://3.bp.blogspot.com/-aOIrAVGL_50/VjPPjhmH_kI/AAAAAAAAFb4/KVJGdVj0p_k/s1600/automap.png)
 
@@ -13,8 +13,9 @@ Control                                              | Action
 <kbd>M</kbd>                                         | Mark Spot
 <kbd>C</kbd>                                         | Clear Mark(s)<sup>[1](#1)</sup>
 <kbd>0</kbd>                                         | Full Zoom
-
+<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> and <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pan<sup>[2](#2)</sup>
 <br>
 <br>
 ---
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
+<a name="2"></a><sup>2</sup>Panning around the map can only be performed when follow mode is off.<br>
