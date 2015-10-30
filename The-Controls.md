@@ -10,11 +10,9 @@ Here’s a list of the default keyboard controls:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
-<kbd>PAUSE</kbd>                                     | Pause
 <kbd>ESC</kbd>                                       | Menu
+<kbd>TAB</kbd>                                       | [Automap](https://github.com/bradharding/doomretro/wiki/The-Automap)
 <kbd>~</kbd>                                         | [Console](https://github.com/bradharding/doomretro/wiki/The-Console)
-<kbd>TAB</kbd>                                       | Automap
-<kbd>PRINTSCREEN</kbd>                               | Screenshot
 <kbd>F1</kbd>                                        | Help
 <kbd>F2</kbd>                                        | Save Game
 <kbd>F3</kbd>                                        | Load Game
@@ -26,22 +24,17 @@ Control                                              | Action
 <kbd>F9</kbd>                                        | Quickload
 <kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit Game
 <kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Gamma Correction Level
+<kbd>PAUSE</kbd>                                     | Pause
+<kbd>PRINTSCREEN</kbd>                               | Screenshot
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Window/Fullscreen
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Screen Size/Widescreen/HUD
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zoom In/Out (Automap)
-<kbd>F</kbd>                                         | Follow Mode (Automap)
-<kbd>R</kbd>                                         | Rotate Mode (Automap)
-<kbd>G</kbd>                                         | Grid (Automap)
-<kbd>M</kbd>                                         | Mark Spot (Automap)
-<kbd>C</kbd>                                         | Clear Mark(s)<sup>[1](#1)</sup> (Automap)
-<kbd>0</kbd>                                         | Full Zoom (Automap)
-<kbd>1</kbd>                                         | Fist/Chainsaw<sup>[2](#2)</sup>
+<kbd>1</kbd>                                         | Fist/Chainsaw<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Pistol
-<kbd>3</kbd>                                         | Shotgun/Super Shotgun<sup>[3](#3)</sup>
+<kbd>3</kbd>                                         | Shotgun/Super Shotgun<sup>[2](#2)</sup>
 <kbd>4</kbd>                                         | Chaingun
 <kbd>5</kbd>                                         | Rocket Launcher
-<kbd>6</kbd>                                         | Plasma Rifle<sup>[4](#4)</sup>
-<kbd>7</kbd>                                         | BFG 9000<sup>[4](#4)</sup>
+<kbd>6</kbd>                                         | Plasma Rifle<sup>[3](#3)</sup>
+<kbd>7</kbd>                                         | BFG 9000<sup>[3](#3)</sup>
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Forward
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Back
 <kbd>&larr;</kbd>                                    | Turn Left
@@ -67,7 +60,6 @@ Moving the mouse left and right will turn the player, and while holding down the
 <br>
 <br>
 ---
-<a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
-<a name="2"></a><sup>2</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
-<a name="3"></a><sup>3</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
-<a name="4"></a><sup>4</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
+<a name="1"></a><sup>1</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
+<a name="2"></a><sup>2</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
+<a name="3"></a><sup>3</sup>The plasma rifle and BFG 9000 are not available in *DOOM Shareware*.
