@@ -9,6 +9,7 @@ Here’s a concise list of assorted PWADs that I consider to be of a high standa
 * [*Monster Hunter Ltd (Part I)*](http://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1.zip) by Didy,
 * [*Monster Hunter Ltd (Part II)*](http://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2.zip) by Didy,
 * [*Reconstruction/Decomposition*](http://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc.zip) by Da Werecat,
+* [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate.zip) by Ribbiks,
 * [*Sunlust*](http://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust.zip) by Ribbiks and Dannebubinga,
 * [*Suspended In Dusk*](http://www.doomworld.com/idgames/levels/doom2/s-u/sid.zip) by Espi,
 * [*UAC Ultra*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra.zip) by 40oz and Super Jamie,
