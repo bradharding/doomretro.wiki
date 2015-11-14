@@ -34,5 +34,15 @@ doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Downloads\breach.wad
 ```
 <br>
 <br>
+#### Loading DeHackEd Files
+
+Under construction.
+<br>
+<br>
+#### Using Multiple Configurations
+
+Under construction.
+<br>
+<br>
 ---
 <a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.
