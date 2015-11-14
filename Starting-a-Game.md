@@ -39,7 +39,7 @@ doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Downloads\breach.wad
 Under construction.
 <br>
 <br>
-#### Using Multiple Configurations
+#### Using Multiple Configs
 
 Under construction.
 <br>
