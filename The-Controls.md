@@ -34,7 +34,7 @@ Control                                              | Action
 <kbd>4</kbd>                                         | Chaingun
 <kbd>5</kbd>                                         | Rocket Launcher
 <kbd>6</kbd>                                         | Plasma Rifle<sup>[3](#3)</sup>
-<kbd>7</kbd>                                         | BFG 9000<sup>[3](#3)</sup>
+<kbd>7</kbd>                                         | BFG-9000<sup>[3](#3)</sup>
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Forward
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Back
 <kbd>&larr;</kbd>                                    | Turn Left
