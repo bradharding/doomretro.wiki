@@ -1,4 +1,4 @@
-Command | Description
+CCMD    | Description
 ------- | -----------
 <code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).
 <code><b>clear</b></code> | Clears the console.
