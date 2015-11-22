@@ -7,16 +7,16 @@
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, demo recording and playback have been disabled.
 
-*DOOM Retro* is singleplayer only, and runs in Windows XP and above. Its source code is written in [C](https://en.wikipedia.org/wiki/C_(programming_language)) and is compiled using [Visual Studio Community 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). It is also compilable under Linux and OSX.
+*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its source code is written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and is compiled using [*Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). It is also compilable under *Linux* and *OSX*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br><br>
 #### Features
 
 - [x] A simple and convenient built-in WAD launcher.
-- [x] Uses version 2.0.4 of the [SDL (Simple DirectMedia Layer)](http://www.libsdl.org/) library.
+- [x] Uses version 2.0.4 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice the resolution of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
-- [x] A 256-color software renderer, displayed using hardware acceleration if available (Direct3D or OpenGL).
+- [x] A 256-color software renderer, displayed using hardware acceleration if available ([*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL)).
 - [x] A widescreen mode with an optional heads-up-display.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A powerful console where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
