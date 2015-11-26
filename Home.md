@@ -65,6 +65,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Incorrect textures,
   - Monsters stuck in walls or each other.
 - [x] The help screen has been updated.
+- [x] Detailed player statistics.
 - [x] Significant changes have been made to the automap:
   - The automap updates dynamically,
   - The automap may be displayed on a second screen,
