@@ -6,8 +6,7 @@
 2. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)<br>
 2.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)<br>
 2.2. [Using the Command-line](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-command-line)<br>
-2.3. [Loading DeHackEd Files](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#loading-dehacked-files)<br>
-2.4. [Using Multiple Configs](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-multiple-configs)
+2.3. [Loading DeHackEd Files](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#loading-dehacked-files)
 3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)<br>
 4.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
