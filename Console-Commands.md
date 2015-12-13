@@ -24,7 +24,7 @@
 22|<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
 23|<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
 24|<code><b>thinglist</b></code> | Shows a list of things in the current map.
-25|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbind the action from a <i>[control](#control)</i>.
+25|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
 
 <br>
 
