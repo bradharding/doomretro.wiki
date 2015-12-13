@@ -36,7 +36,7 @@
 34 | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses reacting to barrel and rocket explosions.
 35 | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses producing blood splats as they slide.
 36 | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
-37 | <code><b>r_diskicon</b></code> | <code><b>high</b></code> | Toggles showing a disk icon when loading and saving.
+37 | <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
 38 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> IWADs.
 39 | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 40 | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles powerups bobbing up and down.
