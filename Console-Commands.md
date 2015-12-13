@@ -1,30 +1,30 @@
-CCMD    | Description
-------- | -----------
-<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).
-<code><b>clear</b></code> | Clears the console.
-<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
-<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the console to a file.
-<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of console variables.
-<code><b>endgame</b></code> | Ends a game.
-<code><b>exitmap</b></code> | Exits the current map.
-<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
-<code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
-<code><b>help</b></code> | Shows the help screen.
-<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
-<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
-<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warps to a map.
-<code><b>maplist</b></code> | Shows a list of the available maps.
-<code><b>mapstats</b></code> | Shows statistics about the current map.
-<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
-<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
-<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
-<code><b>playerstats</b></code> | Shows statistics about the player.
-<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-<code><b>resurrect</b></code> | Resurrects the player.
-<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
-<code><b>thinglist</b></code> | Shows a list of things in the current map.
-<code><b>unbind</b> <i>[control](#control)</i></code> | Unbind the action from a <i>[control](#control)</i>.
+  | CCMD    | Description
+--- | ------- | -----------
+1|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).
+2|<code><b>clear</b></code> | Clears the console.
+3|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
+4|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the console to a file.
+5|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of console variables.
+6|<code><b>endgame</b></code> | Ends a game.
+7|<code><b>exitmap</b></code> | Exits the current map.
+8|<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
+9|<code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
+10|<code><b>help</b></code> | Shows the help screen.
+11|<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
+12|<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
+13|<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warps to a map.
+14|<code><b>maplist</b></code> | Shows a list of the available maps.
+15|<code><b>mapstats</b></code> | Shows statistics about the current map.
+16|<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
+17|<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
+18|<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
+19|<code><b>playerstats</b></code> | Shows statistics about the player.
+20|<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
+21|<code><b>resurrect</b></code> | Resurrects the player.
+22|<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
+23|<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
+24|<code><b>thinglist</b></code> | Shows a list of things in the current map.
+25|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbind the action from a <i>[control](#control)</i>.
 
 <br>
 
