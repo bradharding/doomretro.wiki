@@ -4,7 +4,7 @@
 2 | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 3 | <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 4 | <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-5 | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the console when monsters are killed.
+5 | <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the console when monsters are killed.
 6 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the console.
 7 | <code><b>configfile</b></code> | <code><b>"doomretro.cfg"</b></code> | The path of the configuration file.
 8 | <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
