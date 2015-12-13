@@ -40,7 +40,7 @@
 38 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> IWADs.
 39 | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 40 | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles powerups bobbing up and down.
-41 | <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code> or <code><b>0.50</b></code>..<code><b>2.0</b></code>).
+41 | <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code> or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 42 | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall of Mirrors” indicator.
 43 | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 44 | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
