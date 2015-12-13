@@ -48,7 +48,7 @@
 46 | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 47 | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view in liquid sectors.
 48 | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
-49 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>x</b><i>height</i></code>).
+49 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 50 | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring weapons dropped by monsters.
 51 | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
 52 | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles rocket trails behind player and Cyberdemon rockets.
@@ -66,9 +66,9 @@
 64 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 65 | <code><b>vid_scaledriver</b></code> | <code><b>""</b></code> | The driver used to scale the display (<code><b>""</b></code>, <code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
 66 | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
-67 | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>x</b><i>height</i></code>).
+67 | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 68 | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles the display of the average frames per second.
 69 | <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization with display’s refresh rate.
 70 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggle widescreen mode.
 71 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>width</i><b>,</b><i>height</i><b>)</b></code>). 
-72 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>x</b><i>height</i></code>).
+72 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
