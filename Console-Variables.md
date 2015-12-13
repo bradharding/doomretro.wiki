@@ -27,7 +27,7 @@
 25 | <code><b>pm_centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 26 | <code><b>pm_walkbob</b></code> | <code><b>75%</b></code> | The amount the player bobs when walking.
 27 | <code><b>r_blood</b></code> | <code><b>all</b></code> | The color of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
-28 | <code><b>r_bloodsplats_max</b></code> | <code><b>unlimited</b></code> | The maximum amount of blood splats in a map (<code><b>unlimited</b></code> or <code><b>0</b></code>..<code><b>32767</b></code>).
+28 | <code><b>r_bloodsplats_max</b></code> | <code><b>unlimited</b></code> | The maximum amount of blood splats in a map (<code><b>unlimited</b></code> or <code><b>0</b></code> to <code><b>32767</b></code>).
 29 | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
 30 | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
 31 | <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles corpses being randomly mirrored.
