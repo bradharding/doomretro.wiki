@@ -1,4 +1,4 @@
-The automap is a top-down representation of the current map.
+The automap is a top-down representation of the current map, and the player’s position within it.
 
 ![](http://3.bp.blogspot.com/-aOIrAVGL_50/VjPPjhmH_kI/AAAAAAAAFb4/KVJGdVj0p_k/s1600/automap.png)
 
