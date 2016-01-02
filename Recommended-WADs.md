@@ -5,6 +5,7 @@ PWAD                    |Author
 [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 [*Back To Saturn X E1: Get Out Of My Stations*](https://www.doomworld.com/vb/thread/62529)|Michael “Esselfortium” Mancuso et al.
 [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Michael “Esselfortium” Mancuso et al.
+[*Bloodstain*](https://www.doomworld.com/vb/wads-mods/85304-bloodstain-finally-out/)|Pavel “Pipicz” Turznik
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
