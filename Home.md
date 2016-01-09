@@ -17,7 +17,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Uses version 2.0.4 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice the resolution of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, displayed using hardware acceleration if available ([*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL)).
-- [x] A widescreen mode with an optional heads-up-display.
+- [x] A widescreen mode with a choice of two different heads-up-displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A powerful console where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
 - [x] Uncapped framerates.
@@ -79,7 +79,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Screenshots are the same size as the screen,
   - There is no limit on the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
-<br>*and much more...*
+<br>*And much more...*
 
 
 #### Screenshots
