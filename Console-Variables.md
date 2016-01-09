@@ -6,7 +6,7 @@
 4 | <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when using the computer area map power-up.
 5 | <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the background in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 6 | <code><b>am_cdwallcolor</b></code> | <code><b>160</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-7 | <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap)(https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
+7 | <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
 8 | <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 9 | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 10 | <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
