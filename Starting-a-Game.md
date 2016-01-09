@@ -30,7 +30,7 @@ doomretro.exe -iwad C:\DOOM\doom.wad
 ```
 To load a PWAD as well, use the `–file` command-line parameter, like in the following example:
 ```
-doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Downloads\breach.wad
+doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\doomretro\breach\breach.wad
 ```
 <br>
 <br>
