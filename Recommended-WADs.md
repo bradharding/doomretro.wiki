@@ -13,7 +13,9 @@ PWAD                    |Author
 [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
+[*Stardate 20X7*](https://www.doomworld.com/vb/wads-mods/85502-stardate-20x7-beta/)|Zachary “Ribbiks” Stephens
 [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens and Daniel “Dannebubinga” Jakobsson
 [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
+[*Tech Gone Bad*](https://twitter.com/romero/status/688054778790834176)|John Romero
 [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
