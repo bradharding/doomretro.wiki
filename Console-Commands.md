@@ -12,7 +12,7 @@
 10.|<code><b>help</b></code> | Shows the help screen.
 11.|<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
 12.|<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
-13.|<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | Warps to a map.
+13.|<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code> | Warps to a map.
 14.|<code><b>maplist</b></code> | Shows a list of the available maps.
 15.|<code><b>mapstats</b></code> | Shows statistics about the current map.
 16.|<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
