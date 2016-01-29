@@ -1,6 +1,6 @@
   | CCMD    | Description
 --- | ------- | -----------
-1.|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).
+1.|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
 2.|<code><b>clear</b></code> | Clears the console.
 3.|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
 4.|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the console to a file.
@@ -51,3 +51,7 @@
 <i><a name="monster"></a>[monster](#monster)</i> |
 ---------------------------------- |
 <code><b>arachnotron</b></code>, <code><b>archvile</b></code>, <code><b>baronofhell</b></code>, <code><b>cacodemon</b></code>, <code><b>commanderkeen</b></code>, <code><b>cyberdemon</b></code>, <code><b>demon</b></code>, <code><b>heavyweapondude</b></code>, <code><b>hellknight</b></code>, <code><b>iconofsin</b></code>, <code><b>imp</b></code>, <code><b>lostsoul</b></code>, <code><b>mancubus</b></code>, <code><b>painelemental</b></code>, <code><b>revenant</b></code>, <code><b>shotgunguy</b></code>, <code><b>spectre</b></code>, <code><b>spidermastermind</b></code>, <code><b>wolfensteinss</b></code>, <code><b>zombieman</b></code> |
+<br>
+<br>
+---
+<a name="1"></a><sup>1</sup>Please note that not all [<i>actions</i>](#action) can be bound to all [<i>controls</i>](#control).
