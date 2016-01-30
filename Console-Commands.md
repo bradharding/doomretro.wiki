@@ -4,7 +4,7 @@
 2.|<code><b>clear</b></code> | Clears the console.
 3.|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
 4.|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the console to a file.
-5.|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of console variables.
+5.|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
 6.|<code><b>endgame</b></code> | Ends a game.
 7.|<code><b>exitmap</b></code> | Exits the current map.
 8.|<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
