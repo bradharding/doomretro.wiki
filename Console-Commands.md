@@ -18,13 +18,14 @@
 16.|<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
 17.|<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
 18.|<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
-19.|<code><b>playerstats</b></code> | Shows statistics about the player.
-20.|<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-21.|<code><b>resurrect</b></code> | Resurrects the player.
-22.|<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-23.|<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
-24.|<code><b>thinglist</b></code> | Shows a list of things in the current map.
-25.|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
+19.|<code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
+20.|<code><b>playerstats</b></code> | Shows statistics about the player.
+21.|<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
+22.|<code><b>resurrect</b></code> | Resurrects the player.
+23.|<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
+24.|<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
+25.|<code><b>thinglist</b></code> | Shows a list of things in the current map.
+26.|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
 
 <br>
 
