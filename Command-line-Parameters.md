@@ -12,6 +12,7 @@ Parameter              | Description
 <code><b>–nomusic</b></code>             |Disable music.
 <code><b>–nosfx</b></code>               |Disable SFX.
 <code><b>–nosound</b></code>             |Disable music and SFX.
+<code><b>–pistolstart</b></code>             |Force the player to start each map with only a pistol.
 <code><b>–skill</b> <i>skilllevel</i></code>    |Autostart a game on a specific skill level.
-<code><b>–turbo</b> <i>speed</i></code>         |Increase speed of player.
+<code><b>–turbo</b> <i>speed</i></code>         |Increase the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostart a game on a specific map.
