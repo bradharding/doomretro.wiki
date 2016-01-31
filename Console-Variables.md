@@ -53,7 +53,7 @@
 51. | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses producing blood splats as they slide.
 52. | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 53. | <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
-54. | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> IWADs.
+54. | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.
 55. | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 56. | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles powerups bobbing up and down.
 57. | <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code> or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
