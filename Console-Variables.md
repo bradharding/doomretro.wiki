@@ -42,7 +42,7 @@
 40. | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 41. | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads up display when in widescreen mode.
 42. | <code><b>r_blood</b></code> | <code><b>all</b></code> | The color of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
-43. | <code><b>r_bloodsplats_max</b></code> | <code><b>32768</b></code> | The maximum amount of blood splats in a map (<code><b>0</b></code> to <code><b>1048576</b></code>).
+43. | <code><b>r_bloodsplats_max</b></code> | <code><b>32768</b></code> | The maximum amount of blood splats in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 44. | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
 45. | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
 46. | <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles corpses of marines being randomly colored.
@@ -57,7 +57,7 @@
 55. | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 56. | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles powerups bobbing up and down.
 57. | <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code> or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
-58. | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall of Mirrors” indicator.
+58. | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing Hall of Mirrors indicator.
 59. | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 60. | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
 61. | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles the bottom of sprites being clipped in liquid sectors.
