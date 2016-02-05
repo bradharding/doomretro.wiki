@@ -9,6 +9,7 @@ PWAD                    |Author
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
+[*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
