@@ -19,7 +19,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A 256-color software renderer, displayed using hardware acceleration if available ([*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL)).
 - [x] A widescreen mode with a choice of two different heads-up-displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful console where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
+- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
 - [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
@@ -49,7 +49,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Smoother lighting,
   - Tweaks have been made to the status bar,
   - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
-- [x] A majority of the [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Improved keyboard support:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
@@ -67,7 +67,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Monsters stuck in walls or each other.
 - [x] The help screen has been updated.
 - [x] Detailed player statistics.
-- [x] Significant changes have been made to the automap:
+- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
   - The automap updates dynamically,
   - The automap may be displayed on a second screen,
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
