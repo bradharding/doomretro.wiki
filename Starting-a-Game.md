@@ -34,10 +34,5 @@ doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\doomretro\breach\breach.wad
 ```
 <br>
 <br>
-#### Loading DeHackEd Files
-
-*DOOM Retro* also shows *DeHackEd* files with `.deh` and `.bex` extensions in the WAD launcher. Such files may be loaded by <kbd>CTRL</kbd>-clicking on them along with the WAD(s) you’ve selected. If a *DeHackEd* file exists in the same folder as a WAD you’ve selected, and has the same name, it will automatically be loaded by *DOOM Retro*.
-<br>
-<br>
 ---
 <a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.
