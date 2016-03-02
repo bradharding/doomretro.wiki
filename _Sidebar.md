@@ -6,7 +6,6 @@
 2. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)<br>
 2.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)<br>
 2.2. [Using the Command-line](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-command-line)<br>
-2.3. [Loading DeHackEd Files](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#loading-dehacked-files)
 3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)<br>
 4.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
@@ -17,6 +16,8 @@
 6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
+7. [DeHackEd](https://github.com/bradharding/doomretro/wiki/DeHackEd)
+7. [Compiling](https://github.com/bradharding/doomretro/wiki/Compiling)
 8. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
 9. [Support](https://github.com/bradharding/doomretro/wiki/Support)
 10. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
