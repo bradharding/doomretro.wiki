@@ -16,8 +16,8 @@
 6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-7. [DeHackEd](https://github.com/bradharding/doomretro/wiki/DeHackEd)
-7. [Compiling](https://github.com/bradharding/doomretro/wiki/Compiling)
+7. [DeHackEd](https://github.com/bradharding/doomretro/wiki/Using-DeHackEd-Lumps)
+7. [Compiling](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)
 8. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
 9. [Support](https://github.com/bradharding/doomretro/wiki/Support)
 10. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
