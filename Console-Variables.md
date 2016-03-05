@@ -88,5 +88,5 @@
 86. | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles the display of the average frames per second.
 87. | <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggle vertical synchronization with the display’s refresh rate.
 88. | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggle widescreen mode.
-89. | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>width</i><b>,</b><i>height</i><b>)</b></code>). 
+89. | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 90. | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
