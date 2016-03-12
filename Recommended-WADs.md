@@ -14,6 +14,7 @@ PWAD                    |Author
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
+[*rf1024*](https://www.doomworld.com/vb/wads-mods/85755-rf1024-i-dont-know-whats-going-on-with-this-title-anymore/)|`rf
 [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
 [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
