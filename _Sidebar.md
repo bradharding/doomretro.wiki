@@ -16,9 +16,10 @@
 6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
 7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-7. [Using DeHackEd Lumps](https://github.com/bradharding/doomretro/wiki/Using-DeHackEd-Lumps)
-7. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)
-8. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
-9. [Support](https://github.com/bradharding/doomretro/wiki/Support)
-10. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
-11. [License](https://github.com/bradharding/doomretro/wiki/License)
+8. [Using DeHackEd Lumps](https://github.com/bradharding/doomretro/wiki/Using-DeHackEd-Lumps)
+9. [Using MAPINFO Lumps](https://github.com/bradharding/doomretro/wiki/Using-MAPINFO-Lumps)
+10. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)
+11. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
+12. [Support](https://github.com/bradharding/doomretro/wiki/Support)
+13. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
+14. [License](https://github.com/bradharding/doomretro/wiki/License)
