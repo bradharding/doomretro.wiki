@@ -32,6 +32,7 @@ To load a PWAD as well, use the `–file` command-line parameter, like in the fo
 ```
 doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\doomretro\breach\breach.wad
 ```
+Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Retro*.
 <br>
 <br>
 ---
