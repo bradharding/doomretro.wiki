@@ -45,7 +45,7 @@ Control                                              | Action
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafe Left
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafe Right
 <kbd>CTRL</kbd>                                      | Fire
-<kbd>SPACE</kbd>                                     | Use
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use
 <br>
 <br>
 #### Using a Mouse
