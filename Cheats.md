@@ -17,7 +17,7 @@ Cheat          | Effect
 <code><b>idkfa</b></code>      | Receive all weapons, full ammo, full armor and all keys for the current map.
 <code><b>idmus</b><i>xy</i></code>    | Change music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idmypos</b></code>    | Toggle the display of player’s position in the map.
-<code><b>idspispopd</b></code> | Toggle no clipping mode on/off<sup>3</sup>.
+<code><b>idspispopd</b></code> | Toggle no clipping mode on or off<sup>3</sup>.
 <br>
 <br>
 ---
