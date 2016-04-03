@@ -1,4 +1,4 @@
-Cheats may be entered during a game. Most cheats can’t be entered while the player is dead, and no cheats can be entered if the *Nightmare!* skill level was selected.
+Cheats may be entered during a game. Most cheats can’t be entered while the player is dead, and no cheats can be entered while playing the *Nightmare!* skill level.
 
 Cheat          | Effect
 ---------------|---------------------------------------------------------------------------
