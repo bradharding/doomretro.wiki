@@ -34,7 +34,7 @@
 32. | <code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for XInput gamepads.
 33. | <code><b>iwadfolder</b></code> | <code><b>"C:\"</b></code> | The folder where an IWAD was last opened.
 34. | <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
-35. | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
+35. | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> or <code><b>+use2</b></code> actions.
 36. | <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
 37. | <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 38. | <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
