@@ -1,3 +1,5 @@
+Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the console and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name, followed by a space, the new value, and then press <kbd>ENTER</kbd>. CVARs are saved in `doomretro.cfg`, a file created in the same folder as `doomretro.exe`.
+
     | CVAR | Default | Description
 --- | ---- | ------- | -----------
 1. | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles always run.
