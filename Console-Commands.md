@@ -1,3 +1,5 @@
+Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
+
   | CCMD    | Description
 --- | ------- | -----------
 1.|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
