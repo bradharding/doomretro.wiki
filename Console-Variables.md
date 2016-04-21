@@ -72,7 +72,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 68. | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring weapons dropped by monsters.
 69. | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
 70. | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles rocket trails behind player and Cyberdemon rockets.
-71. | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size.
+71. | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 72. | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 73. | <code><b>r_shakescreen</b></code> | <code><b>on</b></code> | Toggles shaking of the screen when the player is injured.
 74. | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles translucency in sprites.
