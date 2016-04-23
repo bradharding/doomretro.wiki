@@ -74,7 +74,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 70. | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles rocket trails behind player and Cyberdemon rockets.
 71. | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 72. | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
-73. | <code><b>r_shakescreen</b></code> | <code><b>on</b></code> | Toggles shaking of the screen when the player is injured.
+73. | <code><b>r_shakescreen</b></code> | <code><b>100%</b></code> | The amount the screen shakes when the player is injured.
 74. | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles translucency in sprites.
 75. | <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 76. | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles the randomizing of music at the start of each map.
