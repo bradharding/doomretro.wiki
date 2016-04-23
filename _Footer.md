@@ -1,1 +1,1 @@
-<sub>The information in this wiki is current as of <i>[DOOM Retro v2.1.1](https://github.com/bradharding/doomretro/releases/download/v2.1.1/doomretro-2.1.1-win32.zip)</i>.</sub>
+<sub>The information in this wiki is current as of <i>[DOOM Retro v2.1.2](https://github.com/bradharding/doomretro/releases/download/v2.1.2/doomretro-2.1.2-win32.zip)</i>.</sub>
