@@ -67,9 +67,9 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Monsters stuck in walls or each other.
 - [x] The help screen has been updated.
 - [x] Detailed player statistics.
-- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
-  - The automap updates dynamically,
-  - The automap may be displayed on a second screen,
+- [x] Significant changes have been made to the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap):
+  - The AutoMap updates dynamically,
+  - The AutoMap may be displayed on a second screen,
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
