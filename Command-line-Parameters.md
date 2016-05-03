@@ -1,5 +1,6 @@
 Parameter              | Description
 -----------------------|---------------------------------------------------------------------------
+<code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Load a configuration file.
 <code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Load a *DeHackEd* file.
 <code><b>–episode</b> <i>episode</i></code>     |Autostart a game on a specific episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostart a game on a specific expansion.
