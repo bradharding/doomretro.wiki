@@ -7,7 +7,7 @@ Parameter              | Description
 <code><b>–fast</b></code>                |Fast monsters.
 <code><b>–file</b> <i>filename</i><b>.wad</b></code>       |Load a PWAD file.
 <code><b>–iwad</b> <i>filename</i><b>.wad</b></code>       |Load an IWAD file.
-<code><b>–loadgame</b> savegame</code>   |Load a previously saved game.
+<code><b>–loadgame</b> <i>savegame</i></code>   |Load a previously saved game.
 <code><b>–nodeh</b></code>               |Disable loading of `DEHACKED` lumps.
 <code><b>–nomonsters</b></code>          |Disable monsters.
 <code><b>–nomusic</b></code>             |Disable music.
