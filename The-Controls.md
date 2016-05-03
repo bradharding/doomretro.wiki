@@ -11,7 +11,7 @@ Here’s a list of the default keyboard controls:
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
 <kbd>ESC</kbd>                                       | Menu
-<kbd>TAB</kbd>                                       | [Automap](https://github.com/bradharding/doomretro/wiki/The-Automap)
+<kbd>TAB</kbd>                                       | [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap)
 <kbd>~</kbd>                                         | [Console](https://github.com/bradharding/doomretro/wiki/The-Console)
 <kbd>F1</kbd>                                        | Help
 <kbd>F2</kbd>                                        | Save Game
