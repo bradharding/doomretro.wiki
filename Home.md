@@ -19,7 +19,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A 256-color software renderer, displayed using hardware acceleration if available ([*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL)).
 - [x] A widescreen mode with a choice of two different heads-up-displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) where all additional settings can be changed, keeping the options menu “bare bones” and consistent with the original *DOOM*.
+- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] Uncapped framerates.
 - [x] Alpha, additive and per-pixel translucency effects.
 - [x] More blood.
