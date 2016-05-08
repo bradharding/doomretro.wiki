@@ -7,7 +7,7 @@
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording and playback.
 
-*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using the *Git* version control system and compiled using [*Microsoft Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). Although unsupported, *DOOM Retro* is also compilable under *Linux* and *OSX*.
+*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). Although unsupported, *DOOM Retro* is also compilable under *Linux* and *OSX*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br><br>
