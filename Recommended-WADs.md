@@ -2,6 +2,7 @@ Below is a concise list of assorted PWADs that I consider to be of a high standa
 
 PWAD                    |Author
 ------------------------|-----------------------------------------
+[*Ancient Aliens*](https://www.doomworld.com/vb/wads-mods/87784-ancient-aliens-a-megawad-for-boom/)|“skillsaw”
 [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 [*Back To Saturn X E1: Get Out Of My Stations*](https://www.doomworld.com/vb/thread/62529)|Michael “Esselfortium” Mancuso et al.
 [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Michael “Esselfortium” Mancuso et al.
