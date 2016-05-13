@@ -13,39 +13,39 @@ Control                                              | Action
 <kbd>ESC</kbd>                                       | Menu
 <kbd>TAB</kbd>                                       | [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap)
 <kbd>~</kbd>                                         | [Console](https://github.com/bradharding/doomretro/wiki/The-Console)
-<kbd>F1</kbd>                                        | Help
-<kbd>F2</kbd>                                        | Save Game
-<kbd>F3</kbd>                                        | Load Game
-<kbd>F4</kbd>                                        | Sound Volume
-<kbd>F5</kbd>                                        | Graphic Detail
-<kbd>F6</kbd>                                        | Quicksave
-<kbd>F7</kbd>                                        | End Game
-<kbd>F8</kbd>                                        | Messages
-<kbd>F9</kbd>                                        | Quickload
-<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit Game
-<kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Gamma Correction Level
-<kbd>PAUSE</kbd>                                     | Pause
-<kbd>PRINTSCREEN</kbd>                               | Screenshot
-<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Window/Fullscreen
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Screen Size/Widescreen/HUD
-<kbd>1</kbd>                                         | Fist/Chainsaw<sup>[1](#1)</sup>
-<kbd>2</kbd>                                         | Pistol
-<kbd>3</kbd>                                         | Shotgun/Super Shotgun<sup>[2](#2)</sup>
-<kbd>4</kbd>                                         | Chaingun
-<kbd>5</kbd>                                         | Rocket Launcher
-<kbd>6</kbd>                                         | Plasma Rifle<sup>[3](#3)</sup>
-<kbd>7</kbd>                                         | BFG-9000<sup>[3](#3)</sup>
-<kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Forward
-<kbd>&darr;</kbd> and <kbd>D</kbd>                   | Back
-<kbd>&larr;</kbd>                                    | Turn Left
-<kbd>&rarr;</kbd>                                    | Turn Right
-<kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Run
-<kbd>CAPSLOCK</kbd>                                  | Always Run
-<kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafe
-<kbd>A</kbd> and <kbd>,</kbd>                        | Strafe Left
-<kbd>D</kbd> and <kbd>.</kbd>                        | Strafe Right
-<kbd>CTRL</kbd>                                      | Fire
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use
+<kbd>F1</kbd>                                        | Open the `Help` screen.
+<kbd>F2</kbd>                                        | Open the `Save Game` menu.
+<kbd>F3</kbd>                                        | Open the `Load Game` menu.
+<kbd>F4</kbd>                                        | Open the `Sound Volume` menu.
+<kbd>F5</kbd>                                        | Toggle the graphic detail low/high.
+<kbd>F6</kbd>                                        | Quicksave a game.
+<kbd>F7</kbd>                                        | End a game.
+<kbd>F8</kbd>                                        | Toggle player messages on/off.
+<kbd>F9</kbd>                                        | Quickload a game.
+<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit *DOOM Retro*
+<kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Change the gamma correction level.
+<kbd>PAUSE</kbd>                                     | Pause the game.
+<kbd>PRINTSCREEN</kbd>                               | Take a screenshot. Screenshots are saved in `Pictures\DOOM Retro\` for the current *Windows* user.
+<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggle between window and fullscreen modes.
+<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Increase/decrease the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
+<kbd>1</kbd>                                         | Select the Fist/Chainsaw<sup>[1](#1)</sup>.
+<kbd>2</kbd>                                         | Select the Pistol.
+<kbd>3</kbd>                                         | Select the Shotgun/Super Shotgun<sup>[2](#2)</sup>.
+<kbd>4</kbd>                                         | Select the Chaingun.
+<kbd>5</kbd>                                         | Select the Rocket Launcher.
+<kbd>6</kbd>                                         | Select the Plasma Rifle<sup>[3](#3)</sup>.
+<kbd>7</kbd>                                         | Select the BFG-9000<sup>[3](#3)</sup>.
+<kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Move forward.
+<kbd>&darr;</kbd> and <kbd>D</kbd>                   | Move back.
+<kbd>&larr;</kbd>                                    | Turn left.
+<kbd>&rarr;</kbd>                                    | Turn right.
+<kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Run.
+<kbd>CAPSLOCK</kbd>                                  | Toggle “Always Run”.
+<kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafe.
+<kbd>A</kbd> and <kbd>,</kbd>                        | Strafe left.
+<kbd>D</kbd> and <kbd>.</kbd>                        | Strafe right.
+<kbd>CTRL</kbd>                                      | Fire.
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use.
 <br>
 <br>
 #### Using a Mouse
