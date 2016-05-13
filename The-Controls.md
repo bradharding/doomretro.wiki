@@ -10,7 +10,7 @@ Here’s a list of the default keyboard controls:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
-<kbd>ESC</kbd>                                       | Open the Menu.
+<kbd>ESC</kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  | Open the Menu.
 <kbd>TAB</kbd>                                       | Open the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
 <kbd>~</kbd>                                         | Open the [Console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <kbd>F1</kbd>                                        | Open the `Help` screen.
