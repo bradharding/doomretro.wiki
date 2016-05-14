@@ -64,9 +64,9 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 60. | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing Hall of Mirrors indicator.
 61. | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 62. | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
-63. | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles the bottom of sprites being clipped in liquid sectors.
+63. | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles the bottom of sprites being clipped in a liquid sector.
 64. | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
-65. | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in liquid sectors.
+65. | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
 66. | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
 67. | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 68. | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
