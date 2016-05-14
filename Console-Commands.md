@@ -13,7 +13,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 9.|<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
 10.|<code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 11.|<code><b>help</b></code> | Shows the help screen.
-12.|<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the player, all monsters or a type of <i>[monster](#monster)</i>.
+12.|<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#monster)</i>.
 13.|<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 14.|<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code> | Warps to a map.
 15.|<code><b>maplist</b></code> | Shows a list of the available maps.
