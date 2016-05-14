@@ -3,10 +3,10 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
   | CCMD    | Description
 --- | ------- | -----------
 1.|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
-2.|<code><b>clear</b></code> | Clears the console.
-3.|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
-4.|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the console to a file.
-5.|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
+2.|<code><b>clear</b></code> | Clears the [Console](https://github.com/bradharding/doomretro/wiki/The-Console).
+3.|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of [Console commands](https://github.com/bradharding/doomretro/wiki/Console-Commands).
+4.|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [Console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file.
+5.|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [Console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
 6.|<code><b>endgame</b></code> | Ends a game.
 7.|<code><b>exitmap</b></code> | Exits the current map.
 8.|<code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
