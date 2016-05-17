@@ -3,28 +3,28 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
     | CVAR | Default | Description
 --- | ---- | ------- | -----------
 1. | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player always running when moving.
-2. | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines with a change in ceiling height in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap) when the player has the computer area map power-up.
-3.  | <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of lines with a change in floor height in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap) when the player has the computer area map power-up.
-4. | <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap) when the player has the computer area map power-up.
-5. | <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the [AutoMap’s](https://github.com/bradharding/doomretro/wiki/The-AutoMap) background.
-6. | <code><b>am_cdwallcolor</b></code> | <code><b>160</b></code> | The color of lines with a change in ceiling height in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-7. | <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap) on an external display.
-8. | <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines with a change in floor height in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-9. | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-10. | <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-11. | <code><b>am_gridcolor</b></code> | <code><b>5</b></code> | The color of the grid in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
+2. | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when the player has the computer area map power-up.
+3.  | <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when the player has the computer area map power-up.
+4. | <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when the player has the computer area map power-up.
+5. | <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the [automap’s](https://github.com/bradharding/doomretro/wiki/The-Automap) background.
+6. | <code><b>am_cdwallcolor</b></code> | <code><b>160</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+7. | <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles rendering of the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
+8. | <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+9. | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+10. | <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+11. | <code><b>am_gridcolor</b></code> | <code><b>5</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 12. | <code><b>am_markcolor</b></code> | <code><b>100</b></code> | The color of marks in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-13. | <code><b>am_playercolor</b></code> | <code><b>4</b></code> | The color of the player in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-14. | <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-15. | <code><b>am_teleportercolor</b></code> | <code><b>184</b></code> | The color of teleporters in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-16. | <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-17. | <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-18. | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-19. | <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [AutoMap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
+13. | <code><b>am_playercolor</b></code> | <code><b>4</b></code> | The color of the player in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+14. | <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+15. | <code><b>am_teleportercolor</b></code> | <code><b>184</b></code> | The color of teleporters in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+16. | <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+17. | <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+18. | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+19. | <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 20. | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.
 21. | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
-22. | <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [Console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
-23. | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the [Console](https://github.com/bradharding/doomretro/wiki/The-Console).
+22. | <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
+23. | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 24. | <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 25. | <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 26. | <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player's face in the status bar.
@@ -71,11 +71,11 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 67. | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 68. | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 69. | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
-70. | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles trails behind player and Cyberdemon rockets.
+70. | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind player and Cyberdemon rockets.
 71. | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 72. | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 73. | <code><b>r_shakescreen</b></code> | <code><b>100%</b></code> | The amount the screen shakes when the player is injured.
-74. | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles translucency in sprites and textures.
+74. | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and textures.
 75. | <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
 76. | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 77. | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
