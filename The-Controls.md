@@ -22,7 +22,7 @@ Control                                              | Action
 <kbd>F7</kbd>                                        | End a game.
 <kbd>F8</kbd>                                        | Toggle player messages on/off.
 <kbd>F9</kbd>                                        | Quickload a game.
-<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit *DOOM Retro*
+<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit *DOOM Retro*.
 <kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Change the gamma correction level.
 <kbd>PAUSE</kbd>                                     | Pause the game.
 <kbd>PRINTSCREEN</kbd>                               | Take a screenshot. Screenshots are saved in `Pictures\DOOM Retro\` for the current *Windows* user.
@@ -48,13 +48,13 @@ Control                                              | Action
 <kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use.
 <br>
 <br>
-#### Using a Mouse
+#### Using the Mouse
 Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mousewheel may be used to select the next/previous weapon.
 <br>
 <br>
 <br>
 #### Using a Gamepad
-*DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox Elite Wireless Controller](http://www.xbox.com/xbox-one/accessories/controllers/elite-wireless-controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected after a game has started.
+*DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox Elite Wireless Controller](http://www.xbox.com/xbox-one/accessories/controllers/elite-wireless-controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected at any time, even after a game has started.
 
 ![](http://2.bp.blogspot.com/-gfsPJdQvBW0/VjB3_UvENOI/AAAAAAAAFbI/1119XyQfbC0/s1600/gamepad.png)
 <br>
