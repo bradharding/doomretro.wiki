@@ -19,4 +19,4 @@ Control                                              | Action
 <br>
 ---
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
-<a name="2"></a><sup>2</sup>Panning around the map can only be performed when follow mode is off.<br>
+<a name="2"></a><sup>2</sup>Panning around the automap can only be performed when follow mode is off.<br>
