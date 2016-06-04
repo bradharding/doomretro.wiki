@@ -1,8 +1,8 @@
-The Automap is a top-down representation of the current map, and the player’s position within it.
+The automap is a top-down representation of the current map, and the player’s position within it.
 
 ![](http://3.bp.blogspot.com/-aOIrAVGL_50/VjPPjhmH_kI/AAAAAAAAFb4/KVJGdVj0p_k/s1600/automap.png)
 
-While the Automap is open, there are a few keys that have special functions:
+While the automap is open, there are a few keys that have special functions:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
