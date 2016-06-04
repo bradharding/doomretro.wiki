@@ -76,7 +76,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Secrets are drawn correctly as they are discovered by the player.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Enhanced screenshots:
-  - Screenshots are saved as Windows BMP instead of the now obsolete PCX format,
+  - Screenshots are saved as PNGs instead of the now obsolete PCX format,
   - Screenshots are the same size as the screen,
   - There is no limit on the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
@@ -91,6 +91,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 
 ![](http://1.bp.blogspot.com/-IRyJU1SaPAA/VeYnIm3ZyuI/AAAAAAAAFRc/FH1p6qODeT4/s1600/3.png)
 
-![](http://2.bp.blogspot.com/-uYv3nC-ta7w/Vq2rq39Ig7I/AAAAAAAAFfY/8-BV39Bc1FA/s1600/4.png)
+![](https://2.bp.blogspot.com/-7KJ_tOOPet0/V1Ilez7vaCI/AAAAAAAAFio/qxeZD81sZB4TVHNPT8WO4xIjJI9avUMggCLcB/s1600/4.png)
 
-![](http://3.bp.blogspot.com/-3NJtg-v2ebw/VpGN32FN_TI/AAAAAAAAFeI/o-PkhSolMIM/s1600/5.png)
+![](https://1.bp.blogspot.com/-8NSmmZYHe8g/V1Ile0hn4PI/AAAAAAAAFik/Ifv9LM60m2M8HtKu8CILaCixRXZ_DrbKgCLcB/s1600/5.png)
