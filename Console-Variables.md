@@ -21,8 +21,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 17. | <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 18. | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 19. | <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-20. | <code><b>ammo</b></code> | <code><b>50</b></code> | The player’s ammo.
-21. | <code><b>armor</b></code> | <code><b>0</b></code> | The player’s armor.
+20. | <code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
+21. | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
 22. | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.
 23. | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 24. | <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
@@ -36,7 +36,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 32. | <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
 33. | <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 34. | <code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for XInput gamepads.
-35. | <code><b>health</b></code> | <code><b>100</b></code> | The player’s health.
+35. | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
 36. | <code><b>iwadfolder</b></code> | <code><b>"C:\"</b></code> | The folder where an IWAD was last opened.
 37. | <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 38. | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
