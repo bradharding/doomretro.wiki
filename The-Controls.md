@@ -13,36 +13,36 @@ Here’s a list of the default keyboard controls:
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
 <kbd>ESC</kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  | Open the Menu.
-<kbd>TAB</kbd>                                       | Open the [automap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-<kbd>~</kbd>                                         | Open the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
-<kbd>F1</kbd>                                        | Open the `Help` screen.
-<kbd>F2</kbd>                                        | Open the `Save Game` menu.
-<kbd>F3</kbd>                                        | Open the `Load Game` menu.
-<kbd>F4</kbd>                                        | Open the `Sound Volume` menu.
-<kbd>F5</kbd>                                        | Toggle the graphic detail low/high.
-<kbd>F6</kbd>                                        | Quicksave a game.
-<kbd>F7</kbd>                                        | End a game.
-<kbd>F8</kbd>                                        | Toggle player messages on/off.
-<kbd>F9</kbd>                                        | Quickload a game.
-<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quit *DOOM Retro*.
-<kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Change the gamma correction level.
-<kbd>PAUSE</kbd>                                     | Pause the game.
-<kbd>PRINTSCREEN</kbd>                               | Take a screenshot. Screenshots are saved in <code>C:&#92;<i>username</i>&#92;Pictures&#92;DOOM Retro&#92;</code>.
-<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggle between windowed and fullscreen modes.
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Increase/decrease the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
-<kbd>1</kbd>                                         | Select the Fist/Chainsaw<sup>[1](#1)</sup>.
-<kbd>2</kbd>                                         | Select the Pistol.
-<kbd>3</kbd>                                         | Select the Shotgun/Super Shotgun<sup>[2](#2)</sup>.
-<kbd>4</kbd>                                         | Select the Chaingun.
-<kbd>5</kbd>                                         | Select the Rocket Launcher.
-<kbd>6</kbd>                                         | Select the Plasma Rifle<sup>[3](#3)</sup>.
-<kbd>7</kbd>                                         | Select the BFG-9000<sup>[3](#3)</sup>.
+<kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
+<kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<kbd>F1</kbd>                                        | Opens the help screen.
+<kbd>F2</kbd>                                        | Opens the `Save Game` menu.
+<kbd>F3</kbd>                                        | Opens the `Load Game` menu.
+<kbd>F4</kbd>                                        | Opens the `Sound Volume` menu.
+<kbd>F5</kbd>                                        | Toggles the graphic detail between low/high.
+<kbd>F6</kbd>                                        | Quicksaves a game.
+<kbd>F7</kbd>                                        | Ends a game.
+<kbd>F8</kbd>                                        | Toggles player messages on/off.
+<kbd>F9</kbd>                                        | Quickloads a game.
+<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quits *DOOM Retro*.
+<kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
+<kbd>PAUSE</kbd>                                     | Pauses the game.
+<kbd>PRINTSCREEN</kbd>                               | Takes a screenshot. (Screenshots are saved in <code>C:&#92;<i>username</i>&#92;Pictures&#92;DOOM Retro&#92;</code>.)
+<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
+<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Increases/decreases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
+<kbd>1</kbd>                                         | Selects the Fist/Chainsaw<sup>[1](#1)</sup>.
+<kbd>2</kbd>                                         | Selects the Pistol.
+<kbd>3</kbd>                                         | Selects the Shotgun/Super Shotgun<sup>[2](#2)</sup>.
+<kbd>4</kbd>                                         | Selects the Chaingun.
+<kbd>5</kbd>                                         | Selects the Rocket Launcher.
+<kbd>6</kbd>                                         | Selects the Plasma Rifle<sup>[3](#3)</sup>.
+<kbd>7</kbd>                                         | Selects the BFG-9000<sup>[3](#3)</sup>.
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Move forward.
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Move back.
 <kbd>&larr;</kbd>                                    | Turn left.
 <kbd>&rarr;</kbd>                                    | Turn right.
 <kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Run.
-<kbd>CAPSLOCK</kbd>                                  | Toggle “Always Run”.
+<kbd>CAPSLOCK</kbd>                                  | Toggles “Always Run”.
 <kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafe.
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafe left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafe right.
