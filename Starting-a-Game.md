@@ -1,12 +1,13 @@
 <br>
-As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual maps. Before you can start using *DOOM Retro*, map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* or *DOOM II*, such as through [Steam](http://store.steampowered.com/sub/18397/) or [GOG.com](http://www.gog.com/game/the_ultimate_doom). (Alternatively, the free shareware version of *DOOM* may be downloaded [here](http://distro.ibiblio.org/pub/linux/distributions/slitaz/sources/packages/d/doom1.wad).) Once you have a version of *DOOM* installed on your PC, you then need to let *DOOM Retro* know where this data is. You can do this by using either the [launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
+As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual maps. Before you can start using *DOOM Retro*, map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* or *DOOM II*, such as through [Steam](http://store.steampowered.com/sub/18397/) or [GOG.com](http://www.gog.com/game/the_ultimate_doom). (Alternatively, the free shareware version of *DOOM* may be downloaded [here](http://distro.ibiblio.org/pub/linux/distributions/slitaz/sources/packages/d/doom1.wad).) Once you have a version of *DOOM* installed on your PC, you then need to let *DOOM Retro* know where this data is. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
 <br>
 <br>
 <a name="using-the-wad=launcher"></a>
 ![](https://3.bp.blogspot.com/-ch4lmBmE_2c/V1O0eX6n9DI/AAAAAAAAFkI/WaWADoz-rFQuHU-Xg4XQ5vAk7IvuBAqxQCLcB/s1600/wadlauncher.png)
 
-![](http://2.bp.blogspot.com/-ocmysEC8h3A/ViGSf1y58yI/AAAAAAAAFYw/6WNFDslGVY0/s1600/wadlauncher.png)<br>
-The simplest way to start a game in *DOOM Retro* is to just double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM Retro* supports:
+![](http://2.bp.blogspot.com/-ocmysEC8h3A/ViGSf1y58yI/AAAAAAAAFYw/6WNFDslGVY0/s1600/wadlauncher.png)
+
+The simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM Retro* supports:
 
 IWAD                    |Game
 ------------------------|-----------------------------------------
