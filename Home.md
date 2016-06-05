@@ -1,6 +1,4 @@
-![](http://3.bp.blogspot.com/-gXCxi8nGS-Y/ViRISfAu-gI/AAAAAAAAFaE/lSpWWg7Nl1Q/s1600/wiki.png)
-
-![](https://3.bp.blogspot.com/-3NEPanZwgfA/V1OCNLjjOoI/AAAAAAAAFjA/Ejb-EQSkU9QEWEH2xsg4BhWe6fUsZOZ_gCLcB/s1600/introduction.png)
+![](https://4.bp.blogspot.com/-KjUCVDnMrUk/V1P-UwHdSrI/AAAAAAAAFk8/K1osqT3_Kog8acPQYWEzeFdM3RukaUgGACLcB/s1600/title.png)
 
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
