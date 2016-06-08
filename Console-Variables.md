@@ -23,7 +23,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 19. | <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 20. | <code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
 21. | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
-22. | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.
+22. | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies. (This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.)
 23. | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 24. | <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
 25. | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
