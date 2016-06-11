@@ -5,6 +5,7 @@ You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of
 ![](http://4.bp.blogspot.com/-OV4sSiSaX8Y/VjK3wVTTYoI/AAAAAAAAFbY/pypGw6JUjfE/s1600/mousekeyboard.png)
 <br>
 <br>
+<br>
 <a name="using-the-keyboard"></a>
 ![](https://3.bp.blogspot.com/-by7-dhb0SKo/V1O3Ood0yrI/AAAAAAAAFkY/uhGmEdRsBVowpQR_LpJomc6F4Agoopy4ACLcB/s1600/keyboard.png)
 
@@ -63,6 +64,8 @@ Moving the mouse left and right will turn the player, and while holding down the
 *DOOM Retro* supports modern XInput and DirectInput gamepads such as the [Microsoft Xbox Elite Wireless Controller](http://www.xbox.com/xbox-one/accessories/controllers/elite-wireless-controller) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected at any time, even after a game has started.
 
 ![](http://2.bp.blogspot.com/-gfsPJdQvBW0/VjB3_UvENOI/AAAAAAAAFbI/1119XyQfbC0/s1600/gamepad.png)
+<br>
+<br>
 <br>
 <br>
 ---
