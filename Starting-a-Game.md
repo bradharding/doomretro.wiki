@@ -2,6 +2,7 @@
 As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual maps. Before you can start using *DOOM Retro*, map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* or *DOOM II*, such as through [Steam](http://store.steampowered.com/sub/18397/) or [GOG.com](http://www.gog.com/game/the_ultimate_doom). (Alternatively, the free shareware version of *DOOM* may be downloaded [here](http://distro.ibiblio.org/pub/linux/distributions/slitaz/sources/packages/d/doom1.wad).) Once you have a version of *DOOM* installed on your PC, you then need to let *DOOM Retro* know where this data is. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
 <br>
 <br>
+<br>
 <a name="using-the-wad=launcher"></a>
 ![](https://3.bp.blogspot.com/-ch4lmBmE_2c/V1O0eX6n9DI/AAAAAAAAFkI/WaWADoz-rFQuHU-Xg4XQ5vAk7IvuBAqxQCLcB/s1600/wadlauncher.png)
 
@@ -25,6 +26,7 @@ If a PWAD is selected on its own, *DOOM Retro* will try to automatically open th
 The next time *DOOM Retro* is run, the folder that you navigated to before will open again.
 <br>
 <br>
+<br>
 <a name="using-the-command-line"></a>
 ![](https://2.bp.blogspot.com/-hfkBAAdNfkc/V1O0bCqJj7I/AAAAAAAAFkA/VznS7TDgHPAVU6hw0EHPBu7H16KKR8PXwCLcB/s1600/commandline.png)
 
@@ -37,6 +39,8 @@ To load a PWAD as well, use the `–file` command-line parameter, like in the fo
 doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\doomretro\breach\breach.wad
 ```
 Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Retro*.
+<br>
+<br>
 <br>
 <br>
 ---
