@@ -9,7 +9,9 @@
 *DOOM Retro* is singleplayer only, and runs in *Windows Vista* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OSX*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
-<br><br>
+<br>
+<br>
+<br>
 <a name="features"></a> 
 ![](https://3.bp.blogspot.com/-X76x0jmXKPc/V1OCNKTfviI/AAAAAAAAFi4/5RpSlgx-rUYrftgOpcSkQJIp7D0iSvCDgCLcB/s1600/features.png)
 
@@ -82,7 +84,9 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - There is no limit on the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
 <br>*And much more...*
-
+<br>
+<br>
+<br>
 <a name="screenshots"></a> 
 ![](https://3.bp.blogspot.com/-CnWU_UPE9xA/V1OCNMDZtHI/AAAAAAAAFi8/ZxSua-uMaCMMR2ROvhJoJNnG1vR8WOW5ACLcB/s1600/screenshots.png)
 ![](https://4.bp.blogspot.com/-kDHwRa3n9-Y/V1OHbqRMAbI/AAAAAAAAFjU/VMzMRt07eT4JEdPzHws_D4fepSuwxKzRACLcB/s1600/screenshot1.png)
