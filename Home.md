@@ -92,5 +92,5 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 ![](https://4.bp.blogspot.com/-kDHwRa3n9-Y/V1OHbqRMAbI/AAAAAAAAFjU/VMzMRt07eT4JEdPzHws_D4fepSuwxKzRACLcB/s1600/screenshot1.png)
 ![](https://2.bp.blogspot.com/-QSDPAemsQSI/V1OHb0edTOI/AAAAAAAAFjY/K6HBT2SboU4nI4E5UOZuZbGXMKw2ag3LgCLcB/s1600/screenshot2.png)
 ![](https://1.bp.blogspot.com/-OfGWRUn74q4/V1OHbo_vDyI/AAAAAAAAFjc/uKkLDbuG9do3be28Xq1LMx82zax6vsq2gCLcB/s1600/screenshot3.png)
-![](https://3.bp.blogspot.com/-Pk3DPku0jyA/V1OHcfnVvjI/AAAAAAAAFjo/71C-1IolcBcuyre1Z1Xiq3DOd-iaBGLvgCLcB/s1600/screenshot4.png)
+![](https://3.bp.blogspot.com/-bANN2lvN1ts/V10K9o9EEDI/AAAAAAAAFmo/rAxw0HAlF9MjUSDzlX_afICLfDB0wb4rQCLcB/s1600/4.png)
 ![](https://2.bp.blogspot.com/-kXmYChxJoKo/V1OHcbbI_RI/AAAAAAAAFjk/pXE0S7mFgNId0RvG6aeNkWd2CN3u_ZqgACLcB/s1600/screenshot5.png)
