@@ -44,7 +44,7 @@ CVAR | Default | Description
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles messages.
-<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player bobs when moving.
+<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view and weapon bobs up and down when moving.
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>33%</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected.
@@ -85,7 +85,7 @@ CVAR | Default | Description
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of Timidity’s configuration file.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
-<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player bobs when still.
+<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view bobs up and down when they stand still.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
