@@ -1,35 +1,35 @@
 Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
-  | CCMD    | Description
---- | ------- | -----------
-1.|<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
-2.|<code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
-3.|<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of [console commands](https://github.com/bradharding/doomretro/wiki/Console-Commands).
-4.|<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file.
-5.|<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
-6.|<code><b>endgame</b></code> | Ends a game.
-7.|<code><b>exitmap</b></code> | Exits the current map.
-8.|<code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
-9.|<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
-10.|<code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
-11.|<code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
-12.|<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#monster)</i>.
-13.|<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
-14.|<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code> | Warps to a map.
-15.|<code><b>maplist</b></code> | Shows a list of the available maps.
-16.|<code><b>mapstats</b></code> | Shows statistics about the current map.
-17.|<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
-18.|<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
-19.|<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
-20.|<code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
-21.|<code><b>playerstats</b></code> | Shows statistics about the player.
-22.|<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-23.|<code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
-24.|<code><b>resurrect</b></code> | Resurrects the player.
-25.|<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-26.|<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
-27.|<code><b>thinglist</b></code> | Shows a list of things in the current map.
-28.|<code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
+ CCMD    | Description
+ ------- | -----------
+<code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
+<code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of [console commands](https://github.com/bradharding/doomretro/wiki/Console-Commands).
+<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file.
+<code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
+<code><b>endgame</b></code> | Ends a game.
+<code><b>exitmap</b></code> | Exits the current map.
+<code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
+<code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#item)</i> to the player.
+<code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
+<code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
+<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#monster)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#monster)</i>.
+<code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
+<code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code> | Warps to a map.
+<code><b>maplist</b></code> | Shows a list of the available maps.
+<code><b>mapstats</b></code> | Shows statistics about the current map.
+<code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
+<code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
+<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
+<code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
+<code><b>playerstats</b></code> | Shows statistics about the player.
+<code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
+<code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
+<code><b>resurrect</b></code> | Resurrects the player.
+<code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
+<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
+<code><b>thinglist</b></code> | Shows a list of things in the current map.
+<code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
 
 <br>
 
