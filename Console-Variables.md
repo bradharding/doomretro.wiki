@@ -48,7 +48,7 @@ CVAR | Default | Description
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>33%</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected.
-<code><b>r_blood</b></code> | <code><b>all</b></code> | The color of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
+<code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 <code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
@@ -57,13 +57,13 @@ CVAR | Default | Description
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when monsters walk over them.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses reacting to barrel and rocket explosions.
-<code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses producing blood splats as they slide.
+<code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
-<code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code> or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
+<code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing Hall of Mirrors indicator.
 <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
