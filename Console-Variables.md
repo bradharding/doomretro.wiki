@@ -44,7 +44,7 @@ CVAR | Default | Description
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles messages.
-<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view and weapon bobs up and down when moving.
+<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>33%</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected.
@@ -84,6 +84,7 @@ CVAR | Default | Description
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
 <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of Timidity’s configuration file.
+<code><b>savegame</b></code> | <code><b>0</b></code> | The currently selected savegame in the menu.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view bobs up and down when they stand still.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
@@ -98,3 +99,4 @@ CVAR | Default | Description
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
+<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player's weapon bobs up and down when moving.
