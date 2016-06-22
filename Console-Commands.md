@@ -28,7 +28,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
 <code><b>resurrect</b></code> | Resurrects the player.
 <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-<code><b>spawn</b>&nbsp;[<i>[monster](#monster)</i>&#124;<i>[item](#item)</i>]</code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
+<code><b>spawn</b>&nbsp;<i>[monster](#monster)</i>&#124;<i>[item](#item)</i></code> | Spawns a <i>[monster](#monster)</i> or <i>[item](#item)</i>.
 <code><b>thinglist</b></code> | Shows a list of things in the current map.
 <code><b>unbind</b> <i>[control](#control)</i></code> | Unbinds the action from a <i>[control](#control)</i>.
 
