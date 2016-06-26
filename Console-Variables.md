@@ -86,7 +86,7 @@ CVAR | Default | Description
 <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of Timidity’s configuration file.
 <code><b>savegame</b></code> | <code><b>0</b></code> | The currently selected savegame in the menu.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
-<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view bobs up and down when they stand still.
+<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view and weapon bob up and down when they stand still.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
