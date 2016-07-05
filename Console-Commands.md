@@ -5,7 +5,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <code><b>bind</b>&nbsp;[<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
-<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file in <code>C:&#92;<i>username</i>&#92;DOOM Retro&#92;</code>.
+<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file.
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables).
 <code><b>endgame</b></code> | Ends a game.
 <code><b>exitmap</b></code> | Exits the current map.
