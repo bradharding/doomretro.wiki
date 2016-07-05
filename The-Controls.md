@@ -28,7 +28,7 @@ Control                                              | Action
 <kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quits *DOOM Retro*.
 <kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
 <kbd>PAUSE</kbd>                                     | Pauses the game.
-<kbd>PRINTSCREEN</kbd>                               | Takes a screenshot. (Screenshots are saved in <code>C:&#92;<i>username</i>&#92;Pictures&#92;DOOM Retro&#92;</code>.)
+<kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Increases/decreases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
 <kbd>1</kbd>                                         | Selects the Fist/Chainsaw<sup>[1](#1)</sup>.
