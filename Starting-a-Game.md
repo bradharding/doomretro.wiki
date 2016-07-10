@@ -30,7 +30,7 @@ The next time *DOOM Retro* is run, the folder that you navigated to before will 
 <a name="using-the-command-line"></a>
 ![](https://2.bp.blogspot.com/-hfkBAAdNfkc/V1O0bCqJj7I/AAAAAAAAFkA/VznS7TDgHPAVU6hw0EHPBu7H16KKR8PXwCLcB/s1600/commandline.png)
 
-Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the `doomretro.exe` icon and then click “Create shortcut”. A new file called `doomretro.exe – Shortcut.lnk` will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the `–iwad` command-line parameter followed by the full path of your chosen IWAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the `doomretro.exe` icon and then click “Create shortcut”. A new file called `doomretro.exe – Shortcut.lnk` will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the `–iwad` command-line parameter, a space, and then the full path of your chosen IWAD file. For example:
 ```
 doomretro.exe -iwad C:\DOOM\doom.wad
 ```
