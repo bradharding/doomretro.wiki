@@ -56,7 +56,7 @@ CVAR | Default | Description
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles corpses being randomly mirrored.
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when monsters walk over them.
-<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses reacting to barrel and rocket explosions.
+<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when near barrel and rocket explosions.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
