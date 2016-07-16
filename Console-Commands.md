@@ -26,7 +26,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound](#sound)</i> or <i>[music](#music)</i> lump.
 <code><b>playerstats</b></code> | Shows statistics about the player.
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-<code><b>reset</b> [<i>[cvar](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i>]</code> | Resets a [console variable](https://github.com/bradharding/doomretro/wiki/Console-Variables) to its default value.
+<code><b>reset</b> <i>[cvar](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Resets a [console variable](https://github.com/bradharding/doomretro/wiki/Console-Variables) to its default value.
 <code><b>resetall</b></code> | Resets all [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables) to their default values.
 <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
 <code><b>resurrect</b></code> | Resurrects the player.
