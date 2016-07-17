@@ -22,5 +22,5 @@ Cheat          | Effect
 <br>
 ---
 <sup>1</sup>May only be entered during a <i>DOOM II</i> game.<br>
-<sup>2</sup>May only be entered while in the automap.<br>
+<sup>2</sup>May only be entered while in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<br>
 <sup>3</sup>May only be entered during a <i>DOOM</i> game.
