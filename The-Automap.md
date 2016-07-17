@@ -17,6 +17,11 @@ Control                                              | Action
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pan<sup>[2](#2)</sup>
 <br>
 <br>
+The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+
+![](https://4.bp.blogspot.com/-HmUnq9TPNq4/V4sXhorFAkI/AAAAAAAAFn0/1J-97lnvGRQdhmE1LqUcKehsWMBS4MNaQCLcB/s1600/externalautomap.png)
+<br>
+<br>
 ---
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
 <a name="2"></a><sup>2</sup>Panning around the automap can only be performed when follow mode is off.<br>
