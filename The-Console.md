@@ -2,7 +2,7 @@
 
 ![](https://4.bp.blogspot.com/-QJD4g82QA9A/V3uG3mUqlYI/AAAAAAAAFnY/L_gSLEXIW6E670NK8nfVE-Him0omngVxwCLcB/s1600/screenshot4.png)
 
-While the console is open, there are a few keys and key combinations that have special functions:
+While the console is open, there are a few keys that have special functions:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
