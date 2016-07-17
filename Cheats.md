@@ -12,7 +12,7 @@ Cheat          | Effect
 <code><b>idclev</b><i>xy</i></code>   | Warp to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idclip</b></code>     | Toggle no clipping mode on or off<sup>1</sup>.
 <code><b>iddqd</b></code>      | Toggle degreelessness mode on or off. If entered while the player is dead, they are resurrected.
-<code><b>iddt</b></code>       | Toggle between a full automap, a full automap with things, and the normal automap<sup>2</sup>.
+<code><b>iddt</b></code>       | Toggle between a full [automap](https://github.com/bradharding/doomretro/wiki/The-Automap), a full [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) with things, and the normal [automap](https://github.com/bradharding/doomretro/wiki/The-Automap)<sup>2</sup>.
 <code><b>idfa</b></code>       | Receive all weapons, a backpack, full ammo and full armor.
 <code><b>idkfa</b></code>      | Receive all weapons, a backpack, full ammo, full armor and all keys for the current map.
 <code><b>idmus</b><i>xy</i></code>    | Change music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
