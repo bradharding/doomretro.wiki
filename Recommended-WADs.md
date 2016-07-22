@@ -2,7 +2,7 @@ Below is a concise list of assorted PWADs that I consider to be of a high standa
 
 PWAD                    |Author
 ------------------------|-----------------------------------------
-[*Ancient Aliens*](https://www.doomworld.com/vb/wads-mods/87784-ancient-aliens-a-megawad-for-boom/)|Paul “skillsaw” DeBruyne
+[*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 [*Back To Saturn X E1: Get Out Of My Stations*](https://www.doomworld.com/vb/thread/62529)|Michael “Esselfortium” Mancuso et al.
 [*Back To Saturn X E2: Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Michael “Esselfortium” Mancuso et al.
@@ -12,7 +12,7 @@ PWAD                    |Author
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
 [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
 [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
-[*Japanese Community Project*](https://www.doomworld.com/vb/wads-mods/87080-japanese-community-project-1st-version-released-please-feedback-for-final-version/)|Tatsurd-Cacocaco et al.
+[*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
