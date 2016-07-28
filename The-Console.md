@@ -1,6 +1,6 @@
 *DOOM Retro’s* console is a command-line interface that displays system and player messages, and allows the player to enter [console commands (CCMDs)](https://github.com/bradharding/doomretro/wiki/Console-Commands) and change [console variables (CVARs)](https://github.com/bradharding/doomretro/wiki/Console-Variables). It may be accessed at any time by pressing the <kbd>~</kbd> key. When pressed, the console will appear from the top of the screen and extend downwards to cover half the player’s view, pausing any gameplay. CCMDs and CVARs may then be typed directly at the prompt in the console.
 
-![](https://4.bp.blogspot.com/-QJD4g82QA9A/V3uG3mUqlYI/AAAAAAAAFnY/L_gSLEXIW6E670NK8nfVE-Him0omngVxwCLcB/s1600/screenshot4.png)
+![](https://2.bp.blogspot.com/-Fxuq-jpNXS8/V5nT2Ht1aII/AAAAAAAAFoM/QVw8Qq1uZxkL26hOTDC3P38UzJu2ffYYwCLcB/s1600/screenshot4.png)
 
 While the console is open, there are a few keys that have special functions:
 
