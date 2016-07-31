@@ -1,20 +1,20 @@
 Parameter              | Description
 -----------------------|---------------------------------------------------------------------------
-<code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Load a configuration file.
-<code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Load a *DeHackEd* file.
-<code><b>–episode</b> <i>episode</i></code>     |Autostart a game on a specific episode.
-<code><b>–expansion</b> <i>expansion</i></code> |Autostart a game on a specific expansion.
-<code><b>–fast</b></code>                |Fast monsters.
-<code><b>–file</b> <i>filename</i><b>.wad</b></code>       |Load a PWAD file.
-<code><b>–iwad</b> <i>filename</i><b>.wad</b></code>       |Load an IWAD file.
-<code><b>–loadgame</b> <i>savegame</i></code>   |Load a previously saved game.
-<code><b>–nodeh</b></code>               |Disable loading of `DEHACKED` lumps.
-<code><b>–nomonsters</b></code>          |Disable monsters.
-<code><b>–nomusic</b></code>             |Disable music.
-<code><b>–nosfx</b></code>               |Disable SFX.
-<code><b>–nosound</b></code>             |Disable music and SFX.
-<code><b>–pistolstart</b></code>             |Force the player to start each map with only a pistol.
-<code><b>–respawn</b></code>          |Respawning monsters.
-<code><b>–skill</b> <i>skilllevel</i></code>    |Autostart a game on a specific skill level.
-<code><b>–turbo</b> <i>speed</i></code>         |Change the speed of the player.
-<code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostart a game on a specific map.
+<code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
+<code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Loads a *DeHackEd* file.
+<code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
+<code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game on a specific *DOOM II* expansion.
+<code><b>–fast</b></code>                |Enables fast monsters.
+<code><b>–file</b> <i>filename</i><b>.wad</b></code>       |Loads a PWAD file.
+<code><b>–iwad</b> <i>filename</i><b>.wad</b></code>       |Loads an IWAD file.
+<code><b>–loadgame</b> <i>savegame</i></code>   |Loads a previously saved game.
+<code><b>–nodeh</b></code>               |Disables loading of `DEHACKED` lumps.
+<code><b>–nomonsters</b></code>          |Disables monsters.
+<code><b>–nomusic</b></code>             |Disables music.
+<code><b>–nosfx</b></code>               |Disables sound effects.
+<code><b>–nosound</b></code>             |Disables music and sound effects.
+<code><b>–pistolstart</b></code>             |Forces the player to start each map with only a pistol.
+<code><b>–respawn</b></code>          |Enables respawning monsters.
+<code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
+<code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
+<code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game on a specific map.
