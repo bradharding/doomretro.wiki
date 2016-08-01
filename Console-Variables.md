@@ -43,7 +43,7 @@ CVAR | Default | Description
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
-<code><b>messages</b></code> | <code><b>off</b></code> | Toggles messages.
+<code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
