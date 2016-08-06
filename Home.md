@@ -21,29 +21,29 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A 256-color software renderer, scaled up onto the screen using [*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL) hardware acceleration.
 - [x] A widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
-- [x] Uncapped framerates.
-- [x] Alpha, additive and per-pixel translucency effects.
-- [x] More blood.
+- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] The framerate is uncapped.
+- [x] There are several alpha, additive and per-pixel translucency effects.
+- [x] More blood is produced when shooting monsters.
 - [x] All blood spilt leaves splats on the floor.
 - [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, Spectres have “fuzzy” blood, and Lost Souls have no blood.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
-- [x] Brightmaps for certain wall textures.
+- [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
-- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the ground as they slide along.
+- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the ground as they slide about.
 - [x] The screen shakes when the player is injured.
-- [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
+- [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
-- [x] Support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
-- [x] Specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
-- [x] Specific support for:
+- [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
+- [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
+- [x] There is also specific support for:
   - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
-- [x] Bundled with Alun “Viggles” Bestor’s Cacoward 2015 winner *Breach*.
-- [x] Various rendering improvements:
+- [x] It is bundled with Alun “Viggles” Bestor’s Cacoward 2015 winner *Breach*.
+- [x] There are various rendering improvements, which include:
   - The removal of many “firelines” and “slime trails”,
   - The removal of “sparkles” along the bottom edge of doors,
   - Better drawn floors and ceilings,
@@ -51,23 +51,23 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Smoother lighting,
   - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
-- [x] Improved keyboard support:
+- [x] Keyboard support is improved:
   - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
   - The <kbd>WINDOWS</kbd> key is disabled.
-- [x] Support for DirectInput and XInput gamepads:
-  - XInput gamepads vibrate when the player is injured or fires a weapon,
+- [x] Support has been added for *DirectInput* and *XInput* gamepads:
+  - *XInput* gamepads vibrate when the player is injured or fires a weapon,
   - Gamepads can be connected in the middle of a game.
-- [x] Improved mouse support:
+- [x] There is improved mouse support:
   - A higher mouse sensitivity is allowed,
   - Vertical mouse movement is disabled by default,
   - The mousewheel can be used to change weapons.
-- [x] Over 750 level-specific fixes for the original *DOOM* IWADs:
+- [x] Over 750 level-specific fixes for the original *DOOM* IWADs have been implemented, which include:
   - Missing textures that cause floors and ceilings to “bleed”,
   - Incorrect textures,
   - Misaligned textures,
-  - Monsters stuck in walls or each other.
-- [x] Extensive player statistics through the `playerstats` console command.
+  - Monsters that are stuck in walls or each other.
+- [x] Extensive player statistics may be displayed by using the `playerstats` console command.
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
   - The automap updates dynamically as the player moves around the map,
   - The automap may be shown on external display,
@@ -76,7 +76,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Solid walls are twice as wide and are drawn over other walls,
   - Secrets are drawn correctly as they are discovered by the player.
 - [x] Several improvements have been made to the menu and message systems.
-- [x] Enhanced screenshots:
+- [x] Screenshots have been enhanced:
   - Screenshots are saved as PNGs instead of the now obsolete PCX format,
   - Screenshots are the same size as the screen,
   - There is no limit to the number of screenshots that can be taken.
