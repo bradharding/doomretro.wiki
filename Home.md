@@ -17,7 +17,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 
 - [x] A simple and convenient built-in WAD launcher.
 - [x] Uses version 2.0.4 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
-- [x] A resolution of 640×400 (twice the resolution of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
+- [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, scaled up onto the screen using [*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL) hardware acceleration.
 - [x] A widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
@@ -31,8 +31,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
 - [x] Brightmaps for certain wall textures.
-- [x] Randomly mirrored corpses.
-- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood as they slide along.
+- [x] Corpses are randomly mirrored.
+- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the ground as they slide along.
 - [x] The screen shakes when the player is injured.
 - [x] 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
@@ -49,7 +49,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Better drawn floors and ceilings,
   - Changes in height are drawn more accurately,
   - Smoother lighting,
-  - Tweaks have been made to the status bar,
   - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Improved keyboard support:
@@ -60,7 +59,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - XInput gamepads vibrate when the player is injured or fires a weapon,
   - Gamepads can be connected in the middle of a game.
 - [x] Improved mouse support:
-  - Higher mouse sensitivity is allowed,
+  - A higher mouse sensitivity is allowed,
   - Vertical mouse movement is disabled by default,
   - The mousewheel can be used to change weapons.
 - [x] Over 750 level-specific fixes for the original *DOOM* IWADs:
@@ -68,11 +67,10 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Incorrect textures,
   - Misaligned textures,
   - Monsters stuck in walls or each other.
-- [x] The help screen has been updated.
-- [x] Detailed player statistics.
+- [x] Extensive player statistics through the `playerstats` console command.
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
-  - The automap updates dynamically,
-  - The automap may be displayed on a second screen,
+  - The automap updates dynamically as the player moves around the map,
+  - The automap may be shown on external display,
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
@@ -81,9 +79,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Enhanced screenshots:
   - Screenshots are saved as PNGs instead of the now obsolete PCX format,
   - Screenshots are the same size as the screen,
-  - There is no limit on the number of screenshots that can be taken.
+  - There is no limit to the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
-<br>*And much more...*
 <br>
 <br>
 <br>
