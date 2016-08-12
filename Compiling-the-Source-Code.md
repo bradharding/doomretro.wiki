@@ -18,10 +18,36 @@
     ```
     sudo git clone https://github.com/bradharding/doomretro.git
     ```
-  3. Enter the *DOOM Retro* source code directory and build it:
+  
+  3. Enter the *DOOM Retro* source code directory and build it, using either the Makefile or using CMake:
 
-    ```
-    cd doomretro/src
-    sudo make
-    ```
-  4. Copy the resulting `doomretro` binary and `res\doomretro.wad` into their own folder.
+    3a. Using the Makefile
+
+      ````
+      cd doomretro/src
+      sudo make
+      ```
+      Copy the resulting `doomretro` binary and `res\doomretro.wad` into their own folder.
+    
+    3b. Using CMake
+    
+      ````
+      mkdir build
+      cd build
+      cmake ..
+      make
+      ````
+      
+      You can then run ./doomretro from the build directory.
+
+      If you want to install it system-wide, then:
+
+      ````
+      make install
+      ````
+
+      And if you want to install it into a certain folder (e.g. to build a package), then:
+    
+      ````
+      make install DESTDIR=/path/to/root
+      ````
