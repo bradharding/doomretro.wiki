@@ -17,7 +17,7 @@
     sudo git clone https://github.com/bradharding/doomretro.git
     ```
   
-  3. Enter the *DOOM Retro* source code directory and build it, using either the makefile or *CMake*:
+  3. Enter the *DOOM Retro* source code directory and build it, using either the makefile or [*CMake*](https://cmake.org/):
 
     3a. Using the makefile:
 
@@ -27,7 +27,7 @@
       ```
       Copy the resulting `doomretro` binary and `res\doomretro.wad` into their own directory.
     
-    3b. Using CMake:
+    3b. Using [*CMake*](https://cmake.org/):
     
       ````
       mkdir build
