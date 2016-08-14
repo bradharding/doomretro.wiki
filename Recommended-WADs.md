@@ -15,6 +15,7 @@ PWAD                    |Author
 [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
+[*Miasma*](https://www.doomworld.com/vb/wads-mods/86466-miasma-v2/)|Tourniquet
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 [*Mutiny*](https://www.doomworld.com/vb/wads-mods/90203-release-mutiny-rc1-limit-removing/)|40oz et al.
