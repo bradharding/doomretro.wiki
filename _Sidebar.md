@@ -22,3 +22,6 @@
 11. [Support](https://github.com/bradharding/doomretro/wiki/Support)
 12. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
 13. [License](https://github.com/bradharding/doomretro/wiki/License)
+<br>
+<br>
+![](https://api.travis-ci.org/bradharding/doomretro.svg)
