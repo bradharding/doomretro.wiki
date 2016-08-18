@@ -83,7 +83,7 @@ CVAR | Default | Description
 <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
-<code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *Timidity’s* configuration file.
+<code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *TiMidity’s* configuration file.
 <code><b>savegame</b></code> | <code><b>0</b></code> | The currently selected savegame in the menu.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view and weapon bob up and down when they stand still.
