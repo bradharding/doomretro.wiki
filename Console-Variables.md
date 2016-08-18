@@ -23,7 +23,7 @@ CVAR | Default | Description
 <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
-<code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies. (This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.)
+<code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>1</sup>
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
@@ -100,3 +100,7 @@ CVAR | Default | Description
 <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player's weapon bobs up and down when moving.
+<br>
+<br>
+---
+<sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.
