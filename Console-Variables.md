@@ -35,7 +35,7 @@ CVAR | Default | Description
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
-<code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for XInput gamepads.
+<code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for *XInput* gamepads.
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
 <code><b>iwadfolder</b></code> | <code><b>"C:\"</b></code> | The folder where an IWAD was last opened.
 <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
@@ -71,10 +71,10 @@ CVAR | Default | Description
 <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
-<code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
+<code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when <code><b>r_detail</b></code> is <code><b>low</b></code> (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
-<code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind player and Cyberdemon rockets.
+<code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind player and cyberdemon rockets.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shakescreen</b></code> | <code><b>100%</b></code> | The amount the screen shakes when the player is injured.
