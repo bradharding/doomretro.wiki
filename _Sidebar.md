@@ -24,4 +24,4 @@
 13. [License](https://github.com/bradharding/doomretro/wiki/License)
 <br>
 <br>
-![](https://api.travis-ci.org/bradharding/doomretro.svg)
+[![](https://api.travis-ci.org/bradharding/doomretro.svg)](https://travis-ci.org/bradharding/doomretro)
