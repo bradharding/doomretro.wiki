@@ -4,7 +4,7 @@
   3. Select the `BUILD` menu and then `Build Solution`.
   4. Once compiled, the resulting `doomretro.exe` will be placed in the `msvc\Release\` folder.
 
-2. Compiling *DOOM Retro* on a Debian-based GNU Linux distro:
+2. Compiling *DOOM Retro* on a *Debian*-based *Linux* distribution:
   1. Open the terminal and download the necessary tools:
 
     ```
