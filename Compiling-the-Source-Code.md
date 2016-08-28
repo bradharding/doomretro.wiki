@@ -8,8 +8,8 @@
   1. Open the terminal and download the necessary tools:
 
     ```
-    sudo apt-get install libsdl2-dev libsdl2-mixer-dev libsdl2-image-dev build-essential pkg-config
-        autotools-dev autoconf git
+    sudo apt-get install libsdl2-dev libsdl2-mixer-dev libsdl2-image-dev
+        build-essential pkg-config autotools-dev autoconf git
     ```
   2. Locally clone the source using *git*:
 
