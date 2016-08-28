@@ -26,14 +26,14 @@ CVAR | Default | Description
 <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>1</sup>
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
-<code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps for player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player's face in the status bar.
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM Retro* started.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
-<code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity.
+<code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 <code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for *XInput* gamepads.
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
@@ -41,7 +41,7 @@ CVAR | Default | Description
 <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
-<code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity.
+<code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
