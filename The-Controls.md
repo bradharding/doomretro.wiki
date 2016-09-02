@@ -68,7 +68,8 @@ Moving the mouse left and right will turn the player, and while holding down the
 <br>
 <br>
 <br>
----
+![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+
 <a name="1"></a><sup>1</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
 <a name="2"></a><sup>2</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
 <a name="3"></a><sup>3</sup>The plasma rifle and BFG-9000 are not available in *DOOM Shareware*.
