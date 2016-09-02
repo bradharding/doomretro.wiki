@@ -20,7 +20,8 @@ Cheat          | Effect
 <code><b>idspispopd</b></code> | Toggles no clipping mode<sup>3</sup>.
 <br>
 <br>
----
+![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+
 <sup>1</sup>This cheat can only be entered during a <i>DOOM II</i> game.<br>
 <sup>2</sup>This cheat can only be entered while in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<br>
 <sup>3</sup>This cheat can only be entered during a <i>DOOM</i> game.
