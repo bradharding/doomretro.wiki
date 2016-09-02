@@ -43,6 +43,7 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 <br>
 <br>
 <br>
----
+![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+
 <a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.<br>
 <a name="2"></a><sup>2</sup>PWADs may not be used with *DOOM Shareware*.
