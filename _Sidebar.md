@@ -5,21 +5,21 @@
 2. [Starting a Game](https://github.com/bradharding/doomretro/wiki/Starting-a-Game)<br>
 2.1. [Using the WAD Launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-wad-launcher)<br>
 2.2. [Using the Command-line](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#using-the-command-line)<br>
-3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)
+3. [Command-line Parameters](https://github.com/bradharding/doomretro/wiki/Command-line-Parameters)<br>
 4. [The Controls](https://github.com/bradharding/doomretro/wiki/The-Controls)<br>
 4.1. [Using the Keyboard](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-keyboard)<br>
 4.2. [Using the Mouse](https://github.com/bradharding/doomretro/wiki/The-Controls#using-the-mouse)<br>
-4.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)
+4.3. [Using a Gamepad](https://github.com/bradharding/doomretro/wiki/The-Controls#using-a-gamepad)<br>
 5. [The Automap](https://github.com/bradharding/doomretro/wiki/The-Automap)<br>
 6. [The Console](https://github.com/bradharding/doomretro/wiki/The-Console)<br>
 6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
-7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)
-8. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)
-9. [Frequently Asked Questions](https://github.com/bradharding/doomretro/wiki/Frequently-Asked-Questions)
-10. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)
-11. [Support](https://github.com/bradharding/doomretro/wiki/Support)
-12. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)
+7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)<br>
+8. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)<br>
+9. [Frequently Asked Questions](https://github.com/bradharding/doomretro/wiki/Frequently-Asked-Questions)<br>
+10. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)<br>
+11. [Support](https://github.com/bradharding/doomretro/wiki/Support)<br>
+12. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)<br>
 13. [License](https://github.com/bradharding/doomretro/wiki/License)
 <br>
 <br>
