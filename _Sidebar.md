@@ -1,4 +1,5 @@
-![](https://2.bp.blogspot.com/-8PJKIDY40Rs/V8k4BVLmMPI/AAAAAAAAFpA/8ebk39E-axk25oQQs7Wxp8YKDAUk9H9AACLcB/s1600/contents.png)<br>
+![](https://2.bp.blogspot.com/-8PJKIDY40Rs/V8k4BVLmMPI/AAAAAAAAFpA/8ebk39E-axk25oQQs7Wxp8YKDAUk9H9AACLcB/s1600/contents.png)
+
 1. [Introduction](https://github.com/bradharding/doomretro/wiki)<br>
 1.1. [Features](https://github.com/bradharding/doomretro/wiki#features)<br>
 1.2. [Screenshots](https://github.com/bradharding/doomretro/wiki#screenshots)<br>
