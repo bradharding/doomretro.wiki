@@ -102,5 +102,6 @@ CVAR | Default | Description
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player's weapon bobs up and down when moving.
 <br>
 <br>
----
+![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+
 <sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.
