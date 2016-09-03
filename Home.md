@@ -83,7 +83,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Several improvements have been made to monster animations.
 <br>
 <br>
-<br>
+
 <a name="screenshots"></a> 
 ![](https://3.bp.blogspot.com/-CnWU_UPE9xA/V1OCNMDZtHI/AAAAAAAAFi8/ZxSua-uMaCMMR2ROvhJoJNnG1vR8WOW5ACLcB/s1600/screenshots.png)
 ![](https://4.bp.blogspot.com/-kDHwRa3n9-Y/V1OHbqRMAbI/AAAAAAAAFjU/VMzMRt07eT4JEdPzHws_D4fepSuwxKzRACLcB/s1600/screenshot1.png)
