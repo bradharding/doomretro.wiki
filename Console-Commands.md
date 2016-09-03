@@ -2,7 +2,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
  CCMD    | Description
  ------- | -----------
-<code><b>bind</b>&nbsp;<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>1</sup>
+<code><b>bind</b>&nbsp;<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
 <code><b>bindlist</b></code> | Shows a list of bound controls.
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
@@ -78,4 +78,4 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<sup>1</sup>Please note that not all [<i>actions</i>](#action) can be bound to all [<i>controls</i>](#control).
+<a name="1"></a><sup>1</sup>Please note that not all [<i>actions</i>](#action) can be bound to all [<i>controls</i>](#control).
