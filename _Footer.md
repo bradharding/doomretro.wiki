@@ -1,0 +1,1 @@
+![](https://2.bp.blogspot.com/-Y5a1JWWD_YE/V8ogwu6tuZI/AAAAAAAAFqA/bI0E6PjFgGcGmJWRTlCjWZVhkJv0YwSzACLcB/s1600/copyright.png)
