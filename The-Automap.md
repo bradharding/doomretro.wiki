@@ -24,6 +24,7 @@ The automap may be shown on an external display by enabling the <code>am_externa
 ![](https://4.bp.blogspot.com/-HmUnq9TPNq4/V4sXhorFAkI/AAAAAAAAFn0/1J-97lnvGRQdhmE1LqUcKehsWMBS4MNaQCLcB/s1600/externalautomap.png)
 <br>
 <br>
+<br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
