@@ -23,7 +23,7 @@ CVAR | Default | Description
 <code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
-<code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>1</sup>
+<code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
@@ -104,4 +104,4 @@ CVAR | Default | Description
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.
+<a name="1"></a><sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) is used.
