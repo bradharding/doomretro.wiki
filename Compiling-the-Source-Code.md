@@ -19,7 +19,7 @@
   
   3. Enter the *DOOM Retro* source code directory and build it, using either the makefile or [*CMake*](https://cmake.org/):
 
-    3a. Using the makefile:
+    1. Using the makefile:
 
       ````
       cd doomretro/src
@@ -27,7 +27,7 @@
       ```
       Copy the resulting `doomretro` binary and `res\doomretro.wad` into their own directory.
     
-    3b. Using [*CMake*](https://cmake.org/):
+    2. Using [*CMake*](https://cmake.org/):
     
       ````
       mkdir build
