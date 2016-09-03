@@ -6,15 +6,15 @@ While the automap is open, there are a few keys that have special functions:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zoom In/Out
-<kbd>F</kbd>                                         | Follow Mode
-<kbd>R</kbd>                                         | Rotate Mode
-<kbd>G</kbd>                                         | Grid
-<kbd>M</kbd>                                         | Mark Spot
-<kbd>C</kbd>                                         | Clear Mark(s)<sup>[1](#1)</sup>
-<kbd>0</kbd>                                         | Full Zoom
-<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pan<sup>[2](#2)</sup>
-<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pan<sup>[2](#2)</sup>
+<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zooms in/out.
+<kbd>F</kbd>                                         | Toggles follow mode.
+<kbd>R</kbd>                                         | Toggles rotate mode.
+<kbd>G</kbd>                                         | Toggles the grid.
+<kbd>M</kbd>                                         | Marks a spot
+<kbd>C</kbd>                                         | Clears mark(s)<sup>[1](#1)</sup>
+<kbd>0</kbd>                                         | Toggles full zoom.
+<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pans around the map.<sup>[2](#2)</sup>
+<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
 <br>
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
