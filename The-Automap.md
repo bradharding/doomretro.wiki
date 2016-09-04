@@ -17,6 +17,7 @@ Control                                              | Action
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
 <br>
 <br>
+<a name="the-external-automap"></a>
 ![](https://3.bp.blogspot.com/-UjgPVgjE5i4/V8u_ws2cnfI/AAAAAAAAFqY/NFY_3qfKh-IYoBLSO1g1g2hLtL3rAJS2QCLcB/s1600/external.png)
 
 The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
@@ -25,6 +26,7 @@ The automap may be shown on an external display by enabling the <code>am_externa
 <br>
 <br>
 <br>
+<a name="the-players-path"></a>
 ![](https://4.bp.blogspot.com/-EQXWc3ZFmnA/V8u_wrkooKI/AAAAAAAAFqU/xSk7yTgkmMI4HeGGKssJHukqEhUwIoalQCLcB/s1600/path.png)
 
 *Coming soon.*
