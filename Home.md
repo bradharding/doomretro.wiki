@@ -67,10 +67,10 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Incorrect textures,
   - Misaligned textures,
   - Monsters that are stuck in walls or each other.
-- [x] Extensive player statistics may be displayed by using the `playerstats` console command.
+- [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/Player-Stats).
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
   - The automap updates dynamically as the player moves around the map,
-  - The automap may be shown on external display,
+  - The automap may be shown on [external display](https://github.com/bradharding/doomretro/wiki/The-Automap#the-external-automap),
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
