@@ -17,13 +17,14 @@
 6. [The Console](https://github.com/bradharding/doomretro/wiki/The-Console)<br>
 6.1. [Console Commands](https://github.com/bradharding/doomretro/wiki/Console-Commands)<br>
 6.2. [Console Variables](https://github.com/bradharding/doomretro/wiki/Console-Variables)<br>
-7. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)<br>
-8. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)<br>
-9. [Frequently Asked Questions](https://github.com/bradharding/doomretro/wiki/Frequently-Asked-Questions)<br>
-10. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)<br>
-11. [Support](https://github.com/bradharding/doomretro/wiki/Support)<br>
-12. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)<br>
-13. [License](https://github.com/bradharding/doomretro/wiki/License)
+7. [Player Stats](https://github.com/bradharding/doomretro/wiki/Player-Stats)<br>
+8. [Cheats](https://github.com/bradharding/doomretro/wiki/Cheats)<br>
+9. [Compiling the Source Code](https://github.com/bradharding/doomretro/wiki/Compiling-the-Source-Code)<br>
+10. [Frequently Asked Questions](https://github.com/bradharding/doomretro/wiki/Frequently-Asked-Questions)<br>
+11. [Recommended WADs](https://github.com/bradharding/doomretro/wiki/Recommended-WADs)<br>
+12. [Support](https://github.com/bradharding/doomretro/wiki/Support)<br>
+13. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)<br>
+14. [License](https://github.com/bradharding/doomretro/wiki/License)
 
 ![](https://1.bp.blogspot.com/-6QlIHNvLBWw/V8liV6uwVeI/AAAAAAAAFpU/cyxl-uq18fMxRN9ALHhcKQWWV6uoNehlwCLcB/s1600/smalldivider.png)
 <br>
