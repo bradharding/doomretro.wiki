@@ -9,6 +9,7 @@ PWAD                    |Author
 [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/)|VGA
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
+[*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
 [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
 [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
