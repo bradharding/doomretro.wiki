@@ -95,7 +95,7 @@ CVAR | Default | Description
 <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
-<code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical synchronization with the display’s refresh rate.
+<code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical sync with the display’s refresh rate.
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
