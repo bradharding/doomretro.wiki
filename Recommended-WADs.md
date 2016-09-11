@@ -1,4 +1,4 @@
-Below is a concise list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*. [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/) is  bundled with *DOOM Retro*, and a map pack containing all of these may be downloaded [here](https://www.dropbox.com/s/9dr1f6nwxtq8u8o/doomretro-mappack.zip?dl=1).
+Below is a list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*. [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/) is bundled with *DOOM Retro*, and a map pack containing all of these may be downloaded [here](https://www.dropbox.com/s/9dr1f6nwxtq8u8o/doomretro-mappack.zip?dl=1).
 
 PWAD                    |Author
 ------------------------|-----------------------------------------
@@ -12,6 +12,7 @@ PWAD                    |Author
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
+[*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
 [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
