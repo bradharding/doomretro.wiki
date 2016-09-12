@@ -23,6 +23,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
+- [x] MIDI, MP3 and Ogg music lumps are supported.
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is produced when shooting monsters.
 - [x] All blood spilt leaves splats on the floor.
