@@ -10,8 +10,8 @@ Control                                              | Action
 <kbd>F</kbd>                                         | Toggles follow mode.
 <kbd>R</kbd>                                         | Toggles rotate mode.
 <kbd>G</kbd>                                         | Toggles the grid.
-<kbd>M</kbd>                                         | Marks a spot
-<kbd>C</kbd>                                         | Clears mark(s)<sup>[1](#1)</sup>
+<kbd>M</kbd>                                         | Marks a spot.
+<kbd>C</kbd>                                         | Clears mark(s).<sup>[1](#1)</sup>
 <kbd>0</kbd>                                         | Toggles full zoom.
 <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pans around the map.<sup>[2](#2)</sup>
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
