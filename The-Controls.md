@@ -54,14 +54,14 @@ Control                                              | Action
 <a name="using-the-mouse"></a>
 ![](https://1.bp.blogspot.com/-Mm0iPPGtUQE/V1O3OkhTKXI/AAAAAAAAFkc/n8smG_jB_60JzxC4ri_WWGomgat_RbSMQCLcB/s1600/mouse.png)
 
-Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mousewheel may be used to select the next/previous weapon.
+Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel may be used to select the next/previous weapon.
 <br>
 <br>
 <br>
 <a name="using-a-gamepad"></a>
 ![](https://3.bp.blogspot.com/-14292rWhh8I/V1O3OrA6e8I/AAAAAAAAFkU/Y8OR0aOJ-uQi7hnN79Mr4pz69Qu7c_g8QCLcB/s1600/gamepad.png)
 
-*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [Microsoft Xbox Elite Wireless Controller](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) and the [Logitech F710 Wireless Gamepad](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected at any time, even after a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
+*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) and the [*Logitech F710 Wireless Gamepad*](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
 
 ![](http://2.bp.blogspot.com/-gfsPJdQvBW0/VjB3_UvENOI/AAAAAAAAFbI/1119XyQfbC0/s1600/gamepad.png)
 <br>
