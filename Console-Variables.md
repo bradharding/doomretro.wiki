@@ -64,7 +64,7 @@ CVAR | Default | Description
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
-<code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing Hall of Mirrors indicator.
+<code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles the bottom of sprites being clipped in a liquid sector.
