@@ -30,7 +30,7 @@ CVAR | Default | Description
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player's face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time since *DOOM Retro* started.
+<code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 <code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
