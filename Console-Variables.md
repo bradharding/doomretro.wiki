@@ -49,7 +49,7 @@ CVAR | Default | Description
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
-<code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
+<code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles corpses of marines being randomly colored.
