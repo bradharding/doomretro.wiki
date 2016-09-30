@@ -8,6 +8,7 @@ CVAR | Default | Description
 <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the [automap’s](https://github.com/bradharding/doomretro/wiki/The-Automap) background (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_cdwallcolor</b></code> | <code><b>160</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>am_crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
 <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
@@ -20,7 +21,6 @@ CVAR | Default | Description
 <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>am_xhaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
 <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
@@ -46,7 +46,7 @@ CVAR | Default | Description
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
-<code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
+<code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 <code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
@@ -88,10 +88,13 @@ CVAR | Default | Description
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view and weapon bob up and down when they stand still.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
+<code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <b>playerstats</b> console command (<code><b>imperial</b></code> or <code><b>metric</b></code>).
+<code><b>version</b></code> | <code><b>"2.3"</b></code> | <i>DOOM Retro’s</i> version.
 <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<code><b>vid_scaledriver</b></code> | <code><b>""</b></code> | The driver used to scale the display (<code><b>""</b></code>, <code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
+<code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly.
+<code><b>vid_scaleapi</b></code> | <code><b>""</b></code> | The driver used to scale the display (<code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
