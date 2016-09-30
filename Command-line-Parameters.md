@@ -9,12 +9,14 @@ Parameter              | Description
 <code><b>–iwad</b> <i>filename</i><b>.wad</b></code>       |Loads an IWAD file.
 <code><b>–loadgame</b> <i>savegame</i></code>   |Loads a previously saved game.
 <code><b>–nodeh</b></code>               |Disables loading of `DEHACKED` lumps.
+<code><b>–nomapinfo</b></code>           |Disables loading of `MAPINFO` lumps.
 <code><b>–nomonsters</b></code>          |Disables monsters.
 <code><b>–nomusic</b></code>             |Disables music.
 <code><b>–nosfx</b></code>               |Disables sound effects.
 <code><b>–nosound</b></code>             |Disables music and sound effects.
 <code><b>–pistolstart</b></code>             |Forces the player to start each map with only a pistol.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
+<code><b>–savedir</b> <i>folder</i></code>      |Specify where savegames will be saved and loaded.
 <code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game on a specific map.
