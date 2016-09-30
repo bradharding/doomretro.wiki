@@ -23,7 +23,7 @@ CVAR | Default | Description
 <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>ammo</b></code> | <code><b>0</b></code> | The player’s ammo.
+<code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently selected weapon.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
 <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
@@ -58,7 +58,7 @@ CVAR | Default | Description
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles corpses being randomly mirrored.
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when monsters walk over them.
-<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when near barrel and rocket explosions.
+<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
@@ -73,10 +73,10 @@ CVAR | Default | Description
 <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
-<code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
+<code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of the pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
-<code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind player and cyberdemon rockets.
+<code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind rockets fired by the player and cyberdemons.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shakescreen</b></code> | <code><b>100%</b></code> | The amount the screen shakes when the player is injured.
