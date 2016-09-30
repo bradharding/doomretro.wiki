@@ -43,7 +43,7 @@ CVAR | Default | Description
 <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
-<code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>m_sensitivity</b></code> | <code><b>32</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
