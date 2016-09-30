@@ -35,7 +35,7 @@ CVAR | Default | Description
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
-<code><b>gp_sensitivity</b></code> | <code><b>32</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>gp_sensitivity</b></code> | <code><b>64</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 <code><b>gp_vibrate</b></code> | <code><b>on</b></code> | Toggles vibration for *XInput* gamepads.
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
