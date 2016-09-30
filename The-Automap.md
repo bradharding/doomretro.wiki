@@ -29,7 +29,9 @@ The automap may be shown on an external display by enabling the <code>am_externa
 <a name="the-players-path"></a>
 ![](https://4.bp.blogspot.com/-EQXWc3ZFmnA/V8u_wrkooKI/AAAAAAAAFqU/xSk7yTgkmMI4HeGGKssJHukqEhUwIoalQCLcB/s1600/path.png)
 
-*Coming soon.*
+The player’s path may be shown by enabling the <code>am_path</code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+
+![](https://1.bp.blogspot.com/-qHqp0mXlEgA/V-72K2OuMVI/AAAAAAAAFrc/lrv7tqqYQEAi77BSIjdn7npPNUY2oM7rgCLcB/s1600/path.png)
 <br>
 <br>
 <br>
