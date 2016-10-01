@@ -24,7 +24,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
 <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
 <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound](#sound)</i> or <i>[music](#music)</i> lump.
-<code><b>playerstats</b></code> | Shows statistics about the player.
+<code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/Player-Stats).
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
 <code><b>reset</b> <i>[cvar](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Resets a [console variable](https://github.com/bradharding/doomretro/wiki/Console-Variables) to its default value.
 <code><b>resetall</b></code> | Resets all [console variables](https://github.com/bradharding/doomretro/wiki/Console-Variables) to their default values.
