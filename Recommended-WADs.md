@@ -1,4 +1,4 @@
-Below is a list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*. [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/) is bundled with *DOOM Retro*, and a map pack containing all of these may be downloaded [here](https://www.dropbox.com/s/9dr1f6nwxtq8u8o/doomretro-mappack.zip?dl=1).
+Below is a list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*. [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/) is bundled with *DOOM Retro*, and a map pack containing all of these may be downloaded [here](https://dl.dropbox.com/s/jdnd9sipztskmuc/doomretro-mappack.zip).
 
 PWAD                    |Author
 ------------------------|-----------------------------------------
