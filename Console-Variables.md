@@ -31,7 +31,7 @@ CVAR | Default | Description
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
-<code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player's face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
@@ -46,7 +46,7 @@ CVAR | Default | Description
 <code><b>m_sensitivity</b></code> | <code><b>32</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
-<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player's view bobs up and down when moving.
+<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when moving.
 <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
@@ -88,7 +88,7 @@ CVAR | Default | Description
 <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *TiMidity’s* configuration file.
 <code><b>savegame</b></code> | <code><b>0</b></code> | The currently selected savegame in the menu.
 <code><b>skilllevel</b></code> | <code><b>2</b></code> | The currently selected skill level in the menu.
-<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player's view and weapon bob up and down when they stand still.
+<code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>playerstats</b></code> console command (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>"2.3"</b></code> | <i>DOOM Retro’s</i> version.
@@ -104,7 +104,7 @@ CVAR | Default | Description
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player's weapon bobs up and down when moving.
+<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
 <br>
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
