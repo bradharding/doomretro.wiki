@@ -96,7 +96,7 @@ CVAR | Default | Description
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly.
-<code><b>vid_scaleapi</b></code> | <code><b>""</b></code> | The driver used to scale the display (<code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
+<code><b>vid_scaleapi</b></code> | <code><b>"direct3d"</b></code> | The driver used to scale the display (<code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
