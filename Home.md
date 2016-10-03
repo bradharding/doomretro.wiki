@@ -72,12 +72,12 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/Player-Stats).
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
   - The automap updates dynamically as the player moves around the map,
-  - The automap may be shown on [external display](https://github.com/bradharding/doomretro/wiki/The-Automap#the-external-automap),
+  - The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/The-Automap#the-external-automap),
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
   - Secrets are drawn correctly as they are discovered by the player,
-  - The path the player takes around a map can be displayed.
+  - The [path](https://github.com/bradharding/doomretro/wiki/The-Automap#the-players-path) the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Screenshots have been enhanced:
   - Screenshots are saved as PNGs instead of the now obsolete PCX format,
