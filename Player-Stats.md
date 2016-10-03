@@ -7,7 +7,7 @@ Statistics about the player, both for the current map and in total, can be displ
 | Monsters killed | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arachnotrons | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arch-viles | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Barons Of Hell | 0 of 0 (0%) | 0 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Barons of Hell | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cacodemons | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cyberdemons | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Demons | 0 of 0 (0%) | 0 |
