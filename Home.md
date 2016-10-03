@@ -23,6 +23,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
+- [x] Motion blur can be applied when the player turns around quickly.
 - [x] MIDI, MP3 and Ogg music lumps are supported.
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is produced when shooting monsters.
@@ -75,7 +76,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
-  - Secrets are drawn correctly as they are discovered by the player.
+  - Secrets are drawn correctly as they are discovered by the player,
+  - The path the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Screenshots have been enhanced:
   - Screenshots are saved as PNGs instead of the now obsolete PCX format,
