@@ -11,7 +11,7 @@
 
 ###Contributors (Bug Reports, Feature Suggestions and/or Code)
 
-Alexey Lysiuk, AlexMax (Alex Mayfield), AnotherLife/VGA, arneolavhal, Auberginux, AXDOOMER (Alexandre-Xavier Labonté-Lamoureux), BionicLuke, brandleesee (Brandon Camilleri), Brewtal_Legend, chungy (Mike Swanson), ConSiGno/sneakernets (Claude Freeman), Da Werecat, Dani Ventas, Darren Mason, derek57 (Ronald Lasmanowicz), Драган Поняшкин-Спаркс, Dugan Chen, Fabian Greffrath, Fraggle (Simon Howard), HenitoKisou, Hoodie, Iain Macfarlane, Jason Carlough, Jeff Doggett, jewellds, jmickle66666666 (Jazz Mickle), jmtd (Jonathan Dowland), Jon Krazov, LazyLazurus (Jonathan Bergeron), Kaan88, kb1, L3gend, Linguica (Andrew Stine), Luis Antonio, Luke-Nukem (Luke Jones), Manuel-K, Mati9319 (Mateusz Rzempołuch), Noxat, ryan-sg, sgt dopey, TheLonerD, TurboGurra, Urthar, vesperas, viggles (Alun Bestor)
+Alexey Lysiuk, AlexMax (Alex Mayfield), AnotherLife/VGA, arneolavhal, Auberginux, AXDOOMER (Alexandre-Xavier Labonté-Lamoureux), BionicLuke, brandleesee (Brandon Camilleri), Brewtal_Legend, chungy (Mike Swanson), ConSiGno/sneakernets (Claude Freeman), Da Werecat, Dani Ventas, Darren Mason, derek57 (Ronald Lasmanowicz), Драган Поняшкин-Спаркс, Dugan Chen, Fabian Greffrath, Fraggle (Simon Howard), FreaKzero, HenitoKisou, Hoodie, Iain Macfarlane, Jason Carlough, Jeff Doggett, jewellds, jmickle66666666 (Jazz Mickle), jmtd (Jonathan Dowland), Jon Krazov, LazyLazurus (Jonathan Bergeron), Kaan88, kb1, L3gend, Linguica (Andrew Stine), Luis Antonio, Luke-Nukem (Luke Jones), Manuel-K, Mati9319 (Mateusz Rzempołuch), Noxat, ryan-sg, sgt dopey, TheLonerD, TurboGurra, Urthar, vesperas and viggles (Alun Bestor).
 
 ###Bundled Content
 
