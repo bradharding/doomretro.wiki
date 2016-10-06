@@ -1,4 +1,4 @@
-![](https://1.bp.blogspot.com/-7M99q9ZW0HU/V-9Zrk5F6KI/AAAAAAAAFrs/3KiJYfpCB0YNWW2oyIaZz9EiHoMVBTq-QCLcB/s1600/gpl.png)
+![](https://dl.dropbox.com/s/64lbidhiosjjy6a/gnu-general-public-license.png)
 
 Version 3, 29 June 2007
 
