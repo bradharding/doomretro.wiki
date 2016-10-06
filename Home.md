@@ -1,4 +1,4 @@
-![](https://2.bp.blogspot.com/-ZqCT2E5oaZU/V1lJSo7TgeI/AAAAAAAAFlk/HtUKjd84xNYokizUMbsCUS0qsER1Wj62QCLcB/s1600/title.png)
+![](https://dl.dropbox.com/s/29wzobb1x9kh4ro/introduction.png)
 
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail and restraint while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
@@ -13,7 +13,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 <br>
 <a name="features"></a> 
-![](https://3.bp.blogspot.com/-X76x0jmXKPc/V1OCNKTfviI/AAAAAAAAFi4/5RpSlgx-rUYrftgOpcSkQJIp7D0iSvCDgCLcB/s1600/features.png)
+![](https://dl.dropbox.com/s/597i0skbk1ts2rx/features.png)
 
 - [x] A simple and convenient built-in WAD launcher.
 - [x] Uses version 2.0.4 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
@@ -88,9 +88,9 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 
 <a name="screenshots"></a> 
-![](https://3.bp.blogspot.com/-CnWU_UPE9xA/V1OCNMDZtHI/AAAAAAAAFi8/ZxSua-uMaCMMR2ROvhJoJNnG1vR8WOW5ACLcB/s1600/screenshots.png)
-![](https://4.bp.blogspot.com/-kDHwRa3n9-Y/V1OHbqRMAbI/AAAAAAAAFjU/VMzMRt07eT4JEdPzHws_D4fepSuwxKzRACLcB/s1600/screenshot1.png)
-![](https://2.bp.blogspot.com/-QSDPAemsQSI/V1OHb0edTOI/AAAAAAAAFjY/K6HBT2SboU4nI4E5UOZuZbGXMKw2ag3LgCLcB/s1600/screenshot2.png)
-![](https://1.bp.blogspot.com/-OfGWRUn74q4/V1OHbo_vDyI/AAAAAAAAFjc/uKkLDbuG9do3be28Xq1LMx82zax6vsq2gCLcB/s1600/screenshot3.png)
-![](https://2.bp.blogspot.com/-Fxuq-jpNXS8/V5nT2Ht1aII/AAAAAAAAFoM/QVw8Qq1uZxkL26hOTDC3P38UzJu2ffYYwCLcB/s1600/screenshot4.png)
-![](https://2.bp.blogspot.com/-kXmYChxJoKo/V1OHcbbI_RI/AAAAAAAAFjk/pXE0S7mFgNId0RvG6aeNkWd2CN3u_ZqgACLcB/s1600/screenshot5.png)
+![](https://dl.dropbox.com/s/dsl4o41fxsld2he/screenshots.png)
+![](https://dl.dropbox.com/s/hxkao6thgzmmdzq/screenshot1.png)
+![](https://dl.dropbox.com/s/i0xm0dkqz58nowb/screenshot2.png)
+![](https://dl.dropbox.com/s/0urhbhv2hjihk3m/screenshot3.png)
+![](https://dl.dropbox.com/s/9ewdmsjjvyj8o3m/screenshot4.png)
+![](https://dl.dropbox.com/s/pdsg7gr5q4rln2d/screenshot5.png)
