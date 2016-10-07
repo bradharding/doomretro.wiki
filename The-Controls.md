@@ -61,7 +61,7 @@ Moving the mouse left and right will turn the player, and while holding down the
 <a name="using-a-gamepad"></a>
 ![](https://dl.dropbox.com/s/lhhbpcoxlntz03z/using-a-gamepad.png)
 
-*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) and the [*Logitech F710 Wireless Gamepad*](http://gaming.logitech.com/en-us/product/f710-wireless-gamepad). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
+*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) or the [*Sony PlayStation DUALSHOCK 4 Wireless Controller*](https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller-ps4/). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
 
 ![](https://dl.dropbox.com/s/ilhgxcb3j7gq7fk/gamepad.png)
 <br>
