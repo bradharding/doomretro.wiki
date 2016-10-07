@@ -13,7 +13,7 @@ Here’s a list of the default keyboard controls:
 
 Control                                              | Action
 ---------------------------------------------------- | -------------------------------------
-<kbd>ESC</kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  | Open the menu.
+<kbd>ESC</kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  | Opens the menu.
 <kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
 <kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <kbd>F1</kbd>                                        | Opens the help screen.
@@ -38,17 +38,17 @@ Control                                              | Action
 <kbd>5</kbd>                                         | Selects the Rocket Launcher.
 <kbd>6</kbd>                                         | Selects the Plasma Rifle<sup>[3](#3)</sup>.
 <kbd>7</kbd>                                         | Selects the BFG-9000<sup>[3](#3)</sup>.
-<kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Move forward.
-<kbd>&darr;</kbd> and <kbd>D</kbd>                   | Move back.
-<kbd>&larr;</kbd>                                    | Turn left.
-<kbd>&rarr;</kbd>                                    | Turn right.
-<kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Run.
-<kbd>CAPSLOCK</kbd>                                  | Toggles “Always Run”.
-<kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafe.
-<kbd>A</kbd> and <kbd>,</kbd>                        | Strafe left.
-<kbd>D</kbd> and <kbd>.</kbd>                        | Strafe right.
-<kbd>CTRL</kbd>                                      | Fire.
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use.
+<kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
+<kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
+<kbd>&larr;</kbd>                                    | Turns left.
+<kbd>&rarr;</kbd>                                    | Turns right.
+<kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Runs.
+<kbd>CAPSLOCK</kbd>                                  | Toggles the player always running when moving.
+<kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes.
+<kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
+<kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
+<kbd>CTRL</kbd>                                      | Fires.
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses.
 <br>
 <br>
 <a name="using-the-mouse"></a>
