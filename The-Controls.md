@@ -30,7 +30,7 @@ Control                                              | Action
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Increases/decreases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
+<kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
 <kbd>1</kbd>                                         | Selects the Fist/Chainsaw<sup>[1](#1)</sup>.
 <kbd>2</kbd>                                         | Selects the Pistol.
 <kbd>3</kbd>                                         | Selects the Shotgun/Super Shotgun<sup>[2](#2)</sup>.
