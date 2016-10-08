@@ -36,7 +36,7 @@ Alexey Lysiuk, AlexMax (Alex Mayfield), AnotherLife/VGA, arneolavhal, Auberginux
 
 *PrBoom* by Colin Phipps and Florian Schulze.
 
-*PrBoom-Plus* by Andrey Budko.
+*PrBoom+* by Andrey Budko.
 
 *Crispy DOOM* by Fabian Greffrath.
 
