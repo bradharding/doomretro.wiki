@@ -28,7 +28,7 @@ CVAR | Default | Description
 <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
 <code><b>con_obituaries</b></code> | <code><b>off</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when monsters are killed.
-<code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to each player message and obituary in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
 <code><b>expansion</b></code> | <code><b>0</b></code> | The currently selected expansion in the menu.
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
