@@ -31,6 +31,7 @@ PWAD                    |Author
 [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 [*Stardate 20X7*](https://www.doomworld.com/vb/wads-mods/85502-stardate-20x7-beta/)|Zachary “Ribbiks” Stephens
+[*Summer of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
