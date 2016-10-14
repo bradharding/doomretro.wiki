@@ -23,6 +23,7 @@ PWAD                    |Author
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 [*Mutiny*](https://www.doomworld.com/vb/wads-mods/90203-release-mutiny-limit-removing/)|40oz et al.
+[*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
 [*Phobos Mission Control*](https://twitter.com/romero/status/725032002244759552)|John Romero
 [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 [*rf1024*](https://www.doomworld.com/vb/wads-mods/85755-rf1024-i-dont-know-whats-going-on-with-this-title-anymore/)|`rf
