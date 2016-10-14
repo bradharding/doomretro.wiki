@@ -39,3 +39,4 @@ PWAD                    |Author
 [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
+[*Vile Flesh*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/vile)|Gwyn Williams
