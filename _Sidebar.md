@@ -1,4 +1,5 @@
-![](https://dl.dropbox.com/s/xryjktq1mg446an/contents.png)<br>
+![](https://dl.dropbox.com/s/xryjktq1mg446an/contents.png)
+
 1. [Introduction](https://github.com/bradharding/doomretro/wiki)<br>
 1.1. [Features](https://github.com/bradharding/doomretro/wiki#features)<br>
 1.2. [Screenshots](https://github.com/bradharding/doomretro/wiki#screenshots)<br>
@@ -24,7 +25,8 @@
 12. [Support](https://github.com/bradharding/doomretro/wiki/Support)<br>
 13. [Donations](https://github.com/bradharding/doomretro/wiki/Donations)<br>
 14. [Credits](https://github.com/bradharding/doomretro/wiki/Credits)<br>
-15. [License](https://github.com/bradharding/doomretro/wiki/License)<br>
+15. [License](https://github.com/bradharding/doomretro/wiki/License)
+
 ![](https://dl.dropbox.com/s/yrc9p83uh065uav/smalldivider.png)
 <br>
 <br>
