@@ -16,7 +16,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 ![](https://dl.dropbox.com/s/597i0skbk1ts2rx/features.png)
 
 - [x] A simple and convenient built-in WAD launcher.
-- [x] Uses version 2.0.4 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
+- [x] Uses version 2.0.5 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A 256-color software renderer, scaled up onto the screen using [*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL) hardware acceleration.
 - [x] A widescreen mode with a choice of two different heads-up displays.
