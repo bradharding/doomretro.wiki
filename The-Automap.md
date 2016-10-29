@@ -5,7 +5,7 @@ The automap is a top-down representation of the current map, and the player’s 
 While the automap is open, there are a few keys that have special functions:
 
 Control                                              | Action
----------------------------------------------------- | -------------------------------------
+:--- | :---
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zooms in/out.
 <kbd>F</kbd>                                         | Toggles follow mode.
 <kbd>R</kbd>                                         | Toggles rotate mode.
