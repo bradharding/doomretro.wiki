@@ -1,6 +1,6 @@
 Cheats may be entered while playing a game, or in the [console](https://github.com/bradharding/doomretro/wiki/The-Console). Most cheats can’t be entered while the player is dead, and no cheats can be entered while playing the *Nightmare!* skill level.
 
-Cheat          | Effect
+CHEAT          | EFFECT
 :--- | :---
 <code><b>idbeholda</b></code>  | Toggles the computer area map power-up.
 <code><b>idbeholdl</b></code>  | Toggles the light amplification visor power-up.
