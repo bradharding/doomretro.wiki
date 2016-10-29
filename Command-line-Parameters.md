@@ -1,4 +1,4 @@
-Parameter              | Description
+PARAMETER              | DESCRIPTION
 :--- | :---
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
 <code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Loads a *DeHackEd* file.
