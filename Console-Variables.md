@@ -62,7 +62,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 58 | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
 59 | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 60 | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
-61 | <code><b>r_diskicon</b></code> | <code><b>on</b></code> | Toggles showing a disk icon when loading and saving.
+61 | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 62 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.
 63 | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 64 | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
@@ -82,7 +82,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 78 | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 79 | <code><b>r_shakescreen</b></code> | <code><b>100%</b></code> | The amount the screen shakes when the player is injured.
 80 | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and textures.
-81 | <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The music volume.
+81 | <code><b>s_musicvolume</b></code> | <code><b>66%</b></code> | The music volume.
 82 | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 83 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 84 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
