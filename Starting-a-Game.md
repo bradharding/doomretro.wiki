@@ -11,7 +11,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual map
 The simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM Retro* supports:
 
 IWAD                    |Game
-------------------------|-----------------------------------------
+:--- | :---
 `doom1.wad`             |*DOOM Shareware*
 `doom.wad`              |*DOOM Registered* or *The Ultimate DOOM*
 `doom2.wad`             |*DOOM II: Hell On Earth*
