@@ -1,7 +1,7 @@
 Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
     |  CCMD    | Description
---- |  ------- | -----------
+:--- | :--- | :---
 1 | <code><b>bind</b>&nbsp;<i>[control](#control)</i>&nbsp;[<b>+</b><i>[action](#action)</i>]</code> | Binds an [<i>action</i>](#action) to a [<i>control</i>](#control).<sup>[1](#1)</sup>
 2 | <code><b>bindlist</b></code> | Shows a list of bound controls.
 3 | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
