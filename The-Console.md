@@ -4,7 +4,7 @@
 
 While the console is open, there are a few keys that have special functions:
 
-Control                                              | Action
+CONTROL                                              | ACTION
 :--- | :---
 <kbd>&uarr;</kbd> and <kbd>&darr;</kbd>              | Cycle up and down through a history of recently typed [CCMDs](https://github.com/bradharding/doomretro/wiki/Console-Commands) and [CVARs](https://github.com/bradharding/doomretro/wiki/Console-Variables).
 <kbd>&larr;</kbd> and <kbd>&rarr;</kbd>              | Move the text caret one character to the left and right in the input.
