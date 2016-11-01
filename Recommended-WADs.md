@@ -1,7 +1,7 @@
 Below is a list of assorted PWADs that I consider to be of a high standard, and recommend playing using *DOOM Retro*. [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/) is bundled with *DOOM Retro*, and a map pack containing all of these may be downloaded [here](https://dl.dropbox.com/s/jdnd9sipztskmuc/doomretro-mappack.zip).
 
-PWAD                    |Author
-------------------------|-----------------------------------------
+PWAD | AUTHOR
+:--- | :---
 [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 [*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/vb/thread/62529)|Michael “Esselfortium” Mancuso et al.
