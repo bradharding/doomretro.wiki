@@ -41,48 +41,48 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
-  - [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
-  - [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
-  - [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
+  - [x] [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
+  - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
+  - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
 - [x] Alun “Viggles” Bestor’s [Cacoward 2015](http://www.doomworld.com/22years/best2.php) winner *Breach* is bundled.
 - [x] There are various rendering improvements, which include:
-  - The removal of many “firelines” and “slime trails”,
-  - The removal of “sparkles” along the bottom edge of doors,
-  - Better drawn floors and ceilings,
-  - Changes in height are drawn more accurately,
-  - Smoother lighting,
-  - A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
+  - [x] The removal of many “firelines” and “slime trails”,
+  - [x] The removal of “sparkles” along the bottom edge of doors,
+  - [x] Better drawn floors and ceilings,
+  - [x] Changes in height are drawn more accurately,
+  - [x] Smoother lighting,
+  - [x] A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
 - [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Keyboard support is improved:
-  - The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
-  - The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
-  - The <kbd>WINDOWS</kbd> key is disabled.
+  - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
+  - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
+  - [x] The <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support has been added for *DirectInput* and *XInput* gamepads:
-  - *XInput* gamepads vibrate when the player is injured or fires a weapon,
-  - Gamepads can be connected in the middle of a game.
+  - [x] *XInput* gamepads vibrate when the player is injured or fires a weapon,
+  - [x] Gamepads can be connected in the middle of a game.
 - [x] There is improved mouse support:
-  - A higher mouse sensitivity is allowed,
-  - Vertical mouse movement is disabled by default,
-  - The mouse wheel can be used to change weapons.
+  - [x] A higher mouse sensitivity is allowed,
+  - [x] Vertical mouse movement is disabled by default,
+  - [x] The mouse wheel can be used to change weapons.
 - [x] Over 750 level-specific fixes for the original *DOOM* IWADs have been implemented, which include:
-  - Missing textures that cause floors and ceilings to “bleed”,
-  - Incorrect textures,
-  - Misaligned textures,
-  - Monsters that are stuck in walls or each other.
+  - [x] Missing textures that cause floors and ceilings to “bleed”,
+  - [x] Incorrect textures,
+  - [x] Misaligned textures,
+  - [x] Monsters that are stuck in walls or each other.
 - [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP):
-  - The automap updates dynamically as the player moves around the map,
-  - The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
-  - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
-  - Thing triangles are scaled based on the sizes of the things they represent,
-  - Solid walls are twice as wide and are drawn over other walls,
-  - Secrets are drawn correctly as they are discovered by the player,
-  - The [path](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-PLAYERS-PATH) the player takes around a map can be displayed.
+  - [x] The automap updates dynamically as the player moves around the map,
+  - [x] The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
+  - [x] A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
+  - [x] Thing triangles are scaled based on the sizes of the things they represent,
+  - [x] Solid walls are twice as wide and are drawn over other walls,
+  - [x] Secrets are drawn correctly as they are discovered by the player,
+  - [x] The [path](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-PLAYERS-PATH) the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Screenshots have been enhanced:
-  - Screenshots are saved as PNGs instead of the now obsolete PCX format,
-  - Screenshots are the same size as the screen,
-  - There is no limit to the number of screenshots that can be taken.
+  - [x] Screenshots are saved as PNGs instead of the now obsolete PCX format,
+  - [x] Screenshots are the same size as the screen,
+  - [x] There is no limit to the number of screenshots that can be taken.
 - [x] Several improvements have been made to monster animations.
 <br>
 <br>
