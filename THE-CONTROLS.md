@@ -1,12 +1,12 @@
 <br>
-You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <br>
 <br>
 ![](https://dl.dropbox.com/s/vaq8m3qqpoiqod1/keyboardmouse.png)
 <br>
 <br>
 <br>
-<a name="using-the-keyboard"></a>
+<a name="USING-THE-KEYBOARD"></a>
 ![](https://dl.dropbox.com/s/68n12n4xbxux9cc/using-the-keyboard.png)
 
 Here’s a list of the default keyboard controls:
@@ -14,8 +14,8 @@ Here’s a list of the default keyboard controls:
 CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | ACTION
 :--- | :---
 <kbd>ESC</kbd>                                       | Opens the menu.
-<kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/The-AutoMap).
-<kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
+<kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <kbd>F1</kbd>                                        | Opens the help screen.
 <kbd>F2</kbd>                                        | Opens the `Save Game` menu.
 <kbd>F3</kbd>                                        | Opens the `Load Game` menu.
@@ -51,14 +51,14 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses.
 <br>
 <br>
-<a name="using-the-mouse"></a>
+<a name="USING-THE-MOUSE"></a>
 ![](https://dl.dropbox.com/s/lpv3in9sp0ye5s0/using-the-mouse.png)
 
 Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel may be used to select the next/previous weapon.
 <br>
 <br>
 <br>
-<a name="using-a-gamepad"></a>
+<a name="USING-A-GAMEPAD"></a>
 ![](https://dl.dropbox.com/s/lhhbpcoxlntz03z/using-a-gamepad.png)
 
 *DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) or the [*Sony PlayStation DUALSHOCK 4 Wireless Controller*](https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller-ps4/). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
