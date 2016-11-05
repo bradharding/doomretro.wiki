@@ -12,7 +12,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 <br>
 <br>
-<a name="features"></a> 
+<a name="FEATURES"></a> 
 ![](https://dl.dropbox.com/s/597i0skbk1ts2rx/features.png)
 
 - [x] A simple and convenient built-in WAD launcher.
@@ -21,7 +21,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A 256-color software renderer, scaled up onto the screen using [*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL) hardware acceleration.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/The-Console) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MIDI, MP3 and Ogg music lumps are supported.
@@ -69,15 +69,15 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - Incorrect textures,
   - Misaligned textures,
   - Monsters that are stuck in walls or each other.
-- [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/Player-Stats).
-- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
+- [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
+- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP):
   - The automap updates dynamically as the player moves around the map,
-  - The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/The-Automap#the-external-automap),
+  - The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
   - A rotate mode can be toggled on/off using the <kbd>R</kbd> key, 
   - Thing triangles are scaled based on the sizes of the things they represent,
   - Solid walls are twice as wide and are drawn over other walls,
   - Secrets are drawn correctly as they are discovered by the player,
-  - The [path](https://github.com/bradharding/doomretro/wiki/The-Automap#the-players-path) the player takes around a map can be displayed.
+  - The [path](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-PLAYERS-PATH) the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and message systems.
 - [x] Screenshots have been enhanced:
   - Screenshots are saved as PNGs instead of the now obsolete PCX format,
@@ -87,7 +87,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 <br>
 
-<a name="screenshots"></a> 
+<a name="SCREENSHOTS"></a> 
 ![](https://dl.dropbox.com/s/dsl4o41fxsld2he/screenshots.png)
 ![](https://dl.dropbox.com/s/hxkao6thgzmmdzq/screenshot1.png)
 ![](https://dl.dropbox.com/s/i0xm0dkqz58nowb/screenshot2.png)
