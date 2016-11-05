@@ -17,19 +17,19 @@ CONTROL                                              | ACTION
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
 <br>
 <br>
-<a name="the-external-automap"></a>
+<a name="THE-EXTERNAL-AUTOMAP"></a>
 ![](https://dl.dropbox.com/s/bvvdzh4k9rndsrv/the-external-automap.png)
 
-The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://dl.dropbox.com/s/9fq8nucdwpnin1b/automap2.png)
 <br>
 <br>
 <br>
-<a name="the-players-path"></a>
+<a name="THE-PLAYERS-PATH"></a>
 ![](https://dl.dropbox.com/s/bz6079spj1qv4sj/the-players-path.png)
 
-The path the player takes around a map may be displayed by enabling the <code>am_path</code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The path the player takes around a map may be displayed by enabling the <code>am_path</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://dl.dropbox.com/s/3y3jc1v7wgda8hr/automap3.png)
 <br>
