@@ -3,7 +3,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual map
 <br>
 <br>
 <br>
-<a name="using-the-wad=launcher"></a>
+<a name="USING-THE-WAD-LAUNCHER"></a>
 ![](https://dl.dropbox.com/s/67d2mfo0jof1pfx/using-the-wad-launcher.png)
 
 ![](https://dl.dropbox.com/s/g578zsyybfkcec8/wadlauncher.png)
@@ -27,7 +27,7 @@ The next time *DOOM Retro* is run, the folder that you navigated to before will 
 <br>
 <br>
 <br>
-<a name="using-the-command-line"></a>
+<a name="USING-THE-COMMAND-LINE"></a>
 ![](https://dl.dropbox.com/s/6hwd5yduodx8qk0/using-the-command-line.png)
 
 Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the `doomretro.exe` icon and then click “Create shortcut”. A new file called `doomretro.exe – Shortcut.lnk` will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the `–iwad` command-line parameter, a space, and then the full path of your chosen IWAD file. For example:
