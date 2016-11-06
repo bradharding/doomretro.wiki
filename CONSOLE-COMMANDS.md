@@ -11,7 +11,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 7 | <code><b>endgame</b></code> | Ends a game.
 8 | <code><b>exitmap</b></code> | Exits the current map.
 9 | <code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
-10 | <code><b>give</b>&nbsp;<i>items</i></code><br><br><br><br> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
+10<br><br><br> | <code><b>give</b>&nbsp;<i>items</i></code><br><br><br> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
 11 | <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 12 | <code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
 13 | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
