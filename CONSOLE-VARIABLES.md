@@ -92,16 +92,16 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 88 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
 89 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 90 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-91 | <code><b>version</b></code> | <code><b>"2.3.3"</b></code> | <i>DOOM Retro’s</i> version.
-92 | <code><b>vid_capfps</b></code> | <code><b>off</b></code> | Toggles capping of the framerate at 35 FPS.
+91 | <code><b>version</b></code> | <code><b>"2.3.4"</b></code> | <i>DOOM Retro’s</i> version.
+92 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
 93 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 94 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 95 | <code><b>vid_motionblur</b></code> | <code><b>off</b></code> | Toggles motion blur when the player turns quickly.
-96 | <code><b>vid_scaleapi</b></code> | <code><b>"direct3d"</b></code> | The driver used to scale the display (<code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
-97 | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
+96 | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The driver used to scale the display (<code><b>"direct3d"</b></code>, <code><b>"opengl"</b></code> or <code><b>"software"</b></code>).
+97 | <code><b>vid_scalefilter</b></code> | <code><b>"nearest_linear"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 98 | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 99 | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
-100 | <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical sync with the display’s refresh rate.
+100 | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
 101 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 102 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 103 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
