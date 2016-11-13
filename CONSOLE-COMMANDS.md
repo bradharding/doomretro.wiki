@@ -19,9 +19,9 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 15 | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code> | Warps to a map.
 16 | <code><b>maplist</b></code> | Shows a list of the available maps.
 17 | <code><b>mapstats</b></code> | Shows statistics about the current map.
-18 | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles collision detection for the player.
+18 | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 19 | <code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
-20 | <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player as a target.
+20 | <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not seeing the player as a target.
 21<br><br> | <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code><br><br> | Toggles the player starting each map with only a pistol.
 22 | <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound](#SOUND)</i> or <i>[music](#MUSIC)</i> lump.
 23 | <code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
