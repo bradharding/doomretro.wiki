@@ -26,7 +26,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 22 | <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently selected weapon.
 23 | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
 24 | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
-25 | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles the centering of the player’s weapon when firing.
+25 | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 26 | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed.
 27 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to each player message and obituary in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 28 | <code><b>episode</b></code> | <code><b>0</b></code> | The currently selected episode in the menu.
@@ -49,7 +49,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 45 | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 46 | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when moving.
 47 | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
-48 | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles the display of an alternate heads-up display when in widescreen mode.
+48 | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 49 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
 50 | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 51 | <code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
@@ -76,7 +76,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 72 | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
 73 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of the pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 74 | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
-75 | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles the display of the player’s weapon.
+75 | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
 76 | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind rockets fired by the player and cyberdemons.
 77 | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 78 | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
