@@ -93,7 +93,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 89 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
 90 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 91 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-92 | <code><b>version</b></code> | <code><b>"2.3.4"</b></code> | <i>DOOM Retro’s</i> version.
+92 | <code><b>version</b></code> | <code><b>"2.3.5"</b></code> | <i>DOOM Retro’s</i> version.
 93 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
 94 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 95 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
