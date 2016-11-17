@@ -6,7 +6,7 @@
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording and playback.
 
-*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OS X*.
+*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2017 RC*](https://www.visualstudio.com/vs/visual-studio-2017-rc/). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OS X*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
@@ -18,7 +18,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A simple and convenient built-in WAD launcher.
 - [x] Uses version 2.0.5 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
-- [x] A 256-color software renderer, scaled up onto the screen using [*Direct3D*](https://en.wikipedia.org/wiki/Direct3D) or [*OpenGL*](https://en.wikipedia.org/wiki/OpenGL) hardware acceleration.
+- [x] A 256-color software renderer, scaled up onto the screen using hardware acceleration with the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://msdn.microsoft.com/en-us/library/windows/desktop/hh769064(v=vs.85).aspx) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
 - [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
