@@ -1,4 +1,4 @@
-1. Compiling *DOOM Retro* using [*Microsoft Visual Studio Community 2015*](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) under *Windows*:
+1. Compiling *DOOM Retro* using [*Microsoft Visual Studio Community 2017 RC*](https://www.visualstudio.com/vs/visual-studio-2017-rc/) under *Windows*:
   1. Open the solution file, `msvc\doomretro.sln`.
   2. Make sure the `Release` configuration is selected in the toolbar.
   3. Select the `BUILD` menu and then `Build Solution`.
