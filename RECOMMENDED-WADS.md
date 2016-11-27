@@ -11,6 +11,7 @@ PWAD | AUTHOR
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
+[*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
 [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
