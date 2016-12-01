@@ -22,6 +22,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Spectres | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Spider Masterminds | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Zombiemen | 0 of 0 (0%) | 0 |
+| Barrels exploded | 0 of 0 (0%) | 0 |
 | Items picked up | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ammo | 0 bullets | 0 bullets |
 | | 0 cells | 0 cells |
