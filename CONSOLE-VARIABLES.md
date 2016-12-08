@@ -29,7 +29,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 25 | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 26 | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 27 | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed.
-28 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to each player message and obituary in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+28 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 29 | <code><b>episode</b></code> | <code><b>""</b></code> | The current *DOOM* episode.
 30 | <code><b>expansion</b></code> | <code><b>""</b></code> | The current *DOOM II* expansion.
 31 | <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
