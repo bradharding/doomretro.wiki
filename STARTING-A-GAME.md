@@ -4,9 +4,9 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with any actual map
 <br>
 <br>
 <a name="USING-THE-WAD-LAUNCHER"></a>
-![](https://dl.dropbox.com/s/67d2mfo0jof1pfx/using-the-wad-launcher.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-wad-launcher.png?raw=true)
 
-![](https://dl.dropbox.com/s/g578zsyybfkcec8/wadlauncher.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/wadlauncher.png?raw=true)
 
 The simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon directly. A dialog box will open asking you “where’s all the data”. Navigate to where the data was installed and select one of the following IWAD files that *DOOM Retro* supports:
 
@@ -28,7 +28,7 @@ The next time *DOOM Retro* is run, the folder that you navigated to before will 
 <br>
 <br>
 <a name="USING-THE-COMMAND-LINE"></a>
-![](https://dl.dropbox.com/s/6hwd5yduodx8qk0/using-the-command-line.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-command-line.png?raw=true)
 
 Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the `doomretro.exe` icon and then click “Create shortcut”. A new file called `doomretro.exe – Shortcut.lnk` will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the `–iwad` command-line parameter, a space, and then the full path of your chosen IWAD file. For example:
 ```
@@ -43,7 +43,7 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 <br>
 <br>
 <br>
-![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.<br>
 <a name="2"></a><sup>2</sup>PWADs may not be used with *DOOM Shareware*.
