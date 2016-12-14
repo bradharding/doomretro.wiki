@@ -2,12 +2,12 @@
 You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <br>
 <br>
-![](https://dl.dropbox.com/s/vaq8m3qqpoiqod1/keyboardmouse.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/keyboardmouse.png?raw=true)
 <br>
 <br>
 <br>
 <a name="USING-THE-KEYBOARD"></a>
-![](https://dl.dropbox.com/s/68n12n4xbxux9cc/using-the-keyboard.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-keyboard.png?raw=true)
 
 Here’s a list of the default keyboard controls:
 
@@ -52,23 +52,23 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <br>
 <br>
 <a name="USING-THE-MOUSE"></a>
-![](https://dl.dropbox.com/s/lpv3in9sp0ye5s0/using-the-mouse.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-mouse.png?raw=true)
 
 Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel may be used to select the next/previous weapon.
 <br>
 <br>
 <br>
 <a name="USING-A-GAMEPAD"></a>
-![](https://dl.dropbox.com/s/lhhbpcoxlntz03z/using-a-gamepad.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-a-gamepad.png?raw=true)
 
 *DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) or the [*Sony PlayStation DUALSHOCK 4 Wireless Controller*](https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller-ps4/). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
 
-![](https://dl.dropbox.com/s/ilhgxcb3j7gq7fk/gamepad.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gamepad.png?raw=true)
 <br>
 <br>
 <br>
 <br>
-![](https://dl.dropbox.com/s/lfc5vpe9jsat0lo/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
 <a name="2"></a><sup>2</sup>The super shotgun is only available in *DOOM II* and *Final DOOM*.<br>
