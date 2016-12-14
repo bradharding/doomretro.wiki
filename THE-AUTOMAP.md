@@ -1,6 +1,6 @@
 The automap is a top-down representation of the current map, and the player’s position within it.
 
-![](https://dl.dropbox.com/s/zol4201ekm9li0u/automap1.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/automap1.png?raw=true)
 
 While the automap is open, there are a few keys that have special functions:
 
@@ -18,24 +18,24 @@ CONTROL                                              | ACTION
 <br>
 <br>
 <a name="THE-EXTERNAL-AUTOMAP"></a>
-![](https://dl.dropbox.com/s/bvvdzh4k9rndsrv/the-external-automap.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/the-external-automap.png?raw=true)
 
 The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
-![](https://dl.dropbox.com/s/9fq8nucdwpnin1b/automap2.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/automap2.png?raw=true)
 <br>
 <br>
 <br>
 <a name="THE-PLAYERS-PATH"></a>
-![](https://dl.dropbox.com/s/bz6079spj1qv4sj/the-players-path.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/the-players-path.png?raw=true)
 
 The path the player takes around a map may be displayed by enabling the <code>am_path</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
-![](https://dl.dropbox.com/s/3y3jc1v7wgda8hr/automap3.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/automap3.png?raw=true)
 <br>
 <br>
 <br>
-![](https://dl.dropbox.com/s/lfc5vpe9jsat0lo/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
 <a name="2"></a><sup>2</sup>Panning around the automap can only be performed when follow mode is off.<br>
