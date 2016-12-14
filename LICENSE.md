@@ -1,4 +1,4 @@
-![](https://dl.dropbox.com/s/64lbidhiosjjy6a/gnu-general-public-license.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gnu-general-public-license.png?raw=true)
 
 Version 3, 29 June 2007
 
