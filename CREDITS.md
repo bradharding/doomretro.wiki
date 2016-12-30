@@ -49,3 +49,8 @@ Alexey Lysiuk, AlexMax (Alex Mayfield), AnotherLife/VGA, arneolavhal, Auberginux
 *SDL_image* by Sam Lantinga and Mattias Engdegård.
 
 *SDL_mixer* by Sam Lantinga, Stephane Peter and Ryan Gordon.
+<br>
+<br>
+<br>
+<br>
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
