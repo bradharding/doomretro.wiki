@@ -20,3 +20,8 @@ CONTROL                                              | ACTION
 <kbd>SHIFT</kbd> + <kbd>HOME</kbd> / <kbd>END</kbd>              | Select all the text to the left and right of the text caret in the input.
 <kbd>TAB</kbd> and <kbd>SHIFT</kbd> + <kbd>TAB</kbd><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br><br><br> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) or [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all matching [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) and [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) until you find the one you want.
 <kbd>~</kbd>                                         | Close the console and return to the game.
+<br>
+<br>
+<br>
+<br>
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
