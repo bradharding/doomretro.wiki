@@ -49,3 +49,8 @@
       ````
       make install DESTDIR=/path/to/root
       ````
+<br>
+<br>
+<br>
+<br>
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
