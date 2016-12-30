@@ -40,3 +40,8 @@ Statistics about the player, both for the current map and an accumulative total,
 | Shots hit | 0 | 0 |
 | Weapon accuracy | 0% | 0% |
 | Distance traveled | 0 feet | 0 feet |
+<br>
+<br>
+<br>
+<br>
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
