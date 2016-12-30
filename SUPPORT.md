@@ -5,3 +5,8 @@ If you encounter any issues while using *DOOM Retro* and have been unable to fin
 - [x] [Comment the latest blog post on *www.doomretro.com*.](http://www.doomretro.com/)
 - [x] [Message *DOOM Retro’s* *Facebook* page.](https://www.facebook.com/doomretro)
 - [x] [Email *brad@doomretro.com*.](mailto:brad@doomretro.com)
+<br>
+<br>
+<br>
+<br>
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
