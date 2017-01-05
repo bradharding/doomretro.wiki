@@ -14,10 +14,10 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 10 | <code><b>exitmap</b></code> | Exits the current map.
 11 | <code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
 12 | <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
-13 | <code><b>give</b>&nbsp;<i>items</i></code><br><br><br> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
+13 | <code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
 14 | <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 15 | <code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
-16 | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i></code><br><br> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
+16 | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
 17 | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 18 | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code>&#124;<b>random</b></code> | Warps to a map.
 19 | <code><b>maplist</b></code> | Shows a list of the available maps.
@@ -25,7 +25,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 21 | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 22 | <code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.
 23 | <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not seeing the player as a target.
-24 | <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code><br><br> | Toggles the player starting each map with only a pistol.
+24 | <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
 25 | <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound](#SOUND)</i> or <i>[music](#MUSIC)</i> lump.
 26 | <code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 27 | <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
@@ -36,7 +36,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 32 | <code><b>resurrect</b></code> | Resurrects the player.
 33 | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
 34 | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
-35 | <code><b>teleport</b> <i>x</i> <i>y</i></code><br><br> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
+35 | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
 36 | <code><b>thinglist</b></code> | Shows a list of things in the current map.
 37 | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
 
