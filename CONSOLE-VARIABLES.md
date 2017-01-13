@@ -51,7 +51,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 47 | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when moving.
 48 | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 49 | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-50 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
+50 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the screen’s red haze when the player has the berserk power-up and their fist selected (<code><b>0</b></code> to <code><b>8</b></code>).
 51 | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 52 | <code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 53 | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
