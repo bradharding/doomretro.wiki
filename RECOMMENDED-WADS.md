@@ -35,12 +35,13 @@ PWAD | AUTHOR
 [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 [*Stardate 20X7*](https://www.doomworld.com/vb/wads-mods/85502-stardate-20x7-beta/)|Zachary “Ribbiks” Stephens
-[*Summer of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
+[*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
 [*Tech Gone Bad*](https://twitter.com/romero/status/688054778790834176)|John Romero
 [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen et al.
+[*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|“The_trigger” and “Chaos”
 [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
