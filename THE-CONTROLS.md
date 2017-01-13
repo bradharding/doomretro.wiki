@@ -31,24 +31,24 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
-<kbd>1</kbd>                                         | Selects the Fist/Chainsaw<sup>[1](#1)</sup>.
-<kbd>2</kbd>                                         | Selects the Pistol.
-<kbd>3</kbd>                                         | Selects the Shotgun/Super Shotgun<sup>[2](#2)</sup>.
-<kbd>4</kbd>                                         | Selects the Chaingun.
-<kbd>5</kbd>                                         | Selects the Rocket Launcher.
-<kbd>6</kbd>                                         | Selects the Plasma Rifle<sup>[3](#3)</sup>.
+<kbd>1</kbd>                                         | Selects the fist/chainsaw<sup>[1](#1)</sup>.
+<kbd>2</kbd>                                         | Selects the pistol.
+<kbd>3</kbd>                                         | Selects the shotgun/super shotgun<sup>[2](#2)</sup>.
+<kbd>4</kbd>                                         | Selects the chaingun.
+<kbd>5</kbd>                                         | Selects the rocket launcher.
+<kbd>6</kbd>                                         | Selects the plasma rifle<sup>[3](#3)</sup>.
 <kbd>7</kbd>                                         | Selects the BFG-9000<sup>[3](#3)</sup>.
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
 <kbd>&larr;</kbd>                                    | Turns left.
 <kbd>&rarr;</kbd>                                    | Turns right.
 <kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Runs.
-<kbd>CAPSLOCK</kbd>                                  | Toggles the player always running when moving.
+<kbd>CAPSLOCK</kbd>                                  | Toggles always running when moving.
 <kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes.
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
-<kbd>CTRL</kbd>                                      | Fires.
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses.
+<kbd>CTRL</kbd>                                      | Fires weapon.
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use.
 <br>
 <br>
 <a name="USING-THE-MOUSE"></a>
