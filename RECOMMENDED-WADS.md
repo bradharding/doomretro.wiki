@@ -11,6 +11,7 @@ PWAD | AUTHOR
 [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
+[*Dimension of the Boomed*](https://www.doomworld.com/vb/wads-mods/92574-dimension-of-the-boomed-early-alpha/)|Urthar
 [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
