@@ -24,7 +24,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
-- [x] MIDI, MP3 and Ogg Vorbis music lumps are supported.
+- [x] MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is produced when shooting monsters.
 - [x] All blood spilt leaves splats on the floor.
