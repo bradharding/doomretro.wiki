@@ -108,7 +108,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 104 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 105 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 106 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-107 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
+107 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened using the WAD launcher.
+108 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
 <br>
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
