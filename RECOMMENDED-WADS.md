@@ -42,6 +42,7 @@ PWAD | AUTHOR
 [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
 [*Tech Gone Bad*](https://twitter.com/romero/status/688054778790834176)|John Romero
 [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen et al.
+[*TNT Revilution*](https://www.doomworld.com/vb/wads-mods/85791-tnt-revilution-ready-for-testing/)|Jaws in Space et al.
 [*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|The_trigger and Chaos
 [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
