@@ -10,6 +10,7 @@ PWAD | AUTHOR
 [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/)|VGA
 [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 [*Breach*](https://www.doomworld.com/vb/wads-mods/71430-breach-updated-to-beta3/)|Alun “Viggles” Bestor
+[*Brigandine*](https://www.doomworld.com/vb/wads-mods/92776-brigandine-beta1/)|Alun “Viggles” Bestor
 [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 [*Dimension of the Boomed*](https://www.doomworld.com/vb/wads-mods/92574-dimension-of-the-boomed-early-alpha/)|Urthar
 [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
