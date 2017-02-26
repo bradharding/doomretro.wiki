@@ -29,16 +29,18 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 25 | <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound](#SOUND)</i> or <i>[music](#MUSIC)</i> lump.
 26 | <code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 27 | <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-28 | <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default value.
-29 | <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their default values.
-30 | <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
-31 | <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
-32 | <code><b>resurrect</b></code> | Resurrects the player.
-33 | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-34 | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
-35 | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
-36 | <code><b>thinglist</b></code> | Shows a list of things in the current map.
-37 | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
+28 | <code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating health.
+29 | <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default value.
+30 | <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their default values.
+31 | <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
+32 | <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
+33 | <code><b>resurrect</b></code> | Resurrects the player.
+34 | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
+35 | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
+36 | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
+37 | <code><b>thinglist</b></code> | Shows a list of things in the current map.
+38 | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
+39 | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.
 
 <br>
 
