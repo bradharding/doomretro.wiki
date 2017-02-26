@@ -64,7 +64,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 60 | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 61 | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 62 | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
-63 | <code><b>r_dither</b></code> | <code><b>on</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
+63 | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
 64 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.
 65 | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 66 | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
@@ -84,32 +84,35 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 80 | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 81 | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
 82 | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured.
-83 | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and textures.
-84 | <code><b>s_musicvolume</b></code> | <code><b>66%</b></code> | The music volume.
-85 | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
-86 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
-87 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
-88 | <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *TiMidity’s* configuration file.
-89 | <code><b>savegame</b></code> | <code><b>""</b></code> | The current savegame.
-90 | <code><b>skilllevel</b></code> | <code><b>""</b></code> | The current skill level.
-91 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
-92 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
-93 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-94 | <code><b>version</b></code> | <code><b>"2.3.9"</b></code> | <i>DOOM Retro’s</i> version.
-95 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
-96 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
-97 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-98 | <code><b>vid_motionblur</b></code> | <code><b>off</b></code> | Toggles motion blur when the player turns quickly.
-99 | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
-100 | <code><b>vid_scalefilter</b></code> | <code><b>"nearest_linear"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
-101 | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-102 | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
-103 | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
-104 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
-105 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
-106 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-107 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened using the WAD launcher.
-108 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
+83 | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+84 | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
+85 | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and textures.
+86 | <code><b>s_musicvolume</b></code> | <code><b>66%</b></code> | The music volume.
+87 | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
+88 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
+89 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
+90 | <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *TiMidity’s* configuration file.
+91 | <code><b>savegame</b></code> | <code><b>""</b></code> | The current savegame.
+92 | <code><b>skilllevel</b></code> | <code><b>""</b></code> | The current skill level.
+93 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
+94 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
+95 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
+96 | <code><b>version</b></code> | <code><b>"2.4"</b></code> | <i>DOOM Retro’s</i> version.
+97 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
+98 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
+99 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
+100 | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly.
+101 | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for palette effects.
+102 | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
+103 | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
+104 | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
+105 | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
+106 | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
+107 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
+108 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
+109 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
+110 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened using the WAD launcher.
+111 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
 <br>
 <br>
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
