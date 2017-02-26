@@ -20,7 +20,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>F2</kbd>                                        | Opens the `Save Game` menu.
 <kbd>F3</kbd>                                        | Opens the `Load Game` menu.
 <kbd>F4</kbd>                                        | Opens the `Sound Volume` menu.
-<kbd>F5</kbd>                                        | Toggles the graphic detail between low/high.
+<kbd>F5</kbd>                                        | Toggles the graphic detail low/high.
 <kbd>F6</kbd>                                        | Quicksaves a game.
 <kbd>F7</kbd>                                        | Ends a game.
 <kbd>F8</kbd>                                        | Toggles player messages on/off.
@@ -30,7 +30,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
-<kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. The two highest screen sizes are widescreen modes with and without a HUD.
+<kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with /without a HUD.
 <kbd>1</kbd>                                         | Selects the fist/chainsaw<sup>[1](#1)</sup>.
 <kbd>2</kbd>                                         | Selects the pistol.
 <kbd>3</kbd>                                         | Selects the shotgun/super shotgun<sup>[2](#2)</sup>.
@@ -48,7 +48,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires weapon.
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Use.
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses switch or door.
 <br>
 <br>
 <a name="USING-THE-MOUSE"></a>
