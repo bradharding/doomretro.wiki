@@ -19,7 +19,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 15 | <code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
 16 | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
 17 | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
-18 | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b></code>&#124;<b>random</b></code> | Warps to a map.
+18 | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b>&#124;<b>random</b></code> | Warps to a map.
 19 | <code><b>maplist</b></code> | Shows a list of the available maps.
 20 | <code><b>mapstats</b></code> | Shows statistics about the current map.
 21 | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
