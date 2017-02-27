@@ -2,11 +2,11 @@
 
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM Retro* is under constant development. Its source code is forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and includes enhancements from other *DOOM* source ports, as well as many original ideas.
+*DOOM Retro* is under constant and meticulous development. Its source code was forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and includes enhancements from other *DOOM* source ports as well as many original ideas.
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording and playback.
 
-*DOOM Retro* is singleplayer only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2017 RC*](https://www.visualstudio.com/vs/visual-studio-2017-rc/). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OS X*.
+*DOOM Retro* is single player only, and runs in *Windows XP* and above. Its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2017 RC*](https://www.visualstudio.com/vs/visual-studio-2017-rc/). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OS X*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
