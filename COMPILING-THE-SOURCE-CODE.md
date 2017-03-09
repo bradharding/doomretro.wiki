@@ -1,8 +1,8 @@
-1. Compiling *DOOM Retro* using [*Microsoft Visual Studio Community 2017 RC*](https://www.visualstudio.com/vs/visual-studio-2017-rc/) under *Windows*:
+1. Compiling *DOOM Retro* using [*Microsoft Visual Studio Community 2017*](https://www.visualstudio.com/vs/) under *Windows*:
   1. Open the solution file, `msvc\doomretro.sln`.
   2. Make sure the `Release` configuration is selected in the toolbar.
   3. Select the `BUILD` menu and then `Build Solution`.
-  4. Once compiled, the resulting `doomretro.exe` will be placed in the `msvc\Release\` folder.
+  4. Once compiled, the resulting `doomretro.exe` and `midiproc.exe` will be placed in the `msvc\Release\` folder. `doomretro.wad` will be copied from the `res\` folder.
 
 2. Compiling *DOOM Retro* on a *Debian*-based *Linux* distribution:
   1. Open the terminal and download the necessary tools:
