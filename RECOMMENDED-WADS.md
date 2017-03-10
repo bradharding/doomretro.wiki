@@ -5,7 +5,7 @@ PWAD | AUTHOR
 [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
-[*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/vb/thread/62529)|Michael “Esselfortium” Mancuso et al.
+[*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/idgames/levels/doom2/megawads/btsx_e1)|Michael “Esselfortium” Mancuso et al.
 [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Michael “Esselfortium” Mancuso et al.
 [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/)|VGA
 [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
