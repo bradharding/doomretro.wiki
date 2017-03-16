@@ -15,26 +15,32 @@ CONTROL                                              | ACTION
 <kbd>0</kbd>                                         | Toggles full zoom.
 <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pans around the map.<sup>[2](#2)</sup>
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
+
 <br>
 <br>
+
 <a name="THE-EXTERNAL-AUTOMAP"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/the-external-automap.png?raw=true)
 
 The automap may be shown on an external display by enabling the <code>am_external</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/automap2.png?raw=true)
+
 <br>
 <br>
 <br>
+
 <a name="THE-PLAYERS-PATH"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/the-players-path.png?raw=true)
 
 The path the player takes around a map may be displayed by enabling the <code>am_path</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/automap3.png?raw=true)
+
 <br>
 <br>
 <br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>Press to clear the last mark, and hold to clear them all.<br>
