@@ -1,11 +1,16 @@
 <br>
+
 You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+
 <br>
 <br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/keyboardmouse.png?raw=true)
+
 <br>
 <br>
 <br>
+
 <a name="USING-THE-KEYBOARD"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-keyboard.png?raw=true)
 
@@ -55,19 +60,23 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-mouse.png?raw=true)
 
 Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel may be used to select the next/previous weapon.
+
 <br>
 <br>
 <br>
+
 <a name="USING-A-GAMEPAD"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-a-gamepad.png?raw=true)
 
 *DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Microsoft Xbox Elite Wireless Controller*](https://www.microsoftstore.com/store/msusa/en_US/pdp/Xbox-Elite-Wireless-Controller/productID.319671000) or the [*Sony PlayStation DUALSHOCK 4 Wireless Controller*](https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller-ps4/). Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured or fires a weapon.
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gamepad.png?raw=true)
+
 <br>
 <br>
 <br>
 <br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>The chainsaw replaces the fist once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between the fist and chainsaw until the map ends.<br>
