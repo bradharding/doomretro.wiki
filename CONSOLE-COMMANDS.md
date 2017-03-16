@@ -1,6 +1,6 @@
 Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
-    |  CCMD    | DESCRIPTION
+&nbsp; |  CCMD    | DESCRIPTION
 :--- | :--- | :---
 1 | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[<b>"</b><i>commands</i><b>"</b>]</code> | Creates an alias that executes a string of commands.
 2 | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>]</code> | Binds an [<i>action</i>](#ACTION) to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
@@ -79,8 +79,10 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <i><a name="MUSIC"></a>[music](#MUSIC)</i> |
 ---------------------------------- |
 <code><b>d_e1m1</b></code>, <code><b>d_e1m2</b></code>, <code><b>d_e1m3</b></code>, <code><b>d_e1m4</b></code>, <code><b>d_e1m5</b></code>, <code><b>d_e1m6</b></code>, <code><b>d_e1m7</b></code>, <code><b>d_e1m8</b></code>, <code><b>d_e1m9</b></code>, <code><b>d_e2m1</b></code>, <code><b>d_e2m2</b></code>, <code><b>d_e2m3</b></code>, <code><b>d_e2m4</b></code>, <code><b>d_e2m5</b></code>, <code><b>d_e2m6</b></code>, <code><b>d_e2m7</b></code>, <code><b>d_e2m8</b></code>, <code><b>d_e2m9</b></code>, <code><b>d_e3m1</b></code>, <code><b>d_e3m2</b></code>, <code><b>d_e3m3</b></code>, <code><b>d_e3m4</b></code>, <code><b>d_e3m5</b></code>, <code><b>d_e3m6</b></code>, <code><b>d_e3m7</b></code>, <code><b>d_e3m8</b></code>, <code><b>d_e3m9</b></code>, <code><b>d_inter</b></code>, <code><b>d_intro</b></code>, <code><b>d_bunny</b></code>, <code><b>d_victor</b></code>, <code><b>d_introa</b></code>, <code><b>d_runnin</b></code>, <code><b>d_stalks</b></code>, <code><b>d_countd</b></code>, <code><b>d_betwee</b></code>, <code><b>d_doom</b></code>, <code><b>d_the_da</b></code>, <code><b>d_shawn</b></code>, <code><b>d_ddtblu</b></code>, <code><b>d_in_cit</b></code>, <code><b>d_dead</b></code>, <code><b>d_stlks2</b></code>, <code><b>d_theda2</b></code>, <code><b>d_doom2</b></code>, <code><b>d_ddtbl2</b></code>, <code><b>d_runni2</b></code>, <code><b>d_dead2</b></code>, <code><b>d_stlks3</b></code>, <code><b>d_romero</b></code>, <code><b>d_shawn2</b></code>, <code><b>d_messag</b></code>, <code><b>d_count2</b></code>, <code><b>d_ddtbl3</b></code>, <code><b>d_ampie</b></code>, <code><b>d_theda3</b></code>, <code><b>d_adrian</b></code>, <code><b>d_messg2</b></code>, <code><b>d_romer2</b></code>, <code><b>d_tense</b></code>, <code><b>d_shawn3</b></code>, <code><b>d_openin</b></code>, <code><b>d_evil</b></code>, <code><b>d_ultima</b></code>, <code><b>d_read_m</b></code>, <code><b>d_dm2ttl</b></code>, <code><b>d_dm2int</b></code> |
+
 <br>
 <br>
+
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
 <a name="1"></a><sup>1</sup>Please note that not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).
