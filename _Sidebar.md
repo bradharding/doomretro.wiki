@@ -19,12 +19,11 @@
 6.2. [**Console Variables**](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)<br>
 7. [**Player Stats**](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS)<br>
 8. [**Cheats**](https://github.com/bradharding/doomretro/wiki/CHEATS)<br>
-9. [**Compiling the Source Code**](https://github.com/bradharding/doomretro/wiki/COMPILING-THE-SOURCE-CODE)<br>
-10. [**Recommended WADs**](https://github.com/bradharding/doomretro/wiki/RECOMMENDED-WADS)<br>
-11. [**Support**](https://github.com/bradharding/doomretro/wiki/SUPPORT)<br>
-12. [**Donations**](https://github.com/bradharding/doomretro/wiki/DONATIONS)<br>
-13. [**Credits**](https://github.com/bradharding/doomretro/wiki/CREDITS)<br>
-14. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
+9. [**Recommended WADs**](https://github.com/bradharding/doomretro/wiki/RECOMMENDED-WADS)<br>
+10. [**Support**](https://github.com/bradharding/doomretro/wiki/SUPPORT)<br>
+11. [**Donations**](https://github.com/bradharding/doomretro/wiki/DONATIONS)<br>
+12. [**Credits**](https://github.com/bradharding/doomretro/wiki/CREDITS)<br>
+13. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
 
 ![](https://dl.dropbox.com/s/yrc9p83uh065uav/smalldivider.png)
 <br>
