@@ -1,6 +1,6 @@
 Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name, followed by a space, the new value, and then press <kbd>ENTER</kbd>. CVARs are saved in `doomretro.cfg`.
 
-    | CVAR | DEFAULT | DESCRIPTION
+&nbsp; | CVAR | DEFAULT | DESCRIPTION
 :--- | :--- | :--- | :--- | 
 1 | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player always running when moving.
 2 | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
@@ -113,8 +113,9 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 109 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 110 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened using the WAD launcher.
 111 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
+
 <br>
 <br>
-![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.
