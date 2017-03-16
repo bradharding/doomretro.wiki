@@ -41,7 +41,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 37 | <code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
 38 | <code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 39 | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
-40 | <code><b>iwadfolder</b></code> | <code><b>"C:\"</b></code> | The folder where an IWAD was last opened.
+40 | <code><b>iwadfolder</b></code> | <code><b>"C:&#92;"</b></code> | The folder where an IWAD was last opened.
 41 | <code><b>m_acceleration</b></code> | <code><b>2.0</b></code> | The amount the mouse accelerates.
 42 | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggle double-clicking a mouse button for the <code><b>+use</b></code> action.
 43 | <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggle no vertical movement of the mouse.
