@@ -116,6 +116,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 
 <br>
 <br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.
