@@ -18,8 +18,10 @@ CHEAT          | EFFECT
 <code><b>idmus</b><i>xy</i></code>    | Changes the music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idmypos</b></code>    | Toggles the display of player’s position in the map.
 <code><b>idspispopd</b></code> | Toggles no clipping mode<sup>[3](#3)</sup>.
+
 <br>
 <br>
+
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
 <a name="1"></a><sup>1</sup>This cheat can only be entered during a <i>DOOM II</i> game.<br>
