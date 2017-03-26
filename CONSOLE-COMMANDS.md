@@ -17,7 +17,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 13 | <code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
 14 | <code><b>god</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles god mode.
 15 | <code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
-16 | <code><b>kill</b>&nbsp;<b>player</b>&brvbar;<b>all</b>&brvbar;<i>[monster](#MONSTER)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
+16 | <code><b>kill</b>&nbsp;<b>player</b>&brvbar;<b>all</b>&brvbar;<i>[monster](#MONSTER)</i>&brvbar;<b>barrels</b>&brvbar;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTER)</i>, all <code><b>barrels</b></code> or all <code><b>missiles</b></code>.
 17 | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 18 | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&brvbar;<b>MAP</b><i>xy</i>&brvbar;<b>first</b>&brvbar;<b>previous</b>&brvbar;<b>next</b>&brvbar;<b>last</b>&brvbar;<b>random</b></code> | Warps to a map.
 19 | <code><b>maplist</b></code> | Shows a list of the available maps.
