@@ -76,7 +76,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 72 | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 73 | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
 74 | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
-75 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of the pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
+75 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 76 | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of messages (<code><b>big</b></code> or <code><b>small</b></code>).
 77 | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 78 | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
@@ -88,10 +88,10 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 84 | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 85 | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
 86 | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and textures.
-87 | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The music volume.
+87 | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume of music.
 88 | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 89 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
-90 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The sound effects volume.
+90 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume of sound effects.
 91 | <code><b>s_timiditycfgpath</b></code> | <code><b>""</b></code> | The path of *TiMidity’s* configuration file.
 92 | <code><b>savegame</b></code> | <code><b>""</b></code> | The current savegame.
 93 | <code><b>skilllevel</b></code> | <code><b>""</b></code> | The current skill level.
