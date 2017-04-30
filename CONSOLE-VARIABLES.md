@@ -2,7 +2,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 
 &nbsp; | CVAR | DEFAULT | DESCRIPTION
 :--- | :--- | :--- | :--- | 
-1 | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player always running when moving.
+1 | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player always running when they move.
 2 | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 3 | <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 4 | <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
@@ -48,7 +48,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 44 | <code><b>m_sensitivity</b></code> | <code><b>32</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 45 | <code><b>m_threshold</b></code> | <code><b>10</b></code> | The mouse’s acceleration threshold.
 46 | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
-47 | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when moving.
+47 | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move.
 48 | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 49 | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 50 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the red palette effect when the player has the berserk power-up and their fist selected (<code><b>0</b></code> to <code><b>8</b></code>).
@@ -113,7 +113,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 109 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 110 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 111 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened using the WAD launcher.
-112 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when moving.
+112 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move.
 
 <br>
 <br>
