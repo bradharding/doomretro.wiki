@@ -53,7 +53,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires weapon.
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses switch or door.
+<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses a switch or door.
 <br>
 <br>
 <a name="USING-THE-MOUSE"></a>
