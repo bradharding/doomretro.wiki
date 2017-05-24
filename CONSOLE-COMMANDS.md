@@ -2,7 +2,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
 &nbsp; |  CCMD    | DESCRIPTION
 :--- | :--- | :---
-1 | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[<b>"</b><i>commands</i><b>"</b>]</code> | Creates an alias that executes a string of commands.
+1 | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[<b>"</b><i>command</i> [<b>;</b> <i>command</i> ...]<b>"</b>]</code> | Creates an alias that executes a string of commands.
 2 | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>]</code> | Binds an [<i>action</i>](#ACTION) to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
 3 | <code><b>bindlist</b></code> | Shows a list of bound controls.
 4 | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
@@ -14,7 +14,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 10 | <code><b>exitmap</b></code> | Exits the current map.
 11 | <code><b>fastmonsters</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles fast monsters.
 12 | <code><b>freeze</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles freeze mode.
-13 | <code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
+13 | <code><b>give</b>&nbsp;<i>items</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>backpack</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
 14 | <code><b>god</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles god mode.
 15 | <code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
 16 | <code><b>kill</b>&nbsp;<b>player</b>&brvbar;<b>all</b>&brvbar;<i>[monster](#MONSTER)</i>&brvbar;<b>barrels</b>&brvbar;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTER)</i>, all <code><b>barrels</b></code> or all <code><b>missiles</b></code>.
