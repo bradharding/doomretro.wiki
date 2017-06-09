@@ -49,7 +49,7 @@ PWAD | AUTHOR
 [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
 [*Vile Flesh*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/vile)|Gwyn Williams
-[*Whispers of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis<br>and Kristian Aro
+[*Whispers of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis and Kristian Aro
 
 <br>
 <br>
