@@ -56,6 +56,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses a switch or door.
 <br>
 <br>
+
 <a name="USING-THE-MOUSE"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-mouse.png?raw=true)
 
