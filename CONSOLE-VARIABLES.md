@@ -56,7 +56,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 52 | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 53 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the red palette effect when the player has the berserk power-up and their fist selected (<code><b>0</b></code> to <code><b>8</b></code>).
 54 | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
-55 | <code><b>r_bloodsplats_max</b></code> | <code><b>32,768</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
+55 | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 56 | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
 57 | <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 58 | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
