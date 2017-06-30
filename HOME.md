@@ -46,7 +46,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
-- [x] Alun “Viggles” Bestor’s [Cacoward 2015](http://www.doomworld.com/22years/best2.php) winner *Breach* is bundled.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
   - [x] The removal of “sparkles” along the bottom edge of doors,
@@ -95,7 +94,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot2.png?raw=true)
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot3.png?raw=true)
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot4.png?raw=true)
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot5.png?raw=true)
 <br>
 <br>
 <br>
