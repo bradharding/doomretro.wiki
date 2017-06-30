@@ -82,7 +82,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 78 | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
 79 | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
 80 | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
-81 | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of messages (<code><b>big</b></code> or <code><b>small</b></code>).
+81 | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of player messages (<code><b>big</b></code> or <code><b>small</b></code>).
 82 | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 83 | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
 84 | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind rockets fired by the player and cyberdemons.
