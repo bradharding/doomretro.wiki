@@ -16,13 +16,6 @@ Alexey Lysiuk, AlexMax (Alex Mayfield), alfasketer, Alia Immortalis, AnotherLife
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bundled-content.png?raw=true)
-
-*Breach* by Alun Bestor.
-
-<br>
-<br>
-
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/code-also-utilized-from.png?raw=true)
 
 *Heretic* by Raven Software.
