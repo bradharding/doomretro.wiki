@@ -46,6 +46,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
+- [x] Maps with regular, *DeePBSP* and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
   - [x] The removal of “sparkles” along the bottom edge of doors,
