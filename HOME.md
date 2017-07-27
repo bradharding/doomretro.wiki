@@ -39,7 +39,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
-- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended even further to allow an additional 2,910 states, 100 map objects and 100 sprites.
+- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended even further to allow an additional 2,910 states (numbered 1089 to 3999), 100 map objects (numbered 150 to 249) and 100 sprites (numbered 145 to 244).
 - [x] There is partial support for `MAPINFO` lumps.
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
