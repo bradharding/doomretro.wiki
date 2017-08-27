@@ -32,7 +32,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 28 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 29 | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>4</b></code>).
 30 | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
-31 | <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color behind the player’s face in the status bar (<code><b>off</b></code>, <code><b>0</b></code> to <code><b>255</b></code>).
+31 | <code><b>facebackcolor</b></code> | <code><b>off</b></code> | The color behind the player’s face in the status bar (<code><b>off</b></code>, <code><b>0</b></code> to <code><b>255</b></code>).
 32 | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
 33 | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 34 | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
