@@ -32,7 +32,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 28 | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 29 | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>4</b></code>).
 30 | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
-31 | <code><b>facebackcolor</b></code> | <code><b>off</b></code> | The color behind the player’s face in the status bar (<code><b>off</b></code>, <code><b>0</b></code> to <code><b>255</b></code>).
+31 | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 32 | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
 33 | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 34 | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
@@ -104,7 +104,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 100 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
 101 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 102 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-103 | <code><b>version</b></code> | <code><b>"2.5.4"</b></code> | <i>DOOM Retro’s</i> version.
+103 | <code><b>version</b></code> | <code><b>"2.5.5"</b></code> | <i>DOOM Retro’s</i> version.
 104 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
 105 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 106 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
