@@ -40,7 +40,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 36 | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
 37 | <code><b>thinglist</b></code> | Shows a list of things in the current map.
 38 | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
-39 | <code><b>vanilla</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles vanilla mode.
+39 | <code><b>vanilla</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles vanilla mode.<sup>[2](#2)</sup>
 
 <br>
 
@@ -85,4 +85,5 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<a name="1"></a><sup>1</sup>Please note that not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).
+<a name="1"></a><sup>1</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).
+<a name="2"></a><sup>2</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to `doomretro.cfg` while vanilla mode is enabled.
