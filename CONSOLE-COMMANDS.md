@@ -86,5 +86,5 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
 <a name="1"></a><sup>1</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).
-
+<br>
 <a name="2"></a><sup>2</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to `doomretro.cfg` while vanilla mode is enabled.
