@@ -28,7 +28,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is produced when shooting monsters.
 - [x] All blood spilt leaves splats on the floor.
-- [x] Cacodemons have blue blood, Hell Knights and Barons of Hell have green blood, Spectres have “fuzzy” blood, and Lost Souls have no blood.
+- [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, spectres have partially invisible blood, and lost souls have no blood.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
