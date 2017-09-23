@@ -23,9 +23,9 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 19 | <code><b>maplist</b></code> | Shows a list of the available maps.
 20 | <code><b>mapstats</b></code> | Shows statistics about the current map.
 21 | <code><b>noclip</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles no clipping mode.
-22 | <code><b>nomonsters</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles the presence of monsters in maps.
+22 | <code><b>nomonsters</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
 23 | <code><b>notarget</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles monsters not seeing the player as a target.
-24 | <code><b>pistolstart</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.
+24 | <code><b>pistolstart</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles the player starting each map with only a pistol.<sup>[2](#2)</sup>
 25 | <code><b>play</b>&nbsp;<i>[sound](#sound)</i>&brvbar;<i>[music](#music)</i></code> | Plays a <i>[sound](#SOUND)</i> or <i>[music](#MUSIC)</i> lump.
 26 | <code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 27 | <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
@@ -40,7 +40,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 36 | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
 37 | <code><b>thinglist</b></code> | Shows a list of things in the current map.
 38 | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
-39 | <code><b>vanilla</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles vanilla mode.<sup>[2](#2)</sup>
+39 | <code><b>vanilla</b>&nbsp;[<b>on</b>&brvbar;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
 <br>
 
@@ -85,6 +85,6 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<a name="1"></a><sup>1</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).
-<br>
-<a name="2"></a><sup>2</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to `doomretro.cfg` while vanilla mode is enabled.
+<a name="1"></a><sup>1</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).<br>
+<a name="2"></a><sup>2</sup>Using this CCMD won’t be effective until the next map.<br>
+<a name="3"></a><sup>3</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to `doomretro.cfg` while vanilla mode is enabled.
