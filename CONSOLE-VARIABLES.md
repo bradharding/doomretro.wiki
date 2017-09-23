@@ -94,7 +94,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 90 | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 91 | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
 92 | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
-93 | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sounds that can be played at the same time (<code><b>8</b></code> to <code><b>256</b></code>).
+93 | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sounds that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
 94 | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume of music.
 95 | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 96 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
