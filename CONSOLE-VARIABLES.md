@@ -33,7 +33,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 29 | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>4</b></code>).
 30 | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 31 | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
-32 | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.
+32 | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[2](#2)</sup>
 33 | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
 34 | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
 35 | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad's right thumbstick when looking up and down.
@@ -57,7 +57,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 53 | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the red palette effect when the player has the berserk power-up and their fist selected (<code><b>0</b></code> to <code><b>8</b></code>).
 54 | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 55 | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
-56 | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.
+56 | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[2](#2)</sup>
 57 | <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 58 | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
 59 | <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles corpses of marines being randomly colored.
@@ -69,7 +69,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 65 | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
 66 | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 67 | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
-68 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.
+68 | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[3](#3)</sup>
 69 | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 70 | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 71 | <code><b>r_gamma</b></code> | <code><b>0.75</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
@@ -100,11 +100,11 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 96 | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
 97 | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume of sound effects.
 98 | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
-99 | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
+99 | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[3](#3)</sup>
 100 | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
 101 | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 102 | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-103 | <code><b>version</b></code> | <code><b>"2.5.5"</b></code> | <i>DOOM Retro’s</i> version.
+103 | <code><b>version</b></code> | <code><b>"2.5.5"</b></code> | <i>DOOM Retro’s</i> version.<sup>[2](#2)</sup>
 104 | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
 105 | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 106 | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
@@ -118,7 +118,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 114 | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 115 | <code><b>vid_windowposition</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 116 | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-117 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.
+117 | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[2](#2)</sup>
 118 | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move.
 119 | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player's weapon recoiling when fired while using mouselook.
 120 | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between screens.
@@ -128,4 +128,6 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.
+<a name="1"></a><sup>1</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
+<a name="2"></a><sup>2</sup>This CVAR is read-only.<br>
+<a name="3"></a><sup>3</sup>Changing this CVAR won’t be effective until the next map.
