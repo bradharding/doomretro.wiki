@@ -5,8 +5,8 @@ PARAMETER              | DESCRIPTION
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game on a specific *DOOM II* expansion.
 <code><b>–fast</b></code>                |Enables fast monsters.
-<code><b>–file</b> <i>filename</i><b>.wad</b></code>       |Loads a PWAD file.
-<code><b>–iwad</b> <i>filename</i><b>.wad</b></code>       |Loads an IWAD file.
+<code><b>–file</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads a PWAD file.
+<code><b>–iwad</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads an IWAD file.
 <code><b>–loadgame</b> <i>savegame</i></code>   |Loads a previously saved game.
 <code><b>–nodeh</b></code>               |Disables loading of `DEHACKED` lumps.
 <code><b>–nomapinfo</b></code>           |Disables loading of `MAPINFO` lumps.
