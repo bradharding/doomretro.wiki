@@ -52,8 +52,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] The removal of “sparkles” along the bottom edge of doors,
   - [x] Better drawn floors and ceilings,
   - [x] Changes in height are drawn more accurately,
-  - [x] Smoother lighting,
-  - [x] A better and more consistent “fuzz” effect for Spectres and the partial invisibility power-up.
+  - [x] Smoother, darker lighting,
+  - [x] A better and more consistent “fuzz” effect for spectres and the partial invisibility power-up.
 - [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
