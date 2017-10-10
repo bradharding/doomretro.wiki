@@ -24,7 +24,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>20.</b> | <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>21.</b> | <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>22.</b> | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
-<b>23.</b> | <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently selected weapon.
+<b>23.</b> | <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently equipped weapon.
 <b>24.</b> | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
 <b>25.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 <b>26.</b> | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
@@ -54,7 +54,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>50.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move.
 <b>51.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <b>52.</b> | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-<b>53.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the red palette effect when the player has the berserk power-up and their fists selected (<code><b>0</b></code> to <code><b>8</b></code>).
+<b>53.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the red palette effect when the player has the berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <b>54.</b> | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 <b>55.</b> | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <b>56.</b> | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[2](#2)</sup>
