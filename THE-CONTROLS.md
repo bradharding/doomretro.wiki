@@ -36,13 +36,13 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
-<kbd>1</kbd>                                         | Selects the fist/chainsaw<sup>[1](#1)</sup>.
-<kbd>2</kbd>                                         | Selects the pistol.
-<kbd>3</kbd>                                         | Selects the shotgun/super shotgun<sup>[2](#2)</sup>.
-<kbd>4</kbd>                                         | Selects the chaingun.
-<kbd>5</kbd>                                         | Selects the rocket launcher.
-<kbd>6</kbd>                                         | Selects the plasma rifle<sup>[3](#3)</sup>.
-<kbd>7</kbd>                                         | Selects the BFG-9000<sup>[3](#3)</sup>.
+<kbd>1</kbd>                                         | Equips the fists or chainsaw<sup>[1](#1)</sup>.
+<kbd>2</kbd>                                         | Equips the pistol.
+<kbd>3</kbd>                                         | Equips the shotgun/super shotgun<sup>[2](#2)</sup>.
+<kbd>4</kbd>                                         | Equips the chaingun.
+<kbd>5</kbd>                                         | Equips the rocket launcher.
+<kbd>6</kbd>                                         | Equips the plasma rifle<sup>[3](#3)</sup>.
+<kbd>7</kbd>                                         | Equips the BFG-9000<sup>[3](#3)</sup>.
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
 <kbd>&larr;</kbd>                                    | Turns left.
@@ -52,7 +52,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes.
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
-<kbd>CTRL</kbd>                                      | Fires weapon.
+<kbd>CTRL</kbd>                                      | Fires the currently equipped weapon.
 <kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses a switch or door.
 <br>
 <br>
