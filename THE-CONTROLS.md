@@ -36,7 +36,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
-<kbd>1</kbd>                                         | Equips the fists or chainsaw<sup>[1](#1)</sup>.
+<kbd>1</kbd>                                         | Equips the fists/chainsaw<sup>[1](#1)</sup>.
 <kbd>2</kbd>                                         | Equips the pistol.
 <kbd>3</kbd>                                         | Equips the shotgun/super shotgun<sup>[2](#2)</sup>.
 <kbd>4</kbd>                                         | Equips the chaingun.
