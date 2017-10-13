@@ -2,7 +2,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
 &nbsp; |  CCMD    | DESCRIPTION
 :--- | :--- | :---
-<b>1.</b> | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[<b>"</b><i>command</i> [<b>;</b> <i>command</i> ...]<b>"</b>]</code> | Creates an alias that executes a string of commands.
+<b>1.</b> | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[<b>"</b><i>command</i> [<b>;</b> <i>command</i> ...]<b>"</b>]</code> | Creates an alias that executes a string of <i>commands</i>.
 <b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>]</code> | Binds an [<i>action</i>](#ACTION) to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
 <b>3.</b> | <code><b>bindlist</b></code> | Shows a list of bound controls.
 <b>4.</b> | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
