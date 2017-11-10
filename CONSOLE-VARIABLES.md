@@ -95,7 +95,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>91.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>92.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
 <b>93.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
-<b>94.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sounds that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
+<b>94.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
 <b>95.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume of music.
 <b>96.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 <b>97.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
