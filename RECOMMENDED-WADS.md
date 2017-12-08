@@ -1,4 +1,4 @@
-Here is a curated list of the best PWADs available, and I recommend playing using *DOOM Retro*. A map pack containing all of these may be downloaded [here](https://dl.dropbox.com/s/jdnd9sipztskmuc/doomretro-mappack.zip).
+Here is a curated list of the best PWADs available, and I recommend playing them using *DOOM Retro*.
 
 PWAD | AUTHOR
 :--- | :---
@@ -40,8 +40,10 @@ PWAD | AUTHOR
 [*Stardate 20X7*](https://www.doomworld.com/vb/wads-mods/85502-stardate-20x7-beta/)|Zachary “Ribbiks” Stephens
 [*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
+[*Super Mayhem 17*](https://www.doomworld.com/forum/topic/94037-super-mayhem-17-release-candidate-posted-minor-tweaks-and-tests-all-that-remain/)|Marcaek
 [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
+[*Tangerine Nightmare*](https://www.doomworld.com/forum/topic/97784-tangerine-nightmare/)|CFD Team
 [*Tech Gone Bad*](https://twitter.com/romero/status/688054778790834176)|John Romero
 [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen et al.
 [*TNT Revilution*](https://www.doomworld.com/vb/wads-mods/85791-tnt-revilution-ready-for-testing/)|Jaws in Space et al.
