@@ -1,6 +1,6 @@
 Cheats may be entered while playing a game or in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). Most cheats can’t be entered while the player is dead nor while playing the *Nightmare!* skill level.
 
-CHEAT          | EFFECT
+CHEAT          | DESCRIPTION
 :--- | :---
 <code><b>idbeholda</b></code>  | Toggles the computer area map power-up.
 <code><b>idbeholdl</b></code>  | Toggles the light amplification visor power-up.
@@ -13,10 +13,10 @@ CHEAT          | EFFECT
 <code><b>idclip</b></code>     | Toggles no clipping mode<sup>[1](#1)</sup>.
 <code><b>iddqd</b></code>      | Toggles degreelessness mode. If entered while the player is dead, they are resurrected.
 <code><b>iddt</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with things, and the normal [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP)<sup>[2](#2)</sup>.
-<code><b>idfa</b></code>       | Give the player all weapons, a backpack, full ammo and full armor.
-<code><b>idkfa</b></code>      | Give the player all weapons, a backpack, full ammo, full armor and all keys for the current map.
+<code><b>idfa</b></code>       | Give the player all weapons, a backpack, full ammo, full armor and a berserk power-up.
+<code><b>idkfa</b></code>      | Give the player all weapons, a backpack, full ammo, full armor, a berserk power-up and all the keys for the current map.
 <code><b>idmus</b><i>xy</i></code>    | Changes the music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
-<code><b>idmypos</b></code>    | Toggles the display of player’s position in the map.
+<code><b>idmypos</b></code>    | Toggles the display of the player’s position in the map.
 <code><b>idspispopd</b></code> | Toggles no clipping mode<sup>[3](#3)</sup>.
 
 <br>
