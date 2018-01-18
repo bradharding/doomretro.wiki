@@ -37,14 +37,15 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>33.</b> | <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their default values.
 <b>34.</b> | <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
 <b>35.</b> | <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
-<b>36.</b> | <code><b>resurrect</b></code> | Resurrects the player.
-<b>37.</b> | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-<b>38.</b> | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
-<b>39.</b> | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
-<b>40.</b> | <code><b>thinglist</b></code> | Shows a list of things in the current map.
-<b>41.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a time limit on each map.
-<b>42.</b> | <code><b>unbind</b> <i>[control](#CONTROL)</i></code> | Unbinds the action from a <i>[control](#CONTROL)</i>.
-<b>43.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
+<b>36.</b> | <code><b>restartmap</b></code> | Restarts the current map.
+<b>37.</b> | <code><b>resurrect</b></code> | Resurrects the player.
+<b>38.</b> | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
+<b>39.</b> | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
+<b>40.</b> | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
+<b>41.</b> | <code><b>thinglist</b></code> | Shows a list of things in the current map.
+<b>42.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a time limit on each map.
+<b>43.</b> | <code><b>unbind</b> <i>[control](#CONTROL)</i></code>&#124;<b>+</b><i>[action](#ACTION)</i> | Unbinds the <i>[action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
+<b>44.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
 <br>
 
