@@ -55,7 +55,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>51.</b> | <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <b>52.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move.
 <b>53.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
-<b>54.</b> | <code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
+<b>54.</b> | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <b>55.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has the berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <b>56.</b> | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
 <b>57.</b> | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
@@ -109,7 +109,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>105.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <b>106.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>107.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>108.</b> | <code><b>version</b></code> | <code><b>"2.6.4"</b></code> | <i>DOOM Retro’s</i> version.<sup>[2](#2)</sup>
+<b>108.</b> | <code><b>version</b></code> | <code><b>"2.6.5"</b></code> | <i>DOOM Retro’s</i> version.<sup>[2](#2)</sup>
 <b>109.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
 <b>110.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <b>111.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
