@@ -127,7 +127,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>123.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[2](#2)</sup>
 <b>124.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move.
 <b>125.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
-<b>126.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between screens.
+<b>126.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
 <br>
