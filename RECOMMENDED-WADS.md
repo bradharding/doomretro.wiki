@@ -44,7 +44,7 @@ PWAD | AUTHOR
 [*Super Mayhem 17*](https://www.doomworld.com/forum/topic/94037-super-mayhem-17-release-candidate-posted-minor-tweaks-and-tests-all-that-remain/)|Marcaek
 [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
-[*Tangerine Nightmare*](https://www.doomworld.com/forum/topic/97784-tangerine-nightmare/)|CFD Team
+[*Tangerine Nightmare*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/tn)|CFD Team
 [*Tech Gone Bad*](https://twitter.com/romero/status/688054778790834176)|John Romero
 [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen et al.
 [*TNT Revilution*](https://www.doomworld.com/vb/wads-mods/85791-tnt-revilution-ready-for-testing/)|Jaws in Space et al.
