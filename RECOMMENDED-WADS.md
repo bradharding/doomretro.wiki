@@ -24,7 +24,7 @@ PWAD | AUTHOR
 [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
-[*Maskim Xul*](https://www.doomworld.com/forum/topic/97780-maskim-xul/)|Obsidian
+[*Maskim Xul*](https://www.doomworld.com/files/file/19071-maskim-xul/)|Obsidian
 [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
 [*Miasma*](https://www.doomworld.com/vb/wads-mods/86466-miasma-v2/)|Tourniquet
 [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
