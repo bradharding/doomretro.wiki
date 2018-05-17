@@ -111,11 +111,11 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>107.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>108.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <b>109.</b> | <code><b>version</b></code> | <code><b>"2.6.7"</b></code> | <i>DOOM Retro’s</i> version.<sup>[2](#2)</sup>
-<b>110.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>).
+<b>110.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <b>35</b>.
 <b>111.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <b>112.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <b>113.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly.
-<b>114.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for palette effects.
+<b>114.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles use of the black pillarboxes either side of the screen for palette effects.
 <b>115.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
 <b>116.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 <b>117.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
