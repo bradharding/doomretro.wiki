@@ -25,7 +25,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>21.</b> | <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines with no change in height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>22.</b> | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>23.</b> | <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently equipped weapon.
-<b>24.</b> | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor.
+<b>24.</b> | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>25.</b> | <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
 <b>26.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[1](#1)</sup>
 <b>27.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using a door or switch when the player is near.
@@ -36,15 +36,15 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>32.</b> | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <b>33.</b> | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>34.</b> | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[2](#2)</sup>
-<b>35.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick.
-<b>36.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick.
+<b>35.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>36.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>37.</b> | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up and down.
 <b>38.</b> | <code><b>gp_sensitivity</b></code> | <code><b>64</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <b>39.</b> | <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 <b>40.</b> | <code><b>gp_vibrate_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>41.</b> | <code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>42.</b> | <code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>43.</b> | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health.
+<b>43.</b> | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>44.</b> | <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <b>45.</b> | <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
 <b>46.</b> | <code><b>iwadfolder</b></code> | <code><b>"C:&#92;"</b></code> | The folder where an IWAD was last opened.
@@ -54,7 +54,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>50.</b> | <code><b>m_sensitivity</b></code> | <code><b>32</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <b>51.</b> | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <b>52.</b> | <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
-<b>53.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move.
+<b>53.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>54.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
 <b>55.</b> | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <b>56.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has the berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
@@ -95,18 +95,18 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>91.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <b>92.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
 <b>93.</b> | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
-<b>94.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured.
+<b>94.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>95.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>96.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
 <b>97.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
 <b>98.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
-<b>99.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume of music.
+<b>99.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>100.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
 <b>101.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
-<b>102.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume of sound effects.
+<b>102.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>103.</b> | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
 <b>104.</b> | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[3](#3)</sup>
-<b>105.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still.
+<b>105.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>106.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <b>107.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>108.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
@@ -114,7 +114,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>110.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <b>35</b>.
 <b>111.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <b>112.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<b>113.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly.
+<b>113.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>114.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles use of the black pillarboxes either side of the screen for palette effects.
 <b>115.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
 <b>116.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
@@ -125,7 +125,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>121.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <b>122.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <b>123.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[2](#2)</sup>
-<b>124.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move.
+<b>124.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>125.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
 <b>126.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
