@@ -2,7 +2,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 
 &nbsp; | CVAR | DEFAULT | DESCRIPTION
 :--- | :--- | :--- | :--- | 
-<b>1.</b> | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player always running when they move.
+<b>1.</b> | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player to always run when they move.
 <b>2.</b> | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines with a change in ceiling height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>3.</b> | <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of lines with a change in floor height in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>4.</b> | <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when the player has the computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
