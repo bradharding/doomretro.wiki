@@ -2,7 +2,7 @@
 
 *DOOM Retro* is the classic, refined *DOOM* source port. It represents what I want *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM Retro* is under constant and meticulous development. Its source code was forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and includes enhancements from other *DOOM* source ports as well as many original ideas.
+*DOOM Retro* is under constant and meticulous development. Its source code was originally forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and includes enhancements from other *DOOM* source ports as well as many original ideas.
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. Please note that in order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording and playback.
 
