@@ -55,6 +55,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] Smoother, darker lighting,
   - [x] A better and more consistent “fuzz” effect for spectres and the partial invisibility power-up.
 - [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] A vanilla mode.
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
