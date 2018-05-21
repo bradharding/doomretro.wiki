@@ -28,12 +28,12 @@ Statistics about the player, both for the current map and an accumulative total,
 | | 0 cells | 0 cells |
 | | 0 rockets | 0 rockets |
 | | 0 shells | 0 shells |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Armor | 0 | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Health | 0 | 0 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Armor | 0% | 0% |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Health | 0% | 0% |
 | Secrets revealed | 0 of 0 (0%) | 0 |
 | Time played | 00:00:00 | 00:00:00 |
-| Damage inflicted | 0 | 0 |
-| Damage received | 0 | 0 |
+| Damage inflicted | 0% | 0% |
+| Damage received | 0% | 0% |
 | Deaths | 0 | 0 |
 | Cheated | 0 | 0 |
 | Shots fired | 0 | 0 |
