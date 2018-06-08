@@ -90,7 +90,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>86.</b> | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of player messages (<code><b>big</b></code> or <code><b>small</b></code>).
 <b>87.</b> | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
 <b>88.</b> | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
-<b>89.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails behind rockets fired by the player and cyberdemons.
+<b>89.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
 <b>90.</b> | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>7</b></code>).
 <b>91.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <b>92.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
