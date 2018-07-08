@@ -39,6 +39,7 @@ PWAD | AUTHOR
 [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
+[*Sucker Punch*](https://www.doomworld.com/forum/topic/85727-sucker-punch-v2-9-maps-for-doom-ii-updated-july-6/)|Rook
 [*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 [*Super Mayhem 17*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mayhem17)|Marcaek
