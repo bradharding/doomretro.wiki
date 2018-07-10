@@ -33,6 +33,7 @@ PWAD | AUTHOR
 [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
 [*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)|John Romero
 [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
+[*REKKR*](http://manbitesshark.com/)|Revae
 [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|`rf
 [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
