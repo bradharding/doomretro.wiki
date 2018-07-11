@@ -80,7 +80,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>76.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
 <b>77.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
 <b>78.</b> | <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
-<b>79.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors.
+<b>79.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors and the sprites in them.
 <b>80.</b> | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
 <b>81.</b> | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 <b>82.</b> | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
