@@ -22,6 +22,7 @@ PWAD | AUTHOR
 [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
 [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
+[*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
