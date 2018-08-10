@@ -31,15 +31,15 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, spectres have partially invisible blood, and lost souls have no blood.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
-- [x] Objects are partially submerged, and bob up and down, and the player’s view lowered, when in liquid.
+- [x] Objects are partially submerged and bob up and down when in liquid, and the player’s view is lowered.
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the ground as they slide about.
 - [x] The screen shakes when the player is injured and barrels explode.
-- [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.75 set as the default).
+- [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
-- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended even further to allow an additional 2,910 states (numbered 1089 to 3999), 100 map objects (numbered 150 to 249) and 100 sprites (numbered 145 to 244).
+- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended even further to allow an additional 2,910 states (numbered 1089 to 3999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
 - [x] There is partial support for *Hexen*-style `MAPINFO` lumps.
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
