@@ -39,6 +39,7 @@ PWAD | AUTHOR
 [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|`rf
 [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
+[*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
 [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
