@@ -16,7 +16,7 @@ Here is a curated list of the best PWADs available, and I recommend playing them
 **D** | [*Dimension of the Boomed*](https://www.doomworld.com/vb/wads-mods/92574-dimension-of-the-boomed-early-alpha/)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
-&nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/forum/topic/92901-doom-64-for-doom-ii-released/)|Various
+&nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
 **E** | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
