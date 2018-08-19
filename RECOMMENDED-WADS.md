@@ -3,6 +3,7 @@ Here is a curated list of the best PWADs available, and I recommend playing them
 &nbsp; | PWAD | AUTHOR
 :---: | :--- | :---
 **A** | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
+&nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647-avactor-release/)|Eradrop
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 **B** | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 &nbsp; | [*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/idgames/levels/doom2/megawads/btsx_e1)|Sarah “Esselfortium” Mancuso et al.
