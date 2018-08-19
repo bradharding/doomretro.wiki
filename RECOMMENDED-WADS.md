@@ -14,7 +14,7 @@ Here is a curated list of the best PWADs available, and I recommend playing them
 &nbsp; | [*Brigandine*](https://www.doomworld.com/vb/wads-mods/92776-brigandine-beta1/)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 **C** | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
-**D** | [*Dimension of the Boomed*](https://www.doomworld.com/vb/wads-mods/92574-dimension-of-the-boomed-early-alpha/)|Urthar
+**D** | [*Dimension of the Boomed*](https://www.doomworld.com/forum/topic/92574-dimension-of-the-boomed-release-candidate-2/)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
