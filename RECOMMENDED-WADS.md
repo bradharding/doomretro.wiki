@@ -1,4 +1,4 @@
-Here is a curated list of the best PWADs available, and I recommend playing them using *DOOM Retro*.
+Here is a curated list of the very best PWADs, made by talented members of the *DOOM* community over the past 25 years. I recommend playing them using *DOOM Retro*.
 
 &nbsp; | PWAD | AUTHOR
 :---: | :--- | :---
