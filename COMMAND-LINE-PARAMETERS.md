@@ -1,15 +1,15 @@
 PARAMETER              | DESCRIPTION
 :--- | :---
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
-<code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Loads a *DeHackEd* file.
+<code><b>–deh</b> <i>filename</i><b>.deh</b></code>        |Loads a [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) file.
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game on a specific *DOOM II* expansion.
 <code><b>–fast</b></code>                |Enables fast monsters.
 <code><b>–file</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads a PWAD file.
 <code><b>–iwad</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads an IWAD file.
 <code><b>–loadgame</b> <i>savegame</i></code>   |Loads a previously saved game.
-<code><b>–nodeh</b></code>               |Disables loading of `DEHACKED` lumps.
-<code><b>–nomapinfo</b></code>           |Disables loading of `MAPINFO` lumps.
+<code><b>–nodeh</b></code>               |Disables loading of [`DEHACKED`](http://doomwiki.org/wiki/DeHackEd) lumps.
+<code><b>–nomapinfo</b></code>           |Disables loading of [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
 <code><b>–nomonsters</b></code>          |Disables monsters.
 <code><b>–nomusic</b></code>             |Disables music.
 <code><b>–nosfx</b></code>               |Disables sound effects.
