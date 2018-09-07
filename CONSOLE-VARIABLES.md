@@ -26,114 +26,115 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>22.</b> | <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
 <b>23.</b> | <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently equipped weapon.
 <b>24.</b> | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>25.</b> | <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
-<b>26.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
-<b>27.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using a door or switch when the player is nearby.
-<b>28.</b> | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
-<b>29.</b> | <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
-<b>30.</b> | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed or resurrected.
-<b>31.</b> | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
-<b>32.</b> | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>4</b></code>).
-<b>33.</b> | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
-<b>34.</b> | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
-<b>35.</b> | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
-<b>36.</b> | <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
-<b>37.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>38.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>39.</b> | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up and down.
-<b>40.</b> | <code><b>gp_sensitivity</b></code> | <code><b>64</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
-<b>41.</b> | <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
-<b>42.</b> | <code><b>gp_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks used on the gamepad (<code><b>1</b></code> or <code><b>2</b></code>).
-<b>43.</b> | <code><b>gp_vibrate_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>44.</b> | <code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>45.</b> | <code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>46.</b> | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<b>47.</b> | <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
-<b>48.</b> | <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
-<b>49.</b> | <code><b>iwadfolder</b></code> | <code><b>"C:&#92;"</b></code> | The folder where an IWAD was last opened.
-<b>50.</b> | <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
-<b>51.</b> | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button for the <code><b>+use</b></code> action.
-<b>52.</b> | <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
-<b>53.</b> | <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
-<b>54.</b> | <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
-<b>55.</b> | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
-<b>56.</b> | <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
-<b>57.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>58.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
-<b>59.</b> | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-<b>60.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has the berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
-<b>61.</b> | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
-<b>62.</b> | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
-<b>63.</b> | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
-<b>64.</b> | <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
-<b>65.</b> | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
-<b>66.</b> | <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of the color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>67.</b> | <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
-<b>68.</b> | <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
-<b>69.</b> | <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
-<b>70.</b> | <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when monsters walk over them.
-<b>71.</b> | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
-<b>72.</b> | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
-<b>73.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
-<b>74.</b> | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
-<b>75.</b> | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
-<b>76.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
-<b>77.</b> | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
-<b>78.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
-<b>79.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code> to <code><b>135</b></code>).
-<b>80.</b> | <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
-<b>81.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
-<b>82.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
-<b>83.</b> | <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
-<b>84.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors and the sprites in them.
-<b>85.</b> | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
-<b>86.</b> | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
-<b>87.</b> | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
-<b>88.</b> | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
-<b>89.</b> | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>90.</b> | <code><b>r_messagepos</b></code> | <code><b>(3,2)</b></code> | The position of player messages (<code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>).
-<b>91.</b> | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of player messages (<code><b>big</b></code> or <code><b>small</b></code>).
-<b>92.</b> | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
-<b>93.</b> | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
-<b>94.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
-<b>95.</b> | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>7</b></code>).
-<b>96.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
-<b>97.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
-<b>98.</b> | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
-<b>99.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>100.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
-<b>101.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
-<b>102.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
-<b>103.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
-<b>104.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>105.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
-<b>106.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
-<b>107.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>108.</b> | <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
-<b>109.</b> | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
-<b>110.</b> | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
-<b>111.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>112.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
-<b>113.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
-<b>114.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>115.</b> | <code><b>version</b></code> | <code><b>"2.7.2"</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<b>116.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <b>35</b>.
-<b>117.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
-<b>118.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<b>119.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>120.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles use of the black pillarboxes either side of the screen for palette effects.
-<b>121.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
-<b>122.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
-<b>123.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<b>124.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
-<b>125.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
-<b>126.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
-<b>127.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
-<b>128.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>129.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
-<b>130.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>131.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
-<b>132.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
+<b>25.</b> | <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
+<b>26.</b> | <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
+<b>27.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
+<b>28.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using a door or switch when the player is nearby.
+<b>29.</b> | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
+<b>30.</b> | <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
+<b>31.</b> | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed or resurrected.
+<b>32.</b> | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+<b>33.</b> | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>4</b></code>).
+<b>34.</b> | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
+<b>35.</b> | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
+<b>36.</b> | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
+<b>37.</b> | <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
+<b>38.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>39.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>40.</b> | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up and down.
+<b>41.</b> | <code><b>gp_sensitivity</b></code> | <code><b>64</b></code> | The gamepad’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<b>42.</b> | <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
+<b>43.</b> | <code><b>gp_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks used on the gamepad (<code><b>1</b></code> or <code><b>2</b></code>).
+<b>44.</b> | <code><b>gp_vibrate_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<b>45.</b> | <code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<b>46.</b> | <code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<b>47.</b> | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<b>48.</b> | <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
+<b>49.</b> | <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
+<b>50.</b> | <code><b>iwadfolder</b></code> | <code><b>"C:&#92;"</b></code> | The folder where an IWAD was last opened.
+<b>51.</b> | <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
+<b>52.</b> | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button for the <code><b>+use</b></code> action.
+<b>53.</b> | <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
+<b>54.</b> | <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
+<b>55.</b> | <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<b>56.</b> | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
+<b>57.</b> | <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
+<b>58.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>59.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
+<b>60.</b> | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
+<b>61.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has the berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
+<b>62.</b> | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
+<b>63.</b> | <code><b>r_bloodsplats_max</b></code> | <code><b>65,536</b></code> | The maximum amount of blood splats allowed in a map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
+<b>64.</b> | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
+<b>65.</b> | <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
+<b>66.</b> | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
+<b>67.</b> | <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of the color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>68.</b> | <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
+<b>69.</b> | <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
+<b>70.</b> | <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
+<b>71.</b> | <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when monsters walk over them.
+<b>72.</b> | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
+<b>73.</b> | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
+<b>74.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
+<b>75.</b> | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
+<b>76.</b> | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
+<b>77.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
+<b>78.</b> | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
+<b>79.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
+<b>80.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code> to <code><b>135</b></code>).
+<b>81.</b> | <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
+<b>82.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
+<b>83.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
+<b>84.</b> | <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
+<b>85.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing effect of liquid sectors and the sprites in them.
+<b>86.</b> | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
+<b>87.</b> | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
+<b>88.</b> | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
+<b>89.</b> | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl effect of liquid sectors.
+<b>90.</b> | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
+<b>91.</b> | <code><b>r_messagepos</b></code> | <code><b>(3,2)</b></code> | The position of player messages (<code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>).
+<b>92.</b> | <code><b>r_messagescale</b></code> | <code><b>big</b></code> | The scale of player messages (<code><b>big</b></code> or <code><b>small</b></code>).
+<b>93.</b> | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
+<b>94.</b> | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
+<b>95.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
+<b>96.</b> | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>7</b></code>).
+<b>97.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
+<b>98.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
+<b>99.</b> | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
+<b>100.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>101.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>, or <code><b>#</b><i>rrggbb</i></code>).
+<b>102.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
+<b>103.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
+<b>104.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
+<b>105.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>106.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
+<b>107.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
+<b>108.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>109.</b> | <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
+<b>110.</b> | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
+<b>111.</b> | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
+<b>112.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>113.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
+<b>114.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
+<b>115.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
+<b>116.</b> | <code><b>version</b></code> | <code><b>"2.7.3"</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<b>117.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <b>35</b>.
+<b>118.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
+<b>119.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
+<b>120.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>121.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles use of the black pillarboxes either side of the screen for palette effects.
+<b>122.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
+<b>123.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
+<b>124.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
+<b>125.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
+<b>126.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
+<b>127.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
+<b>128.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
+<b>129.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
+<b>130.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
+<b>131.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>132.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
+<b>133.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
 <br>
