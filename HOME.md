@@ -47,7 +47,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
-- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included.
+- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when the *DOOM* IWAD is loaded.)
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
