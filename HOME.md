@@ -35,7 +35,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the ground as they slide about.
-- [x] The screen shakes when the player is injured and barrels explode.
+- [x] The screen shakes when the player is injured and nearby barrels explode.
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
@@ -63,7 +63,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
   - [x] The <kbd>WINDOWS</kbd> key is disabled.
 - [x] Support has been added for *DirectInput* and *XInput* gamepads:
-  - [x] *XInput* gamepads vibrate when the player is injured or fires a weapon,
+  - [x] *XInput* gamepads vibrate when the player is injured, fires a weapon, or a barrel explodes nearby,
   - [x] Gamepads can be connected in the middle of a game.
 - [x] There is improved mouse support:
   - [x] A higher mouse sensitivity is allowed,
