@@ -44,7 +44,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is partial support for *Hexen*-style [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
-  - [x] [*Freedoom: Phase 1* and *Freedoom: Phase 2*](https://freedoom.github.io/),
+  - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
 - [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when the *DOOM* IWAD is loaded.)
