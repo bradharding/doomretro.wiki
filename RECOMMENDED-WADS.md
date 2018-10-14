@@ -13,7 +13,8 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
 &nbsp; | [*Brigandine*](https://www.doomworld.com/vb/wads-mods/92776-brigandine-beta1/)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
-**C** | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
+**C** | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
+&nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 **D** | [*Dimension of the Boomed*](https://www.doomworld.com/forum/topic/92574-dimension-of-the-boomed-release-candidate-2/)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
