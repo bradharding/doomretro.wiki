@@ -40,14 +40,14 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
-- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended even further to allow an additional 2,910 states (numbered 1089 to 3999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
+- [x] [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) support has been extended to allow for an additional 2,910 states (numbered 1089 to 3999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
 - [x] There is partial support for *Hexen*-style [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
-- [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II*, which includes Nerve Software’s *No Rest For The Living* expansion.
+- [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
-- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when the *DOOM* IWAD is loaded.)
+- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when a *DOOM Registered* or *The Ultimate DOOM* IWAD is loaded.)
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
