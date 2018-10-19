@@ -21,7 +21,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A highly optimized 256-color software renderer, scaled up onto the screen using hardware acceleration with the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://msdn.microsoft.com/en-us/library/windows/desktop/hh769064(v=vs.85).aspx) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MUS, MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
