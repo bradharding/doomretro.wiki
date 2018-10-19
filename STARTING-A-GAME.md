@@ -15,8 +15,8 @@ The simplest way to start a game in *DOOM Retro* is to double-click on the `doom
 
 IWAD                    |GAME
 :--- | :---
-`doom1.wad`             |*DOOM Shareware*
-`doom.wad`              |*DOOM Registered* or *The Ultimate DOOM*
+`doom1.wad`             |*DOOM (Shareware)*
+`doom.wad`              |*DOOM* or *The Ultimate DOOM*
 `doom2.wad`             |*DOOM II: Hell On Earth*
 `nerve.wad`<sup>[1](#1)</sup> |*DOOM II: No Rest For The Living*
 `plutonia.wad`          |*Final DOOM: The Plutonia Experiment*
