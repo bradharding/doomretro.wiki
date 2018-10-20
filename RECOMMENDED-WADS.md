@@ -22,8 +22,8 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 **E** | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/d-f/epic2a)|Matt Williams
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
-**F** | [*Foursite*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/foursite)|Bauul
-&nbsp; | [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
+**F** | [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
+&nbsp; | [*Foursite*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/foursite)|Bauul
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 **G** | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 **H** | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
