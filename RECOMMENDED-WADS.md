@@ -60,7 +60,8 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 **V** | [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Vile Flesh*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/vile)|Gwyn Williams
-**W** | [*Whispers Of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis and Kristian Aro
+**W** | [*Way 2 Many Dead Guys*](https://www.doomworld.com/forum/topic/71259-way-2-many-dead-guys-5-map-early-beta/)|Urthar
+&nbsp; | [*Whispers Of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis and Kristian Aro
 
 <br>
 <br>
