@@ -27,9 +27,11 @@ IWAD                    |GAME
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
 The next time *DOOM Retro* is run, the folder that you’ve navigated to before will open again.
+
 <br>
 <br>
 <br>
+
 <a name="USING-THE-COMMAND-LINE"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-command-line.png?raw=true)
 
