@@ -44,10 +44,12 @@ To load a PWAD as well, use the `–file` command-line parameter, like in the fo
 doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\wads\brigandine.wad
 ```
 Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Retro*.
+
 <br>
 <br>
 <br>
 <br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.<br>
