@@ -18,6 +18,7 @@ CONTROL                                              | ACTION
 
 <br>
 <br>
+<br>
 
 <a name="THE-EXTERNAL-AUTOMAP"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/the-external-automap.png?raw=true)
