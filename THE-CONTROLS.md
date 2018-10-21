@@ -54,6 +54,8 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires the currently equipped weapon.
 <kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses a switch or door.
+
+<br>
 <br>
 <br>
 
@@ -63,6 +65,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 Moving the mouse left and right will turn the player, and while holding down the <kbd>ALT</kbd> key will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel may be used to select the next/previous weapon.
 
 The mouse may be used to look up and down by enabling the <code>mouselook</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+
 <br>
 <br>
 <br>
