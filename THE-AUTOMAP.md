@@ -41,6 +41,7 @@ The path the player takes around a map may be displayed by enabling the <code>am
 <br>
 <br>
 <br>
+<br>
  
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
