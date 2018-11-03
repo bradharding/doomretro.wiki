@@ -16,7 +16,7 @@ PARAMETER              | DESCRIPTION
 <code><b>–nosound</b></code>             |Disables music and sound effects.
 <code><b>–pistolstart</b></code>             |Forces the player to start each map with only a pistol.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
-<code><b>–savedir</b> <i>folder</i></code>      |Specify where savegames will be saved and loaded.
+<code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specify where savegames will be saved and loaded.
 <code><b>–shotdir</b> <i>folder</i></code>      |Specify where screenshots will be saved.
 <code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
 <code><b>–timer</b> <i>minutes</i></code>       |Specify a time limit on each map.
