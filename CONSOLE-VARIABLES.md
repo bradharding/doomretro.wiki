@@ -117,7 +117,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>113.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <b>114.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>115.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>116.</b> | <code><b>version</b></code> | <code><b>"2.7.3"</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<b>116.</b> | <code><b>version</b></code> | <code><b>"2.7.4"</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <b>117.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
 <b>118.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <b>119.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
@@ -133,8 +133,9 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>129.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <b>130.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <b>131.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>132.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
-<b>133.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
+<b>132.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing when they drop from a greater height.
+<b>133.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
+<b>134.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
 <br>
