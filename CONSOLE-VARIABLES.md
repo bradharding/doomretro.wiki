@@ -81,7 +81,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>77.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
 <b>78.</b> | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles the fixing of sprite offsets.
 <b>79.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
-<b>80.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code> to <code><b>135</b></code>).
+<b>80.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code> to <code><b>135</b></code> degrees).
 <b>81.</b> | <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <b>82.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
 <b>83.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
