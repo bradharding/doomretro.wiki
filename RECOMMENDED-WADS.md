@@ -9,7 +9,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/idgames/levels/doom2/megawads/btsx_e1)|Sarah “Esselfortium” Mancuso et al.
 &nbsp; | [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Sarah “Esselfortium” Mancuso et al.
 &nbsp; | [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/)|VGA
-&nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298-bloodspeed-beta-2/)|StormCatcher.77
+&nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298-bloodspeed-beta-2/)|StormCatcher.77 et al.
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
 &nbsp; | [*Brigandine*](https://www.doomworld.com/vb/wads-mods/92776-brigandine-beta1/)|Alun “Viggles” Bestor
