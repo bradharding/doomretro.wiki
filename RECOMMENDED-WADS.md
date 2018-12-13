@@ -21,6 +21,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
 **E** | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
+&nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 &nbsp; | [*Eviternity*](https://www.doomworld.com/forum/topic/103425-release-eviternity-rc1/)|Dragonfly et al.
 **F** | [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
