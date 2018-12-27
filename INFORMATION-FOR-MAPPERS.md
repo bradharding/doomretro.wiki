@@ -31,3 +31,19 @@ The following additional entries are supported in `Thing` blocks:
 <a name="MAPINFO-LUMPS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/mapinfo-lumps.png?raw=true)
 
+*DOOM Retro* partially supports `MAPINFO` lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named `RMAPINFO` and can contain some entries specific to *DOOM Retro’s* features.
+
+Each entry must begin with `MAP xy|ExMy|MAPxy "mapname"` followed by one or more of the following:
+
+1. `AUTHOR string`
+2. `LIQUID flatname`
+3. `MUSIC lumpname`
+4. `NEXT xy|ExMy|MAPxy`
+5. `NOBRIGHTMAP texturename`
+6. `NOJUMP`
+7. `NOLIQUID flatname`
+8. `NOMOUSELOOK` or `NOFREELOOK`
+9. `PAR partime`
+10. `PISTOLSTART`
+11. `SECRETNEXT xy|ExMy|MAPxy`
+12. `TITLEPATCH patchname`
