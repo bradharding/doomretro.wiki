@@ -46,4 +46,5 @@ Each entry must begin with `MAP xy|ExMy|MAPxy "mapname"` followed by one or more
 9. `PAR partime`
 10. `PISTOLSTART`
 11. `SECRETNEXT xy|ExMy|MAPxy`
-12. `TITLEPATCH patchname`
+12. `SKY1 texturename scrolldelta`
+13. `TITLEPATCH patchname`
