@@ -15,14 +15,14 @@
 
 The following additional entries are supported in `Thing` blocks:
 
-1. `Gib health`
-2. `Dropped item`
-3. `Pickup width`
-4. `Projectile pass height`
-5. `Retro bits` can be set to one or more of the following flags: `TRANSLUCENT`, `TRANSLUCENT_REDONLY`, `TRANSLUCENT_GREENONLY`, `TRANSLUCENT_BLUEONLY`, `TRANSLUCENT_33`, `TRANSLUCENT_50`, `TRANSLUCENT_REDWHITEONLY`, `TRANSLUCENT_REDTOGREEN_33`, `TRANSLUCENT_REDTOBLUE_33`, `TRANSLUCENT_BLUE_25`, `TRANSLUCENT`, `GREENTORED`, `REDTOBLUE`, `FLOATBOB`, `MIRRORED`, `FALLING`, `ONMOBJ`, `PASSMOBJ`, `RESURRECTING`, `FOOTCLIP`, `NOLIQUIDBOB`, `FEETARECLIPPED`, `CASTSHADOW`, `BLOOD`, `DONTMAP`, `SMOKETRAIL`, `CRUSHABLE`, `MASSACRE`, `DECORATION`, `DONTDRAW` and `MONSTERMISSILE`.
-6. `Fullbright`
-7. `Blood`
-8. `Shadow offset`
+1. <code><b>Gib health</b></code>
+2. <code><b>Dropped item</b></code>
+3. <code><b>Pickup width</b></code>
+4. <code><b>Projectile pass height</b></code>
+5. <code><b>Retro bits</b></code> can be set to one or more of the following flags: <code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_REDTOGREEN_33</b></code>, <code><b>TRANSLUCENT_REDTOBLUE_33</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>TRANSLUCENT</b></code>, <code><b>GREENTORED</b></code>, <code><b>REDTOBLUE</b></code>, <code><b>FLOATBOB</b></code>, <code><b>MIRRORED</b></code>, <code><b>FALLING</b></code>, <code><b>ONMOBJ</b></code>, <code><b>PASSMOBJ</b></code>, <code><b>RESURRECTING</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>FEETARECLIPPED</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>BLOOD</b></code>, <code><b>DONTMAP</b></code>, <code><b>SMOKETRAIL</b></code>, <code><b>CRUSHABLE</b></code>, <code><b>MASSACRE</b></code>, <code><b>DECORATION</b></code>, <code><b>DONTDRAW</b></code> and <code><b>MONSTERMISSILE</b></code>.
+6. <code><b>Fullbright</b></code>
+7. <code><b>Blood</b></code>
+8. <code><b>Shadow offset</b></code>
 
 <br>
 <br>
@@ -33,18 +33,18 @@ The following additional entries are supported in `Thing` blocks:
 
 *DOOM Retro* partially supports `MAPINFO` lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named `RMAPINFO` and can contain some entries specific to *DOOM Retro’s* features.
 
-Each entry must begin with `MAP xy|ExMy|MAPxy "mapname"` followed by one or more of the following:
+Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i> <b>"</b><i>mapname</i><b>"</b></code> and then one or more of the following:
 
-1. `AUTHOR string`
-2. `LIQUID flatname`
-3. `MUSIC lumpname`
-4. `NEXT xy|ExMy|MAPxy`
-5. `NOBRIGHTMAP texturename`
-6. `NOJUMP`
-7. `NOLIQUID flatname`
-8. `NOMOUSELOOK` or `NOFREELOOK`
-9. `PAR partime`
-10. `PISTOLSTART`
-11. `SECRETNEXT xy|ExMy|MAPxy`
-12. `SKY1 texturename scrolldelta`
-13. `TITLEPATCH patchname`
+1. <code><b>AUTHOR</b> <i>string</i></code>
+2. <code><b>LIQUID</b> <i>flatname</i></code>
+3. <code><b>MUSIC</b> <i>lumpname</i></code>
+4. <code><b>NEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
+5. <code><b>NOBRIGHTMAP</b> <i>texturename</i></code>
+6. <code><b>NOJUMP</b></code>
+7. <code><b>NOLIQUID</b> <i>flatname</i></code>
+8. <code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code>
+9. <code><b>PAR</b> <i>partime</i></code>
+10. <code><b>PISTOLSTART</b></code>
+11. <code><b>SECRETNEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
+12. <code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code>
+13. <code><b>TITLEPATCH</b> <i>patchname</i></code>
