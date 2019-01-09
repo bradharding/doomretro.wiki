@@ -6,7 +6,7 @@
 
 *DOOM Retro* is deliberately minimalist by design, and does a few things differently when compared with other source ports. It supports vanilla, limit removing and *BOOM*-compatible maps. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording or playback.
 
-*DOOM Retro* is single player only, and runs in *Windows XP* and above. Released under the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained in a public [*Git*](https://en.wikipedia.org/wiki/Git) repository using [*Github Desktop*](https://desktop.github.com/) and compiled using [*Microsoft Visual Studio Community 2017*](https://www.visualstudio.com/vs/). Although unsupported, *DOOM Retro* can also be compiled under *Linux* and *OS X*.
+*DOOM Retro* is single player only, and runs in *Windows XP* and above. Released under the version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained in a public [*Git*](https://en.wikipedia.org/wiki/Git) repository and compiled using [*Microsoft Visual Studio Community 2017*](https://www.visualstudio.com/vs/). Although unsupported, *DOOM Retro* may also be compiled under *Linux* and *OS X*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
