@@ -10,7 +10,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>6.</b> | <code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
 <b>7.</b> | <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
 <b>8.</b> | <code><b>endgame</b></code> | Ends a game.
-<b>9.</b> | <code><b>exec</b> <i>filename</i></code> | Executes a series of commands stored in a file.
+<b>9.</b> | <code><b>exec</b> <i>filename</i><b>.cfg</b></code> | Executes a series of commands stored in a file.
 <b>10.</b> | <code><b>exitmap</b></code> | Exits the current map.
 <b>11.</b> | <code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
 <b>12.</b> | <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
