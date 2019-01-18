@@ -25,7 +25,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>F2</kbd>                                        | Opens the `Save Game` menu.
 <kbd>F3</kbd>                                        | Opens the `Load Game` menu.
 <kbd>F4</kbd>                                        | Opens the `Sound Volume` menu.
-<kbd>F5</kbd>                                        | Toggles the graphic detail low/high.
+<kbd>F5</kbd>                                        | Toggles low/high graphic detail.
 <kbd>F6</kbd>                                        | Quicksaves a game.
 <kbd>F7</kbd>                                        | Ends a game.
 <kbd>F8</kbd>                                        | Toggles player messages on/off.
