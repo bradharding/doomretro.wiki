@@ -1,5 +1,6 @@
 PARAMETER              | DESCRIPTION
 :--- | :---
+<code><b>–blockmap</b></code>       |Forces the blockmap of every map to be rebuilt when loaded.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
 <code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
