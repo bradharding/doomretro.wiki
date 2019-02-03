@@ -38,13 +38,15 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 1. <code><b>AUTHOR</b> <i>string</i></code>
 2. <code><b>LIQUID</b> <i>flatname</i></code>
 3. <code><b>MUSIC</b> <i>lumpname</i></code>
-4. <code><b>NEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
-5. <code><b>NOBRIGHTMAP</b> <i>texturename</i></code>
-6. <code><b>NOJUMP</b></code>
-7. <code><b>NOLIQUID</b> <i>flatname</i></code>
-8. <code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code>
-9. <code><b>PAR</b> <i>partime</i></code>
-10. <code><b>PISTOLSTART</b></code>
-11. <code><b>SECRETNEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
-12. <code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code>
-13. <code><b>TITLEPATCH</b> <i>patchname</i></code>
+4. <code><b>MUSICCOMPOSER</b> <i>string</i></code>
+5. <code><b>MUSICTITLE</b> <i>string</i></code>
+6. <code><b>NEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
+7. <code><b>NOBRIGHTMAP</b> <i>texturename</i></code>
+8. <code><b>NOJUMP</b></code>
+9. <code><b>NOLIQUID</b> <i>flatname</i></code>
+10. <code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code>
+11. <code><b>PAR</b> <i>partime</i></code>
+12. <code><b>PISTOLSTART</b></code>
+13. <code><b>SECRETNEXT</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i></code>
+14. <code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code>
+15. <code><b>TITLEPATCH</b> <i>patchname</i></code>
