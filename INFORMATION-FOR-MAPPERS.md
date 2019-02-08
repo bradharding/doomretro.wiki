@@ -54,3 +54,9 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <b>13.</b> | <code><b>SECRETNEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
 <b>14.</b> | <code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code> | -
 <b>15.</b> | <code><b>TITLEPATCH</b> <i>patchname</i></code> | -
+
+<br>
+<br>
+<br>
+
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
