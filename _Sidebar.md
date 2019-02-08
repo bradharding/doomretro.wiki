@@ -29,6 +29,3 @@
 14. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/smalldivider.png?raw=true)
-<br>
-<br>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/travisci.png?raw=true)[![](https://api.travis-ci.org/bradharding/doomretro.svg)](https://travis-ci.org/bradharding/doomretro)
