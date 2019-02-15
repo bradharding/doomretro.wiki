@@ -116,7 +116,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>112.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <b>113.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>114.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>115.</b> | <code><b>version</b></code> | <code><b>"2.8"</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<b>115.</b> | <code><b>version</b></code> | <code><b>2.8</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <b>116.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
 <b>117.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
 <b>118.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
