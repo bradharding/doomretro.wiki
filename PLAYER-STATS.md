@@ -4,6 +4,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | :--- | :--- | :--- | 
 | Map explored | 0% | - |
 | Maps completed | - | 0 |
+| Games saved | - | 0 |
 | Monsters killed | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arachnotrons | 0 of 0 (0%) | 0 |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arch-viles | 0 of 0 (0%) | 0 |
