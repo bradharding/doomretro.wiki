@@ -1,6 +1,6 @@
 <br>
 
-As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the maps required to play *DOOM*. Before you can start using *DOOM Retro*, map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* or *DOOM II*, such as from [*Steam*](http://store.steampowered.com/sub/18397/) or [*GOG.com*](http://www.gog.com/game/the_ultimate_doom). Once you have a version of *DOOM* installed on your PC, you then need to let *DOOM Retro* know where these maps are. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
+As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the maps required to actually play *DOOM*. Before you can start using *DOOM Retro*, map data (in the form of an “IWAD file”) first needs to be obtained by purchasing an official release of *DOOM* or *DOOM II*, such as from [*Steam*](http://store.steampowered.com/sub/18397/) or [*GOG.com*](http://www.gog.com/game/the_ultimate_doom). Once you have a version of *DOOM* installed on your PC, you then need to let *DOOM Retro* know where these maps are. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
 
 <br>
 <br>
