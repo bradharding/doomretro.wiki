@@ -126,7 +126,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>122.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
 <b>123.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
 <b>124.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<b>125.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.
+<b>125.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the average number of frames per second.<sup>[5](#5)</sup>
 <b>126.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
 <b>127.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <b>128.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
@@ -145,4 +145,5 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <a name="1"></a><sup>1</sup>This CVAR is reset at the start of each map.<br>
 <a name="2"></a><sup>2</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
 <a name="3"></a><sup>3</sup>This CVAR is read-only.<br>
-<a name="4"></a><sup>4</sup>Changing this CVAR won’t be effective until the next map.
+<a name="4"></a><sup>4</sup>Changing this CVAR won’t be effective until the next map.<br>
+<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code>doomretro.cfg</cfg>.
