@@ -146,4 +146,4 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <a name="2"></a><sup>2</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
 <a name="3"></a><sup>3</sup>This CVAR is read-only.<br>
 <a name="4"></a><sup>4</sup>Changing this CVAR won’t be effective until the next map.<br>
-<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code>doomretro.cfg</cfg>.
+<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code>doomretro.cfg</code>.
