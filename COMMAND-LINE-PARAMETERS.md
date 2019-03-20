@@ -15,7 +15,7 @@ PARAMETER              | DESCRIPTION
 <code><b>–nomusic</b></code>             |Disables music.
 <code><b>–nosfx</b></code>               |Disables sound effects.
 <code><b>–nosound</b></code>             |Disables music and sound effects.
-<code><b>–pistolstart</b></code>             |Forces the player to start each map with only a pistol.
+<code><b>–pistolstart</b></code>             |Forces the player to start each map with only a pistol and 50 bullets.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specify where savegames will be saved and loaded.
 <code><b>–shotdir</b> <i>folder</i></code>      |Specify where screenshots will be saved.
