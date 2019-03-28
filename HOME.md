@@ -4,7 +4,7 @@
 
 *DOOM Retro* has been under constant, meticulous development since its release on *DOOM’s* 20th anniversary on Tuesday, December 10, 2013. Its source code was originally forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and is now considerably different. It includes enhancements from other *DOOM* source ports as well as many original ideas.
 
-*DOOM Retro* is deliberately minimalist in its design, doing a few things differently when compared with other *DOOM* source ports. It supports vanilla, limit-removing and *BOOM*-compatible maps. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support demo recording or playback.
+*DOOM Retro* is deliberately minimalist in its design, doing a few things differently when compared with other *DOOM* source ports. It supports vanilla, limit-removing and *BOOM*-compatible maps. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support the recording or playback of demos.
 
 *DOOM Retro* is single player only, and runs in *Windows XP* and above. Released under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), its [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) source code is maintained in a public [*Git*](https://en.wikipedia.org/wiki/Git) repository and compiled using [*Microsoft Visual Studio Community 2019*](https://www.visualstudio.com/vs/). Although unsupported, *DOOM Retro* may also be compiled under *Linux* and *OS X*.
 
