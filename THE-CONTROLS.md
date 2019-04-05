@@ -1,6 +1,6 @@
 <br>
 
-You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many of the controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 <br>
 <br>
