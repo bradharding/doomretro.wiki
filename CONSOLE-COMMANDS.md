@@ -4,11 +4,11 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 :--- | :--- | :---
 <b>1.</b> | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>"</b>]<i>command</i>[<b>;</b> <i>command</i> ...<b>"</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
 <b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>"</b>]<i>command</i>[<b>;</b> <i>command</i> ...<b>"</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
-<b>3.</b> | <code><b>bindlist</b></code> | Shows a list of bound controls.
+<b>3.</b> | <code><b>bindlist</b></code> | Lists all bound controls.
 <b>4.</b> | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
-<b>5.</b> | <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Shows a list of console commands.
+<b>5.</b> | <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
 <b>6.</b> | <code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
-<b>7.</b> | <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Shows a list of [console variables](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
+<b>7.</b> | <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Lists all [console variables](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
 <b>8.</b> | <code><b>endgame</b></code> | Ends a game.
 <b>9.</b> | <code><b>exec</b> <i>filename</i><b>.cfg</b></code> | Executes a series of commands stored in a file.
 <b>10.</b> | <code><b>exitmap</b></code> | Exits the current map.
@@ -21,7 +21,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>17.</b> | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i>&#124;<b>barrels</b>&#124;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTER)</i>, or explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
 <b>18.</b> | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 <b>19.</b> | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b>&#124;<b>random</b></code> | Warps to a map.
-<b>20.</b> | <code><b>maplist</b></code> | Shows a list of the maps in the currently loaded WADs.
+<b>20.</b> | <code><b>maplist</b></code> | Lists all maps in the currently loaded WADs.
 <b>21.</b> | <code><b>mapstats</b></code> | Shows statistics about the current map.
 <b>22.</b> | <code><b>newgame</b></code> | Starts a new game.
 <b>23.</b> | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
@@ -43,7 +43,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>39.</b> | <code><b>spawn</b>&nbsp;<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i>.
 <b>40.</b> | <code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>item</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEM)</i> from the player.
 <b>41.</b> | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
-<b>42.</b> | <code><b>thinglist</b></code> | Shows a list of things in the current map.
+<b>42.</b> | <code><b>thinglist</b></code> | Lists all things in the current map.
 <b>43.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a time limit on each map.
 <b>44.</b> | <code><b>unbind</b> <i>[control](#CONTROL)</i>&#124;<b>+</b><i>[action](#ACTION)</i></code> | Unbinds the <i>[action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
 <b>45.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
