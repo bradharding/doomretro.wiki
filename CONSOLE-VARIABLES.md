@@ -133,8 +133,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>129.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <b>130.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <b>131.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>132.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing when they drop from a greater height.
-<b>133.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when fired while using mouselook.
+<b>132.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when they drop from a greater height.
+<b>133.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired while using mouselook.
 <b>134.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
