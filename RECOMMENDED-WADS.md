@@ -50,6 +50,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|`rf
 **S** | [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
+&nbsp; | [*SIGIL*](https://www.romerogames.ie/sigil)|John Romero
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
 &nbsp; | [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
 &nbsp; | [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
