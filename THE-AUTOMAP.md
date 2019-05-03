@@ -6,6 +6,7 @@ While the automap is open, there are a few controls that have special functions:
 
 CONTROL                                              | ACTION
 :--- | :---
+<kbd>TAB</kbd>                                       | Closes the automap.
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zooms in/out.
 <kbd>F</kbd>                                         | Toggles follow mode.
 <kbd>R</kbd>                                         | Toggles rotate mode.
