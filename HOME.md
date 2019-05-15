@@ -44,6 +44,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is partial support for *Hexen*-style [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion.
 - [x] There is also specific support for:
+  - [x] [*SIGIL*](https://si6il.com/) by John Romero,
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
