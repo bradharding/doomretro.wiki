@@ -54,7 +54,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*SIGIL*](https://www.romerogames.ie/sigil)|John Romero
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
 &nbsp; | [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
-&nbsp; | [*Stardate 20X6*](http://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
+&nbsp; | [*Stardate 20X6*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Sucker Punch*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sckrpnch)|Rook
 &nbsp; | [*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
