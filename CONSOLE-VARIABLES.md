@@ -71,7 +71,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>67.</b> | <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <b>68.</b> | <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 <b>69.</b> | <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
-<b>70.</b> | <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of the color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>70.</b> | <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>71.</b> | <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <b>72.</b> | <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
 <b>73.</b> | <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
