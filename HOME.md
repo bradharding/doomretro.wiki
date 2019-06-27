@@ -1,8 +1,8 @@
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/introduction.png?raw=true)
 
-*DOOM Retro* is the classic, refined *DOOM* source port for Windows PC. It represents how I like my *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail while still upholding a deference for that classic, nostalgic *DOOM* experience we all hold dear.
+*DOOM Retro* is the classic, refined *DOOM* source port for Windows PC. It represents how I like my *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and a certain level of attention to detail while still upholding a respect for that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM Retro* has been under constant, meticulous development since its release to commemorate *DOOM’s* 20th anniversary on Tuesday, December 10, 2013. Its source code was originally forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and is now considerably different. It includes enhancements from other *DOOM* source ports as well as many original ideas.
+*DOOM Retro* has been under relentless, meticulous development since its release commemorating *DOOM’s* 20th anniversary on Tuesday, December 10, 2013. Its source code was originally forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) and is now very much its own beast. It includes enhancements from other *DOOM* source ports as well as many original ideas.
 
 *DOOM Retro* is deliberately minimalist in its design, doing a few things differently when compared with other *DOOM* source ports. It supports vanilla, limit-removing and *BOOM*-compatible maps. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support the recording or playback of demos.
 
