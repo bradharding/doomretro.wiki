@@ -2,7 +2,8 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 
 &nbsp; | PWAD | AUTHOR
 :---: | :--- | :---
-**A** | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
+**A** | [*Alien Bastards!*](https://www.doomworld.com/forum/topic/107318-alien-bastards-a-limit-removing-project-from-doomer-boards/)|Various
+&nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647-avactor-release/)|Eradrop
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 **B** | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
