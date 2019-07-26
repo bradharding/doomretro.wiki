@@ -22,7 +22,7 @@ PARAMETER              | DESCRIPTION
 <code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
 <code><b>–timer</b> <i>minutes</i></code>       |Specify a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
-<code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game on a specific map.
+<code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game in a specific map.
 <br>
 <br>
 <br>
