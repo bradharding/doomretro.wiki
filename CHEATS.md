@@ -1,4 +1,4 @@
-Cheats may be entered while playing a game or in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). Most cheats can’t be entered while the player is dead nor while playing the *Nightmare!* skill level.
+Cheats may be entered while playing a game or in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). Most cheats can’t be entered while the player is dead or while playing the *Nightmare!* skill level.
 
 CHEAT          | DESCRIPTION
 :--- | :---
