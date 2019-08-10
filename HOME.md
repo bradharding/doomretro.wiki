@@ -15,13 +15,13 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <a name="FEATURES"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/features.png?raw=true)
 
-- [x] A simple and convenient built-in WAD launcher.
+- [x] A simple, convenient, built-in [WAD launcher](https://github.com/bradharding/doomretro/wiki/STARTING-A-GAME#USING-THE-WAD-LAUNCHER).
 - [x] Uses version 2.0.9 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer, scaled up onto the screen using hardware acceleration with the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://msdn.microsoft.com/en-us/library/windows/desktop/hh769064(v=vs.85).aspx) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time using <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available where all additional settings can be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MUS, MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
