@@ -78,7 +78,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] Incorrect textures,
   - [x] Misaligned textures,
   - [x] Monsters that are stuck in walls or each other.
-- [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
+- [x] Extensive [player statistics](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS) are available.
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP):
   - [x] The automap updates dynamically as the player moves around the map,
   - [x] The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
