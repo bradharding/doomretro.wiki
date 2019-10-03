@@ -17,10 +17,10 @@ PARAMETER              | DESCRIPTION
 <code><b>–nosound</b></code>             |Disables music and sound effects.
 <code><b>–pistolstart</b></code>             |Forces the player to start each map with 100% health, no armor, and only a pistol and 50 bullets.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
-<code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specify where savegames will be saved and loaded.
-<code><b>–shotdir</b> <i>folder</i></code>      |Specify where screenshots will be saved.
+<code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames will be saved and loaded.
+<code><b>–shotdir</b> <i>folder</i></code>      |Specifies where screenshots will be saved.
 <code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
-<code><b>–timer</b> <i>minutes</i></code>       |Specify a time limit on each map.
+<code><b>–timer</b> <i>minutes</i></code>       |Specifies a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game in a specific map.
 <br>
