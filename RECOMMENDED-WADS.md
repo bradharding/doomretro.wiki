@@ -23,6 +23,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725-doom-4-vanilla-dehacked-project/)|Noiser et al.
 &nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
+&nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216-doom-zero-launch-and-celebrating-25-years-of-doom-ii/)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 **E** | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
