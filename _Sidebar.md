@@ -1,4 +1,4 @@
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/contents.png?raw=true)
+[![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/contents.png?raw=true)](https://github.com/bradharding/doomretro/wiki)
 
 1. [**Introduction**](https://github.com/bradharding/doomretro/wiki)<br>
 1.1. [**Features**](https://github.com/bradharding/doomretro/wiki#FEATURES)<br>
