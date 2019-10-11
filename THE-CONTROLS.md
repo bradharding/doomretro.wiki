@@ -36,13 +36,13 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
-<kbd>1</kbd>                                         | Equips the fists/chainsaw<sup>[1](#1)</sup>.
+<kbd>1</kbd>                                         | Equips the fists/chainsaw.<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Equips the pistol.
-<kbd>3</kbd>                                         | Equips the shotgun/super shotgun<sup>[2](#2)</sup>.
+<kbd>3</kbd>                                         | Equips the shotgun/super shotgun.<sup>[2](#2)</sup>
 <kbd>4</kbd>                                         | Equips the chaingun.
 <kbd>5</kbd>                                         | Equips the rocket launcher.
-<kbd>6</kbd>                                         | Equips the plasma rifle<sup>[3](#3)</sup>.
-<kbd>7</kbd>                                         | Equips the BFG-9000<sup>[3](#3)</sup>.
+<kbd>6</kbd>                                         | Equips the plasma rifle.<sup>[3](#3)</sup>
+<kbd>7</kbd>                                         | Equips the BFG-9000.<sup>[3](#3)</sup>
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
 <kbd>&larr;</kbd>                                    | Turns left.
