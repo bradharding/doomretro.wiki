@@ -34,7 +34,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
-<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between windowed and fullscreen modes.
+<kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between fullscreen and a window.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
 <kbd>1</kbd>                                         | Equips the fists/chainsaw.<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Equips the pistol.
