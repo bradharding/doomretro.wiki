@@ -2,46 +2,46 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 
 &nbsp; | PWAD | AUTHOR
 :---: | :--- | :---
-**A** | [*Alien Bastards!*](https://www.doomworld.com/forum/topic/107318-alien-bastards-a-limit-removing-project-from-doomer-boards/)|Various
+**A** | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
-&nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647-avactor-release/)|Eradrop
+&nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647/)|Eradrop
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 **B** | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 &nbsp; | [*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/idgames/levels/doom2/megawads/btsx_e1)|Sarah “Esselfortium” Mancuso et al.
-&nbsp; | [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/vb/thread/69960)|Sarah “Esselfortium” Mancuso et al.
-&nbsp; | [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/)|VGA
-&nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298-bloodspeed-beta-2/)|StormCatcher.77 et al.
+&nbsp; | [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/forum/topic/69960)|Sarah “Esselfortium” Mancuso et al.
+&nbsp; | [*Black Ops*](https://www.doomworld.com/forum/topic/84859/)|VGA
+&nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298/)|StormCatcher.77 et al.
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
-&nbsp; | [*Brigandine*](https://www.doomworld.com/vb/wads-mods/92776-brigandine-beta1/)|Alun “Viggles” Bestor
+&nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
-**C** | [*Cabal*](https://www.doomworld.com/forum/topic/102961-cabal-otex-demo-available/)|Scotty
+**C** | [*Cabal*](https://www.doomworld.com/forum/topic/102961/)|Scotty
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 **D** | [*Dimension of the Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
-&nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725-doom-4-vanilla-dehacked-project/)|Noiser et al.
+&nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725/)|Noiser et al.
 &nbsp; | [*DOOM 64 for DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
-&nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216-doom-zero-launch-and-celebrating-25-years-of-doom-ii/)|Christopher Golden
+&nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216/)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 **E** | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 &nbsp; | [*Eviternity*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/eviternity)|Dragonfly et al.
-**F** | [*Finely Crafted Fetish Film*](https://www.doomworld.com/forum/topic/104608-finely-crafted-fetish-film-7-puzzle-maps-for-boom/)|Zachary “Ribbiks” Stephens
+**F** | [*Finely Crafted Fetish Film*](https://www.doomworld.com/forum/topic/104608/)|Zachary “Ribbiks” Stephens
 &nbsp; | [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
 &nbsp; | [*Foursite*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/foursite)|Bauul
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 **G** | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 **H** | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
-**I** | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367-infraworld-the-hatehammer/)|StormCatcher.77
+**I** | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 **J** | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 **K** | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 **L** | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
-&nbsp; | [*Lost Civilization*](https://www.doomworld.com/forum/topic/100842-rc-lost-civilization-episode-1-feedback-appreciated/)|Jaska
+&nbsp; | [*Lost Civilization*](https://www.doomworld.com/forum/topic/100842/)|Jaska
 **M** | [*Maskim Xul*](https://www.doomworld.com/files/file/19071-maskim-xul/)|Obsidian
 &nbsp; | [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
@@ -57,7 +57,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
 &nbsp; | [*SIGIL*](https://www.romerogames.ie/sigil)|John Romero
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
-&nbsp; | [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/)|VGA
+&nbsp; | [*Smoothed*](https://www.doomworld.com/forum/topic/85991/)|VGA
 &nbsp; | [*Stardate 20X6*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Sucker Punch*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sckrpnch)|Rook
@@ -75,7 +75,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 **V** | [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Vile Flesh*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/vile)|Gwyn Williams
-**W** | [*Way 2 Many Dead Guys*](https://www.doomworld.com/forum/topic/71259-way-2-many-dead-guys-5-map-early-beta/)|Urthar
+**W** | [*Way 2 Many Dead Guys*](https://www.doomworld.com/forum/topic/71259/)|Urthar
 &nbsp; | [*Whispers Of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis and Kristian Aro
 
 <br>
