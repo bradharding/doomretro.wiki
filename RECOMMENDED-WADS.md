@@ -41,7 +41,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 **J** | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 **K** | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 **L** | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
-&nbsp; | [*Lost Civilization*](https://www.doomworld.com/forum/topic/100842/)|Jaska
+&nbsp; | [*Lost Civilization*](https://www.doomworld.com/forum/topic/105215/)|Jaska
 **M** | [*Maskim Xul*](https://www.doomworld.com/files/file/19071-maskim-xul/)|Obsidian
 &nbsp; | [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
