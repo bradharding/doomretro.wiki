@@ -10,14 +10,14 @@ CHEAT          | DESCRIPTION
 <code><b>idbeholdv</b></code>  | Toggles the invulnerability power-up.
 <code><b>idchoppers</b></code> | Gives the player a chainsaw and an invulnerability power-up.
 <code><b>idclev</b><i>xy</i></code>   | Warps to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
-<code><b>idclip</b></code>     | Toggles no clipping mode<sup>[1](#1)</sup>.
+<code><b>idclip</b></code>     | Toggles no clipping mode.<sup>[1](#1)</sup>
 <code><b>iddqd</b></code>      | Toggles degreelessness mode. If entered while the player is dead, they are resurrected.
-<code><b>iddt</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with things, and the normal [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP)<sup>[2](#2)</sup>.
+<code><b>iddt</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with things, and the normal [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[2](#2)</sup>
 <code><b>idfa</b></code>       | Gives the player all weapons, a backpack, full ammo, full armor and a berserk power-up.
 <code><b>idkfa</b></code>      | Gives the player all weapons, a backpack, full ammo, full armor, a berserk power-up and all the keys for the current map.
 <code><b>idmus</b><i>xy</i></code>    | Changes the music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idmypos</b></code>    | Toggles the display of the player’s position in the map.
-<code><b>idspispopd</b></code> | Toggles no clipping mode<sup>[3](#3)</sup>.
+<code><b>idspispopd</b></code> | Toggles no clipping mode.<sup>[3](#3)</sup>
 
 <br>
 <br>
