@@ -46,5 +46,5 @@ The path the player takes around a map may be displayed by enabling the <code>am
  
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>Press <kbd>C</kbd> to clear the last mark, and hold <kbd>C</kbd> to clear them all.<br>
+<a name="1"></a><sup>1</sup>Press <kbd>C</kbd> to clear the last mark. Hold <kbd>C</kbd> to clear them all.<br>
 <a name="2"></a><sup>2</sup>The player may only pan around the automap while follow mode is off.<br>
