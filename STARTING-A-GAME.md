@@ -18,11 +18,10 @@ IWAD                    |GAME
 `doom1.wad`             |*DOOM (Shareware)*
 `doom.wad`              |*DOOM* or *The Ultimate DOOM*
 `doom2.wad`             |*DOOM II: Hell On Earth*
-`nerve.wad`<sup>[1](#1)</sup> |*DOOM II: No Rest For The Living*
 `plutonia.wad`          |*Final DOOM: The Plutonia Experiment*
 `tnt.wad`               |*Final DOOM: TNT – Evilution*
 
-*DOOM Retro* also supports a countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by members of the *DOOM* community over the past 25 years. PWADs need one of the above IWADs in order to work.<sup>[2](#2)</sup> To open a PWAD, click on it, and then <kbd>CTRL</kbd>-click on the IWAD from the list above that it was designed for. With the two WAD files selected, click the “Open” button.
+*DOOM Retro* also supports a countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by members of the *DOOM* community over the past 25 years. PWADs need one of the above IWADs in order to work.<sup>[1](#1)</sup> To open a PWAD, click on it, and then <kbd>CTRL</kbd>-click on the IWAD from the list above that it was designed for. With the two WAD files selected, click the “Open” button.
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
@@ -52,5 +51,4 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>`nerve.wad` is actually a PWAD, but *DOOM Retro* will treat it as an IWAD. It requires `doom2.wad` to be present in the same folder.<br>
-<a name="2"></a><sup>2</sup>PWADs may not be used with *DOOM Shareware*.
+<a name="1"></a><sup>2</sup>PWADs may not be used with *DOOM Shareware*.
