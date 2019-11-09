@@ -56,7 +56,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>52.</b> | <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>53.</b> | <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <b>54.</b> | <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
-<b>55.</b> | <code><b>iwadfolder</b></code> | <code><b>"C:&#92;"</b></code> | The folder where an IWAD was last opened.
+<b>55.</b> | <code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder where an IWAD was last opened.
 <b>56.</b> | <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
 <b>57.</b> | <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button for the <code><b>+use</b></code> action.
 <b>58.</b> | <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
@@ -65,7 +65,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>61.</b> | <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <b>62.</b> | <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <b>63.</b> | <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>64.</b> | <code><b>playername</b></code> | <code><b>"you"</b></code> | The name of the player used in messages.
+<b>64.</b> | <code><b>playername</b></code> | <code><b>“you”</b></code> | The name of the player used in messages.
 <b>65.</b> | <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <b>66.</b> | <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <b>67.</b> | <code><b>r_blood</b></code> | <code><b>all</b></code> | The colors of the blood of the player and monsters (<code><b>all</b></code>, <code><b>none</b></code> or <code><b>red</b></code>).
@@ -126,15 +126,15 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>122.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <b>123.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>124.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
-<b>125.</b> | <code><b>vid_scaleapi</b></code> | <code><b>"opengl"</b></code> | The API used to scale the display (<code><b>"opengl"</b></code>, <code><b>"direct3d"</b></code> or <code><b>"software"</b></code>).
-<b>126.</b> | <code><b>vid_scalefilter</b></code> | <code><b>"nearest"</b></code> | The filter used to scale the display (<code><b>"nearest"</b></code>, <code><b>"linear"</b></code> or <code><b>"nearest_linear"</b></code>).
+<b>125.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale the display (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
+<b>126.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale the display (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <b>127.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <b>128.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
 <b>129.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
 <b>130.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <b>131.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <b>132.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>133.</b> | <code><b>wad</b></code> | <code><b>""</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
+<b>133.</b> | <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <b>134.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>135.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
 <b>136.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
