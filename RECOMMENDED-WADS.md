@@ -53,7 +53,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 **P** | [*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)|John Romero
 **R** | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 &nbsp; | [*REKKR*](http://manbitesshark.com/)|Revae et al.
-&nbsp; | [*Remnant*](https://www.doomworld.com/forum/topic/109217/)|Aurelius
+&nbsp; | [*Remnant*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/remnant)|Aurelius
 &nbsp; | [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|`rf
 **S** | [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
