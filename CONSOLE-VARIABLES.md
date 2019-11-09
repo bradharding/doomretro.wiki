@@ -126,8 +126,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>122.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <b>123.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>124.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
-<b>125.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale the display (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
-<b>126.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale the display (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
+<b>125.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
+<b>126.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <b>127.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <b>128.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
 <b>129.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
