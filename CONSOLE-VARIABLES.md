@@ -80,7 +80,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>76.</b> | <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when the player and monsters walk over them.
 <b>77.</b> | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
 <b>78.</b> | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
-<b>79.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>low</b></code> or <code><b>high</b></code>).
+<b>79.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <b>80.</b> | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <b>81.</b> | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
 <b>82.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles the fixing of mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
