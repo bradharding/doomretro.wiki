@@ -3,6 +3,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | STAT | CURRENT MAP | TOTAL |
 | :--- | :--- | :--- | 
 | Map explored | 0% | - |
+| Maps started| - | 0 |
 | Maps completed | - | 0 |
 | Games saved | 0 | 0 |
 | Favorite skill level | - | <i>skill level</i> |
