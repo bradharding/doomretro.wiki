@@ -120,25 +120,27 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>116.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <b>117.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <b>118.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>119.</b> | <code><b>version</b></code> | <code><b>3.1</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<b>120.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
-<b>121.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
-<b>122.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<b>123.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>124.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
-<b>125.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
-<b>126.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
-<b>127.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<b>128.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
-<b>129.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
-<b>130.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
-<b>131.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
-<b>132.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>133.</b> | <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
-<b>134.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>135.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
-<b>136.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
-<b>137.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
+<b>119.</b> | <code><b>version</b></code> | <code><b>3.2</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<b>120.</b> | <code><b>vid_borderlesswindow</b></code> | <code><b>off</b></code> | Toggles using a borderless window when fullscreen.
+<b>121.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
+<b>122.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
+<b>123.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
+<b>124.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>125.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
+<b>126.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
+<b>127.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
+<b>128.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
+<b>129.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
+<b>130.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
+<b>131.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
+<b>132.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
+<b>133.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
+<b>134.</b> | <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
+<b>135.</b> | <code><b>warninglevel</b></code> | <code><b>1</b></code> | The warning level in the console (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
+<b>136.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>137.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
+<b>138.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
+<b>139.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
 <br>
