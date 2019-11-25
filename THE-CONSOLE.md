@@ -6,19 +6,19 @@ While the console is open, there are a few controls that have special functions:
 
 CONTROL                                              | ACTION
 :--- | :---
-<kbd>&uarr;</kbd> and <kbd>&darr;</kbd><br><br> | Cycles up and down through a history of recently typed [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) and [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
-<kbd>&larr;</kbd> and <kbd>&rarr;</kbd>              | Moves the text caret one character to the left/right in the input.
+<kbd>&uarr;</kbd> / <kbd>&darr;</kbd><br><br> | Cycles up and down through a history of recently typed [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) and [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
+<kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Moves the text caret one character to the left/right in the input.
 <kbd>SHIFT</kbd> + <kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Selects the character to the left/right of the text caret in the input.
 <kbd>CTRL</kbd> + <kbd>A</kbd>                       | Selects all of the text in the input.
 <kbd>CTRL</kbd> + <kbd>C</kbd>                       | Copies the text selected in the input to the clipboard.
 <kbd>CTRL</kbd> + <kbd>V</kbd>                       | Pastes the text from the clipboard into the input.
 <kbd>CTRL</kbd> + <kbd>X</kbd>                       | Cuts the text selected in the input to the clipboard.
 <kbd>CTRL</kbd> + <kbd>Z</kbd>                       | Undoes the last change made to the text in the input.
-<kbd>PGUP</kbd> and <kbd>PGDN</kbd>                  | Scrolls the text in the console up/down.
+<kbd>PGUP</kbd> / <kbd>PGDN</kbd>                  | Scrolls the text in the console up/down.
 <kbd>HOME</kbd><br><br>                                      | Moves the text caret to the start of the input, or scrolls to the top of the console.
 <kbd>END</kbd><br><br>                                       | Moves the text caret to the end of the input, or scrolls to the end of the console.
 <kbd>SHIFT</kbd> + <kbd>HOME</kbd> / <kbd>END</kbd>              | Selects all the text to the left/right of the text caret in the input.
-<kbd>TAB</kbd> and <kbd>SHIFT</kbd> + <kbd>TAB</kbd><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br><br><br> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS), [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) or parameter and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all other matches until you find the one you want.
+<kbd>TAB</kbd> / <kbd>SHIFT</kbd> + <kbd>TAB</kbd><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br><br><br> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS), [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) or parameter and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all other matches until you find the one you want.
 <kbd>~</kbd>                                         | Closes the console and returns to the game.
 
 <br>
