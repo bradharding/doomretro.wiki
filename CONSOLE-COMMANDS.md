@@ -23,7 +23,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>19.</b> | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
 <b>20.</b> | <code><b>maplist</b></code> | Lists all maps in the currently loaded WADs.
 <b>21.</b> | <code><b>mapstats</b></code> | Shows statistics about the current map.
-<b>22.</b> | <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the [<code><b>friendly</b></code>] <i>[monster](#MONSTER)</i> nearest to the player.
+<b>22.</b> | <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the <i>[monster](#MONSTER)</i> nearest to the player.
 <b>23.</b> | <code><b>newgame</b></code> | Starts a new game.
 <b>24.</b> | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 <b>25.</b> | <code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
@@ -41,7 +41,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>37.</b> | <code><b>restartmap</b></code> | Restarts the current map.
 <b>38.</b> | <code><b>resurrect</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i></code> | Resurrects the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTER)</i>.
 <b>39.</b> | <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
-<b>40.</b> | <code><b>spawn</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a [<code><b>friendly</b></code>] <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i> in front of the player.
+<b>40.</b> | <code><b>spawn</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&#124;<i>[item](#ITEM)</i></code> | Spawns a <i>[monster](#MONSTER)</i> or <i>[item](#ITEM)</i> in front of the player.
 <b>41.</b> | <code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEM)</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEM)</i> from the player.
 <b>42.</b> | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
 <b>43.</b> | <code><b>thinglist</b></code> | Lists all things in the current map.
