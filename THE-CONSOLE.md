@@ -10,9 +10,9 @@ CONTROL                                              | ACTION
 <kbd>&larr;</kbd> and <kbd>&rarr;</kbd>              | Moves the text caret one character to the left/right in the input.
 <kbd>SHIFT</kbd> + <kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Selects the character to the left/right of the text caret in the input.
 <kbd>CTRL</kbd> + <kbd>A</kbd>                       | Selects all of the text in the input.
-<kbd>CTRL</kbd> + <kbd>C</kbd>                       | Copies the text selected from the input to the clipboard.
+<kbd>CTRL</kbd> + <kbd>C</kbd>                       | Copies the text selected in the input to the clipboard.
 <kbd>CTRL</kbd> + <kbd>V</kbd>                       | Pastes the text from the clipboard into the input.
-<kbd>CTRL</kbd> + <kbd>X</kbd>                       | Cuts the text selected from the input to the clipboard.
+<kbd>CTRL</kbd> + <kbd>X</kbd>                       | Cuts the text selected in the input to the clipboard.
 <kbd>CTRL</kbd> + <kbd>Z</kbd>                       | Undoes the last change made to the text in the input.
 <kbd>PGUP</kbd> and <kbd>PGDN</kbd>                  | Scrolls the text in the console up and down.
 <kbd>HOME</kbd><br><br>                                      | Moves the text caret to the start of the input, or scrolls to the top of the console.
