@@ -14,7 +14,7 @@ CONTROL                                              | ACTION
 <kbd>CTRL</kbd> + <kbd>V</kbd>                       | Pastes the text from the clipboard into the input.
 <kbd>CTRL</kbd> + <kbd>X</kbd>                       | Cuts the text selected in the input to the clipboard.
 <kbd>CTRL</kbd> + <kbd>Z</kbd>                       | Undoes the last change made to the text in the input.
-<kbd>PGUP</kbd> and <kbd>PGDN</kbd>                  | Scrolls the text in the console up and down.
+<kbd>PGUP</kbd> and <kbd>PGDN</kbd>                  | Scrolls the text in the console up/down.
 <kbd>HOME</kbd><br><br>                                      | Moves the text caret to the start of the input, or scrolls to the top of the console.
 <kbd>END</kbd><br><br>                                       | Moves the text caret to the end of the input, or scrolls to the end of the console.
 <kbd>SHIFT</kbd> + <kbd>HOME</kbd> / <kbd>END</kbd>              | Selects all the text to the left/right of the text caret in the input.
