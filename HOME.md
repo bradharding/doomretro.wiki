@@ -31,6 +31,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] More blood is produced when shooting monsters.
 - [x] All blood that is spilt leaves permanent splats on the floor.
 - [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, spectres have partially invisible blood, and lost souls have no blood.
+- [x] Friendly monsters, including *MBF*-compatible “helper dogs” may be spawned into a map.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged and bob up and down when in liquid, and the player’s view is lowered.
