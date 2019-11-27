@@ -84,6 +84,6 @@ The mouse may be used to look up and down by enabling the <code>mouselook</code>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>The chainsaw replaces the fists once it is picked up. Only once the player has also picked up the berserk power-up are they able to switch between their fists and the chainsaw until the end of the map.<br>
+<a name="1"></a><sup>1</sup>The chainsaw replaces the fists once it is picked up. Only once the player has also picked up the<br>&nbsp;&nbsp;berserk power-up are they able to switch between their fists and the chainsaw until the end of the<br>&nbsp;&nbsp;map.<br>
 <a name="2"></a><sup>2</sup>The super shotgun is only available in *DOOM II*.<br>
 <a name="3"></a><sup>3</sup>The plasma rifle and BFG-9000 are not available in *DOOM Shareware*.
