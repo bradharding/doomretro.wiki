@@ -45,7 +45,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>41.</b> | <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
 <b>42.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>43.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>44.</b> | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up and down.
+<b>44.</b> | <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up or down.
 <b>45.</b> | <code><b>gp_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <b>46.</b> | <code><b>gp_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <b>47.</b> | <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
