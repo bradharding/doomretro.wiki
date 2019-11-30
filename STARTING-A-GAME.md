@@ -11,7 +11,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the maps requi
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/wadlauncher.png?raw=true)
 
-The simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
+The best and simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
 
 IWAD                    |GAME
 :--- | :---
@@ -25,7 +25,7 @@ IWAD                    |GAME
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
-The next time *DOOM Retro* is run, the folder that you’ve navigated to before will open again.
+The next time *DOOM Retro* is run, the folder that you last navigated to will open again.
 
 <br>
 <br>
