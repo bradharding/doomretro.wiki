@@ -31,7 +31,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>27.</b> | <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with 100% health, no armor, and only a pistol and 50 bullets.<sup>[2](#2)</sup>
 <b>28.</b> | <code><b>play</b>&nbsp;<i>[soundeffect](#SOUNDEFFECTS)</i>&#124;<i>[music](#MUSIC)</i></code> | Plays a <i>[sound effect](#SOUNDEFFECTS)</i> or <i>[music](#MUSIC)</i> lump.
 <b>29.</b> | <code><b>playerstats</b></code> | Shows [statistics about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
-<b>30.</b> | <code><b>print “</b><i>message</i><b>”</b></code> | Prints a player <i>message</i>.
+<b>30.</b> | <code><b>print “</b><i>message</i><b>”</b></code> | Prints a player “<i>message</i>”.
 <b>31.</b> | <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
 <b>32.</b> | <code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health when below 100%.
 <b>33.</b> | <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default.
