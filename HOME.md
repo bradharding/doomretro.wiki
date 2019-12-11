@@ -23,7 +23,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A highly optimized 256-color software renderer, where each frame is scaled up on the screen using hardware acceleration with either the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://docs.microsoft.com/en-au/windows/win32/getting-started-with-direct3d) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time by pressing <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing <kbd>~</kbd> where all settings may be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing <kbd>~</kbd> where all settings may be changed. This keeps the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MUS, MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
@@ -38,7 +38,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the floor as they slide about.
-- [x] The screen shakes when the player is injured or nearby barrels explode.
+- [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
