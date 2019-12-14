@@ -14,10 +14,10 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
 &nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
-&nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
+&nbsp; | [*Brotherhood Of Ruin, The*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 **C** | [*Cabal*](https://www.doomworld.com/forum/topic/102961/)|Scotty
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
-&nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
+&nbsp; | [*Cursed Hangar, The*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
 **D** | [*Dimension of the Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
@@ -37,7 +37,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 **G** | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
-**H** | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
+**H** | [*High Resolution DOOM Sound Effects Pack, The*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 **I** | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 **J** | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 **K** | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
@@ -50,7 +50,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz et al.
 **N** | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
-**P** | [*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)|John Romero
+**P** | [*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
 **R** | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 &nbsp; | [*REKKR*](http://manbitesshark.com/)|Revae et al.
 &nbsp; | [*Remnant*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/remnant)|Aurelius
@@ -69,7 +69,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 &nbsp; | [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
 **T** | [*Tangerine Nightmare*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/tn)|CFD Team
-&nbsp; | [*Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b)|John Romero
+&nbsp; | [*Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b)<sup>[1](#1)</sup>|John Romero
 &nbsp; | [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen et al.
 &nbsp; | [*TNT Revilution*](https://www.doomworld.com/idgames/levels/doom2/megawads/tntr)|Jaws in Space et al.
 &nbsp; | [*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|The_trigger
@@ -86,3 +86,5 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 <br>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+
+<a name="1"></a><sup>1</sup>The maps *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero are included with *DOOM Retro*. They can be played by entering `map E1M4B` or `map E1M8B` in the console when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.
