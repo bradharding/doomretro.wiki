@@ -8,7 +8,7 @@ CHEAT          | DESCRIPTION
 <code><b>idbeholdr</b></code>  | Toggles the radiation shielding suit power-up.
 <code><b>idbeholds</b></code>  | Toggles the berserk power-up.
 <code><b>idbeholdv</b></code>  | Toggles the invulnerability power-up.
-<code><b>idchoppers</b></code> | Gives the player a chainsaw and an invulnerability power-up.
+<code><b>idchoppers</b></code> | Gives the player a chainsaw and toggles the invulnerability power-up.
 <code><b>idclev</b><i>xy</i></code>   | Warps to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idclip</b></code>     | Toggles no clipping mode.<sup>[1](#1)</sup>
 <code><b>iddqd</b></code>      | Toggles degreelessness mode. If entered while the player is dead, they are resurrected.
