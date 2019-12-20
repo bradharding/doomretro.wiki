@@ -2,8 +2,8 @@ If you encounter any issues while using *DOOM Retro* and have been unable to fin
 
 - [x] [Raise an issue here on GitHub.](https://github.com/bradharding/doomretro/issues/new)
 - [x] [Direct message or mention <code>@doomretro</code> in a tweet on Twitter.](https://twitter.com/doomretro)
-- [x] [Comment the latest blog post on *www.doomretro.com*.](https://www.doomretro.com/)
-- [x] [Join *DOOM Retro’s* Discord server.](https://discord.gg/jAfAyWG)
+- [x] [Leave a comment on the latest blog post on *www.doomretro.com*.](https://www.doomretro.com/)
+- [x] [Leave a comment on *DOOM Retro’s* Discord server.](https://discord.gg/jAfAyWG)
 - [x] [Email *brad@doomretro.com*.](mailto:brad@doomretro.com)
 
 <br>
