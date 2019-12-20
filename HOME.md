@@ -40,18 +40,18 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the floor as they slide about.
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be changed.
-- [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with gamma correction level 0.90 set as the default).
+- [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
 - [x] There is partial support for *Hexen*-style [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
-- [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which will be autoloaded if found).
-- [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion (which will be autoloaded if found).
+- [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which will be automatically loaded if found).
+- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
+- [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion (which will be automatically loaded if found).
 - [x] There is also specific support for:
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
-- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering `map E1M4B` or `map E1M8B` in the console when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
