@@ -23,7 +23,7 @@
 10. [**Information for Mappers**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS)<br>
 10.1. [**DEHACKED Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)<br>
 10.2. [**MAPINFO Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#MAPINFO-LUMPS)<br>
-11. [**Support**](https://github.com/bradharding/doomretro/wiki/GETTING-SUPPORT)<br>
+11. [**Getting Support**](https://github.com/bradharding/doomretro/wiki/GETTING-SUPPORT)<br>
 12. [**❤️ Sponsor**](https://github.com/bradharding/doomretro/wiki/SPONSOR)<br>
 13. [**Credits**](https://github.com/bradharding/doomretro/wiki/CREDITS)<br>
 14. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
