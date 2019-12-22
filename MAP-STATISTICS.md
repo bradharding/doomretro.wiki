@@ -1,4 +1,4 @@
-Statistics about the current map can be displayed by entering the `mapstats` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
+Statistics about the current map can be displayed by entering the `mapstats` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These statistics are as follows:
 
 | STAT | VALUE |
 | :--- | :--- | 
