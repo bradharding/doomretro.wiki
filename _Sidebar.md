@@ -18,14 +18,15 @@
 6.1. [**Console Commands**](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS)<br>
 6.2. [**Console Variables**](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)<br>
 7. [**Player Stats**](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS)<br>
-8. [**Cheats**](https://github.com/bradharding/doomretro/wiki/CHEATS)<br>
-9. [**Recommended WADs**](https://github.com/bradharding/doomretro/wiki/RECOMMENDED-WADS)<br>
-10. [**Information for Mappers**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS)<br>
-10.1. [**DEHACKED Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)<br>
-10.2. [**MAPINFO Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#MAPINFO-LUMPS)<br>
-11. [**Getting Support**](https://github.com/bradharding/doomretro/wiki/GETTING-SUPPORT)<br>
-12. [**❤️ Sponsor**](https://github.com/bradharding/doomretro/wiki/SPONSOR)<br>
-13. [**Credits**](https://github.com/bradharding/doomretro/wiki/CREDITS)<br>
-14. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
+8. [**Map Stats**](https://github.com/bradharding/doomretro/wiki/MAP-STATS)<br>
+9. [**Cheats**](https://github.com/bradharding/doomretro/wiki/CHEATS)<br>
+10. [**Recommended WADs**](https://github.com/bradharding/doomretro/wiki/RECOMMENDED-WADS)<br>
+11. [**Information for Mappers**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS)<br>
+11.1. [**DEHACKED Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)<br>
+11.2. [**MAPINFO Lumps**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#MAPINFO-LUMPS)<br>
+12. [**Getting Support**](https://github.com/bradharding/doomretro/wiki/GETTING-SUPPORT)<br>
+13. [**❤️ Sponsor**](https://github.com/bradharding/doomretro/wiki/SPONSOR)<br>
+14. [**Credits**](https://github.com/bradharding/doomretro/wiki/CREDITS)<br>
+15. [**License**](https://github.com/bradharding/doomretro/wiki/LICENSE)
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/smalldivider.png?raw=true)
