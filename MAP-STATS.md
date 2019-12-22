@@ -3,11 +3,11 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | STAT | VALUE |
 | :--- | :--- | 
 | <b>Title</b> | <i>title</i> |
-| <b>Author</b> | <i>author</i> |
-| <b>PWAD</b> | <i>filename</i><b>.wad</b> |
+| [<b>Author</b> | <i>author</i>] |
+| [<b>PWAD</b> | <i>filename</i><b>.wad</b>] |
 | <b>IWAD</b> | <i>filename</i><b>.wad</b> |
 | <b>Compatibility</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Vanilla-compatible</b><br> or <b>Limit removing</b><br> or <b>BOOM</b>[<b> and MBF</b>]<b>-compatible</b> |
-| <b>Par time</b> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i> |
+| [<b>Par time</b> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i>] |
 | <b>Things</b> | <i>things</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Monsters</b> | <i>monsters</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Pickups</b> | <i>pickups</i> |
@@ -24,11 +24,11 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Secret</b> | <i>secret</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging</i> |
-| <b>Blockmap</b> | [<b>Rebuilt</b>] |
+| [<b>Blockmap</b> | <b>Rebuilt</b>] |
 | <b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
 | <b>Music lump</b> | <i>lump</i> |
-| <b>Music title</b> | <i>title</i> |
-| <b>Music composer</b> | <i>composer</i> |
+| [<b>Music title</b> | <i>title</i>] |
+| [<b>Music composer</b> | <i>composer</i>] |
 | <b>Music format</b><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<b>MUS converted to</b> ]<b>MIDI</b><br> or <b>Ogg Vorbis</b><br> or <b>MP3</b><br> or <b>WAV</b><br> or <b>FLAC</b><br> or <b>MOD</b> |
 
 <br>
