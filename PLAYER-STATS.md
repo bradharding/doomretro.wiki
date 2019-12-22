@@ -2,47 +2,47 @@ Statistics about the player, both for the current map and an accumulative total,
 
 | STAT | CURRENT MAP | TOTAL |
 | :--- | :--- | :--- | 
-| <b>Map explored</b> | 0% | - |
-| <b>Maps started</b> | - | 0 |
-| <b>Maps completed</b> | - | 0 |
-| <b>Games saved</b> | 0 | 0 |
+| <b>Map explored</b> | <i>percent</i><b>%</b> | - |
+| <b>Maps started</b> | - | <i>total</i> |
+| <b>Maps completed</b> | - | <i>total</i> |
+| <b>Games saved</b> | <i>current</i> | <i>total</i> |
 | <b>Favorite skill level</b> | - | <i>skill level</i> |
-| <b>Monsters killed</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arachnotrons</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arch-viles</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Barons of hell</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Cacodemons</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Cyberdemons</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Demons</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Heavy weapon dudes</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Hell knights</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Imps</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Lost souls</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Mancubi</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Pain elementals</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Revenants</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Shotgun guys</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Spectres</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Spider masterminds</b> | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Zombiemen</b> | 0 of 0 (0%) | 0 |
-| <b>Barrels exploded | 0 of 0 (0%) | 0 |
-| <b>Items picked up | 0 of 0 (0%) | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Ammo</b> | 0 bullets | 0 bullets |
-| | 0 cells | 0 cells |
-| | 0 rockets | 0 rockets |
-| | 0 shells | 0 shells |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Armor</b> | 0% | 0% |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Health</b> | 0% | 0% |
-| <b>Secrets revealed | 0 of 0 (0%) | 0 |
-| <b>Time played</b> | 00:00:00 | 00:00:00 |
-| <b>Damage inflicted</b> | 0% | 0% |
-| <b>Damage received</b> | 0% | 0% |
-| <b>Deaths</b> | 0 | 0 |
-| <b>Cheated</b> | 0 | 0 |
-| <b>Shots fired</b> | 0 | 0 |
-| <b>Shots hit</b> | 0 | 0 |
-| <b>Weapon accuracy</b> | 0% | 0% |
-| <b>Distance traveled</b> | 0 feet | 0 feet |
+| <b>Monsters killed</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arachnotrons</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arch-viles</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Barons of hell</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Cacodemons</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Cyberdemons</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Demons</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Heavy weapon dudes</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Hell knights</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Imps</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Lost souls</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Mancubi</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Pain elementals</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Revenants</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Shotgun guys</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Spectres</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Spider masterminds</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Zombiemen</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| <b>Barrels exploded | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| <b>Items picked up | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Ammo</b> | <i>current</i> <b>bullets</b> | <i>total</i> <b>bullets</b> |
+| | <i>current</i> <b>cells</b> | <i>total</i> <b>cells</b> |
+| | <i>current</i> <b>rockets</b> | <i>total</i> <b>rockets</b> |
+| | <i>current</i> <b>shells</b> | <i>total</i> <b>shells</b> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Armor</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Health</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
+| <b>Secrets revealed | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
+| <b>Time played</b> | <i>hh</i><b>:</b><i>mm</i><b>:</b><i>ss</i> | <i>hh</i><b>:</b><i>mm</i><b>:</b><i>ss</i> |
+| <b>Damage inflicted</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
+| <b>Damage received</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
+| <b>Deaths</b> | <i>current</i> | <i>total</i> |
+| <b>Cheated</b> | <i>current</i> | <i>total</i> |
+| <b>Shots fired</b> | <i>current</i> | <i>total</i> |
+| <b>Shots hit</b> | <i>current</i> | <i>total</i> |
+| <b>Weapon accuracy</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
+| <b>Distance traveled</b> | <i>current</i> <b>feet</b>/<b>miles</b> | <i>total</i> <b>feet</b>/<b>miles</b> |
 
 <br>
 <br>
