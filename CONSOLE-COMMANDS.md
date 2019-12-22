@@ -22,7 +22,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>18.</b> | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 <b>19.</b> | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;<b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
 <b>20.</b> | <code><b>maplist</b></code> | Lists all maps in the currently loaded WADs.
-<b>21.</b> | <code><b>mapstats</b></code> | Shows statistics about the current map.
+<b>21.</b> | <code><b>mapstats</b></code> | Shows [statistics about the current map](https://github.com/bradharding/doomretro/wiki/MAP-STATS).
 <b>22.</b> | <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the <i>[monster](#MONSTER)</i> nearest to the player.
 <b>23.</b> | <code><b>newgame</b></code> | Starts a new game.
 <b>24.</b> | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
