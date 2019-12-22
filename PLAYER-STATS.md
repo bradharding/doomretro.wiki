@@ -34,7 +34,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Armor</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Health</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
 | <b>Secrets revealed | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
-| <b>Time played</b> | <i>hh</i><b>:</b><i>mm</i><b>:</b><i>ss</i> | <i>hh</i><b>:</b><i>mm</i><b>:</b><i>ss</i> |
+| <b>Time played</b> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i> |
 | <b>Damage inflicted</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
 | <b>Damage received</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
 | <b>Deaths</b> | <i>current</i> | <i>total</i> |
