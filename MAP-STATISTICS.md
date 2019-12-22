@@ -21,9 +21,9 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | <b>Nodes</b> | <i>nodes</i> |
 | <b>Node format</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Regular nodes</b><br> or <b><i>DeePBSP v4</i> extended nodes</b><br> or <b><i>ZDoom</i> uncompressed, extended nodes</b> |
 | <b>Sectors</b> | <i>sectors</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Secret</b> | <i>secret</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Secret</b> | <i>secret sectors</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid sectors</i> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging sectors</i> |
 | [<b>Blockmap</b>] | [<b>Rebuilt</b>] |
 | <b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
 | <b>Music lump</b> | <i>lump</i> |
