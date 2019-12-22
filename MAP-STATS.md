@@ -6,7 +6,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | <b>Author</b> | <i>author</i> |
 | <b>PWAD</b> | <i>filename</i><b>.wad</b> |
 | <b>IWAD</b> | <i>filename</i><b>.wad</b> |
-| <b>Compatibility</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Vanilla-compatible</b><br> or <b>limit removing</b><br> or <b>BOOM</b>[<b> and MBF</b>]<b>-compatible</b> |
+| <b>Compatibility</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Vanilla-compatible</b><br> or <b>Limit removing</b><br> or <b>BOOM</b>[<b> and MBF</b>]<b>-compatible</b> |
 | <b>Par time</b> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i> |
 | <b>Things</b> | <i>things</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Monsters</b> | <i>monsters</i> |
