@@ -4,8 +4,9 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | :--- | :--- | 
 | <b>Title</b> | <i>title</i> |
 | <b>Author</b> | <i>author</i> |
-| <b>IWAD</b>/<b>PWAD</b> | <i>filename</i> |
-| <b>Compatibility</b> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Vanilla-compatible</b><br> or <b>limit removing</b><br> or <b>BOOM</b>[<b> and MBF</b>]<b>-compatible</b> |
+| <b>PWAD</b> | <i>filename</i><b>.wad</b> |
+| <b>IWAD</b> | <i>filename</i><b>.wad</b> |
+| <b>Compatibility</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Vanilla-compatible</b><br> or <b>limit removing</b><br> or <b>BOOM</b>[<b> and MBF</b>]<b>-compatible</b> |
 | <b>Par time</b> | <i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i> |
 | <b>Things</b> | <i>things</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Monsters</b> | <i>monsters</i> |
@@ -18,7 +19,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | <b>Segments</b> | <i>segments</i> |
 | <b>Subsectors</b> | <i>subsectors</i> |
 | <b>Nodes</b> | <i>nodes</i> |
-| <b>Node format</b> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Regular nodes</b><br> or <b><i>DeePBSP v4</i> extended nodes</b><br> or <b><i>ZDoom</i> uncompressed, extended nodes</b> |
+| <b>Node format</b><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b>Regular nodes</b><br> or <b><i>DeePBSP v4</i> extended nodes</b><br> or <b><i>ZDoom</i> uncompressed, extended nodes</b> |
 | <b>Sectors</b> | <i>sectors</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Secret</b> | <i>secret</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid</i> |
@@ -28,7 +29,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | <b>Music lump</b> | <i>lump</i> |
 | <b>Music title</b> | <i>title</i> |
 | <b>Music composer</b> | <i>composer</i> |
-| <b>Music format</b> | &nbsp;&nbsp;&nbsp;&nbsp;[<b>Mus converted to</b> ]<b>MIDI</b><br> or <b>Ogg Vorbis</b><br> or <b>MP3</b><br> or <b>WAV</b><br> or <b>FLAC</b><br> or <b>MOD</b> |
+| <b>Music format</b><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<b>Mus converted to</b> ]<b>MIDI</b><br> or <b>Ogg Vorbis</b><br> or <b>MP3</b><br> or <b>WAV</b><br> or <b>FLAC</b><br> or <b>MOD</b> |
 
 <br>
 <br>
