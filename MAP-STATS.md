@@ -29,7 +29,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | <b>Music lump</b> | <i>lump</i> |
 | <b>Music title</b> | <i>title</i> |
 | <b>Music composer</b> | <i>composer</i> |
-| <b>Music format</b><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<b>Mus converted to</b> ]<b>MIDI</b><br> or <b>Ogg Vorbis</b><br> or <b>MP3</b><br> or <b>WAV</b><br> or <b>FLAC</b><br> or <b>MOD</b> |
+| <b>Music format</b><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<b>MUS converted to</b> ]<b>MIDI</b><br> or <b>Ogg Vorbis</b><br> or <b>MP3</b><br> or <b>WAV</b><br> or <b>FLAC</b><br> or <b>MOD</b> |
 
 <br>
 <br>
