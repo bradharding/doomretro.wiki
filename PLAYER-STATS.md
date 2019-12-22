@@ -42,7 +42,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | <b>Shots fired</b> | <i>current</i> | <i>total</i> |
 | <b>Shots hit</b> | <i>current</i> | <i>total</i> |
 | <b>Weapon accuracy</b> | <i>current</i><b>%</b> | <i>total</i><b>%</b> |
-| <b>Distance traveled</b> | <i>current</i> <b>feet</b>/<b>miles</b> | <i>total</i> <b>feet</b>/<b>miles</b> |
+| <b>Distance traveled</b> | <i>current</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> | <i>total</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
 
 <br>
 <br>
@@ -50,3 +50,5 @@ Statistics about the player, both for the current map and an accumulative total,
 <br>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+
+<a name="1"></a><sup>1</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the `units` [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to `metric`.
