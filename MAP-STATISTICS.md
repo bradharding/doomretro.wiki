@@ -2,6 +2,9 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 
 | STAT | VALUE |
 | :--- | :--- | 
+| [<b>Episode</b>] | [<b>Knee-Deep In The Dead</b>, <b>The Shores Of Hell</b>, <b>Inferno</b>, <b>Thy Flesh Consumed</b> or <b>SIGIL</b>] |
+| [<b>Expansion</b>] | [<b>Hell On Earth</b> or <b>No Rest For The Living</b>] |
+| [<b>Map</b>] | [<i>map</i> <b>of</b> <i>total</i>] |
 | [<b>Title</b>] | [<i>title</i>] |
 | [<b>Author</b>] | [<i>author</i>] |
 | [<b>PWAD</b>] | [<i>filename</i><b>.wad</b>] |
