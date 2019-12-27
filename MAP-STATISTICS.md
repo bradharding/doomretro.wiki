@@ -2,15 +2,15 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 
 | STAT | VALUE |
 | :--- | :--- | 
-| [<b>Episode</b>]<br>&nbsp; | [<b>Knee-Deep In The Dead</b>, <b>The Shores Of Hell</b>, <b>Inferno</b>,<br><b>Thy Flesh Consumed</b> or <b>SIGIL</b> <b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b>] |
-| [<b>Expansion</b>] | [<b>Hell On Earth</b> or <b>No Rest For The Living</b> <b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b>] |
+| [<b>Episode</b>]<br>&nbsp; | [<b><i>Knee-Deep In The Dead</i></b>, <b><i>The Shores Of Hell</i></b>, <b><i>Inferno</i></b>,<br><b><i>Thy Flesh Consumed</i></b> or <b><i>SIGIL</i></b> <b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b>] |
+| [<b>Expansion</b>] | [<b><i>Hell On Earth</i></b> or <b><i>No Rest For The Living</i></b> <b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b>] |
 | [<b>Map</b>] | [<i>map</i> <b>of</b> <i>total</i>] |
 | [<b>Title</b>] | [<i>title</i>] |
 | [<b>Author</b>] | [<i>author</i>] |
 | [<b>PWAD</b>] | [<i>filename</i><b>.wad</b>] |
 | <b>IWAD</b> | <i>filename</i><b>.wad</b> |
-| <b>Compatibility</b> | <b>Vanilla</b>, <b>Limit removing</b>, <b>BOOM</b> or <b>MBF</b> |
-| [<b>Par time</b>] | [<i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i>] |
+| <b>Compatibility</b> | <b>Vanilla</b>, <b>Limit removing</b>, <b><i>BOOM</i></b> or <b><i>MBF</i></b> |
+| [<b>Par time</b>] | [<i>minutes</i><b>:</b><i>seconds</i>] |
 | <b>Things</b> | <i>things</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Monsters</b> | <i>monsters</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Pickups</b> | <i>pickups</i> |
