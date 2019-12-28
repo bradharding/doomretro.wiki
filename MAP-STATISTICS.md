@@ -1,6 +1,6 @@
 Statistics about the current map can be displayed by entering the `mapstats` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These statistics are as follows:
 
-| STAT | VALUE |
+| STATISTIC | VALUE |
 | :--- | :--- | 
 | [<b>Episode</b>]<br>&nbsp; | [<b><i>Knee-Deep In The Dead</i></b>, <b><i>The Shores Of Hell</i></b>, <b><i>Inferno</i></b>,<br><b><i>Thy Flesh Consumed</i></b> or <b><i>SIGIL</i></b> <b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b>] |
 | [<b>Expansion</b>] | [<b><i>Hell On Earth</i></b> or <b><i>No Rest For The Living</i></b> <b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b>] |
