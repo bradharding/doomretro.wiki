@@ -17,8 +17,8 @@
 6. [**The Console**](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE)<br>
 6.1. [**Console Commands**](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS)<br>
 6.2. [**Console Variables**](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)<br>
-7. [**Player Statistics**](https://github.com/bradharding/doomretro/wiki/PLAYER-STATISTICS)<br>
-8. [**Map Statistics**](https://github.com/bradharding/doomretro/wiki/MAP-STATISTICS)<br>
+7. [**Player Stats**](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS)<br>
+8. [**Map Stats**](https://github.com/bradharding/doomretro/wiki/MAP-STATS)<br>
 9. [**Cheats**](https://github.com/bradharding/doomretro/wiki/CHEATS)<br>
 10. [**Recommended WADs**](https://github.com/bradharding/doomretro/wiki/RECOMMENDED-WADS)<br>
 11. [**Information for Mappers**](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS)<br>
