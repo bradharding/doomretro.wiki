@@ -6,7 +6,7 @@ Statistics about the player, both for the current map and an accumulative total,
 | <b>Maps started</b> | - | <i>total</i> |
 | <b>Maps completed</b> | - | <i>total</i> |
 | <b>Games saved</b> | <i>current</i> | <i>total</i> |
-| <b>Favorite skill level</b><br><br><br><br><br> | -<br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;<b><i>I’m too young to die</i></b><br> or <b><i>Hey, not too rough</i></b><br> or <b><i>Hurt me plenty</i></b><br> or <b><i>Ultra-violence</i></b><br> or <b><i>Nightmare!</i></b> |
+| <b>Favorite skill level</b><br><br><br><br><br> | -<br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><i>I’m too young to die</i></b><br> or <b><i>Hey, not too rough</i></b><br> or <b><i>Hurt me plenty</i></b><br> or <b><i>Ultra-violence</i></b><br> or <b><i>Nightmare!</i></b> |
 | <b>Monsters killed</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arachnotrons</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Arch-viles</b> | <i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b> | <i>total</i> |
