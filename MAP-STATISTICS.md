@@ -4,7 +4,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | :--- | :--- | 
 | [<b>Episode</b>]<br>&nbsp; | [<b><i>Knee-Deep In The Dead</i></b>, <b><i>The Shores Of Hell</i></b>, <b><i>Inferno</i></b>,<br><b><i>Thy Flesh Consumed</i></b> or <b><i>SIGIL</i></b> <b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b>] |
 | [<b>Expansion</b>] | [<b><i>Hell On Earth</i></b> or <b><i>No Rest For The Living</i></b> <b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b>] |
-| [<b>Map</b>] | [<i>map</i> <b>of</b> <i>total</i>] |
+| [<b>Map</b>] | [<i>map</i> <b>of</b> <i>total</i>[ <b>(secret)</b>]] |
 | [<b>Title</b>] | [<i>title</i>] |
 | [<b>Author</b>] | [<i>author</i>] |
 | [<b>PWAD</b>] | [<i>filename</i><b>.wad</b>] |
