@@ -29,7 +29,7 @@ Statistics about the current map can be displayed by entering the `mapstats` [CC
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging sectors</i> |
 | [<b>Blockmap</b>] | [<b>Rebuilt</b>] |
 | <b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
-| <b>Music lump</b> | [<b>Modified</b> ]<i>lump</i> |
+| <b>Music lump</b> | <i>lump</i>[ <b>(modified)</b>] |
 | [<b>Music title</b>] | [<i>title</i>] |
 | [<b>Music composer</b>] | [<i>composer</i>] |
 | <b>Music format</b> | <b>MUS</b>, <b>MIDI</b>, <b>Ogg Vorbis</b>, <b>MP3</b>, <b>WAV</b>, <b>FLAC</b> or <b>MOD</b> |
