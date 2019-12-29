@@ -11,17 +11,17 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the maps requi
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/wadlauncher.png?raw=true)
 
-The best and simplest way to start a game in *DOOM Retro* is to double-click on the `doomretro.exe` icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
+The best and simplest way to start a game in *DOOM Retro* is to double-click on the <code><b>doomretro.exe</b></code> icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
 
 IWAD                    |GAME
 :--- | :---
-`doom1.wad`             |*DOOM (Shareware)*
-`doom.wad`              |*DOOM* or *The Ultimate DOOM*
-`doom2.wad`             |*DOOM II: Hell On Earth*
-`plutonia.wad`          |*Final DOOM: The Plutonia Experiment*
-`tnt.wad`               |*Final DOOM: TNT – Evilution*
+<code><b>doom1.wad</b></code>             |*DOOM (Shareware)*
+<code><b>doom.wad</b></code>              |*DOOM* or *The Ultimate DOOM*
+<code><b>doom2.wad</b></code>             |*DOOM II: Hell On Earth*
+<code><b>plutonia.wad</b></code>          |*Final DOOM: The Plutonia Experiment*
+<code><b>tnt.wad</b></code>               |*Final DOOM: TNT – Evilution*
 
-*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by members of the *DOOM* community over the past 26 years. All PWADs need one of the above IWADs in order to work.<sup>[1](#1)</sup> To open a PWAD, click on it, and then <kbd>CTRL</kbd>-click on the IWAD from the list above that it was designed for. With the two WAD files selected, click the “Open” button.
+*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — made by members of the *DOOM* community over the past 26 years. <a name="shareware"></a>All PWADs need one of the above IWADs in order to work.<sup>[1](#1)</sup> To open a PWAD, click on it, and then <kbd>CTRL</kbd>-click on the IWAD from the list above that it was designed for. With the two WAD files selected, click the “Open” button.
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
@@ -34,11 +34,11 @@ The next time *DOOM Retro* is run, the folder that you last navigated to will op
 <a name="USING-THE-COMMAND-LINE"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-command-line.png?raw=true)
 
-Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the `doomretro.exe` icon and then click “Create shortcut”. A new file called `doomretro.exe – Shortcut.lnk` will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the `–iwad` [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD that you own. To do this, right-click on the <code><b>doomretro.exe</b></code> icon and then click “Create shortcut”. A new file called <code><b>doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
 ```
 doomretro.exe -iwad C:\DOOM\doom.wad
 ```
-To load a PWAD as well, use the `–file` command-line parameter, like in the following example:
+To load a PWAD as well, use the <code><b>–file</b></code> command-line parameter, like in the following example:
 ```
 doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\wads\brigandine.wad
 ```
@@ -51,4 +51,4 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>PWADs may not be used with *DOOM Shareware*.
+<a name="1"></a><sup>[1](#shareware)</sup>PWADs may not be loaded with the *DOOM Shareware* IWAD.
