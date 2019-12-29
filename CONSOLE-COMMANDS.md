@@ -3,7 +3,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 &nbsp; |  CCMD    | DESCRIPTION
 :--- | :--- | :---
 <b>1.</b> | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
-<b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
+<a name="bind"></a><b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
 <b>3.</b> | <code><b>bindlist</b></code> | Lists all bound controls.
 <b>4.</b> | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <b>5.</b> | <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
@@ -26,7 +26,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>22.</b> | <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the <i>[monster](#MONSTER)</i> nearest to the player.
 <b>23.</b> | <code><b>newgame</b></code> | Starts a new game.
 <b>24.</b> | <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
-<b>25.</b> | <code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
+<a name="nomonsters"></a><b>25.</b> | <code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
 <b>26.</b> | <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not seeing the player as a target.
 <b>27.</b> | <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with 100% health, no armor, and only a pistol and 50 bullets.<sup>[2](#2)</sup>
 <b>28.</b> | <code><b>play</b>&nbsp;<i>[soundeffect](#SOUNDEFFECTS)</i>&#124;<i>[music](#MUSIC)</i></code> | Plays a <i>[sound effect](#SOUNDEFFECTS)</i> or <i>[music](#MUSIC)</i> lump.
@@ -47,7 +47,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>43.</b> | <code><b>thinglist</b></code> | Lists all things in the current map.
 <b>44.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a timer on each map.
 <b>45.</b> | <code><b>unbind</b> <i>[control](#CONTROL)</i>&#124;<b>+</b><i>[action](#ACTION)</i></code> | Unbinds the <i>[action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
-<b>46.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
+<a name="vanilla"></a><b>46.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
 <br>
 
@@ -91,6 +91,6 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<a name="1"></a><sup>1</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).<br>
-<a name="2"></a><sup>2</sup>Using this CCMD won’t be effective until the player warps to the next map.<br>
-<a name="3"></a><sup>3</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to `doomretro.cfg` while vanilla mode is enabled.
+<a name="1"></a><sup>[1](#bind)</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).<br>
+<a name="2"></a><sup>[2](#nomonsters)</sup>Using this CCMD won’t be effective until the player warps to the next map.<br>
+<a name="3"></a><sup>[3](#vanilla)</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) aren’t saved to <code><b>doomretro.cfg</b></code> while vanilla mode is on.
