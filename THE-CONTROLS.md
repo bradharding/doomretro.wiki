@@ -36,12 +36,12 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between fullscreen and a window.
 <kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
-<kbd>1</kbd>                                         | Equips the fists/chainsaw.<sup>[1](#1)</sup>
+<kbd>1</kbd>                                         | Equips the <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Equips the pistol.
-<kbd>3</kbd>                                         | Equips the shotgun/super shotgun.<sup>[2](#2)</sup>
+<kbd>3</kbd>                                         | Equips the <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
 <kbd>4</kbd>                                         | Equips the chaingun.
 <kbd>5</kbd>                                         | Equips the rocket launcher.
-<kbd>6</kbd>                                         | Equips the plasma rifle.<sup>[3](#3)</sup>
+<kbd>6</kbd>                                         | Equips the <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
 <kbd>7</kbd>                                         | Equips the BFG-9000.<sup>[3](#3)</sup>
 <kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
 <kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
@@ -84,6 +84,6 @@ The mouse may be used to look up and down by enabling the <code><b>mouselook</b>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>The chainsaw replaces the fists once it is picked up. Only once the player has also picked up the<br>&nbsp;&nbsp;berserk power-up are they able to switch between their fists and the chainsaw until the end of the<br>&nbsp;&nbsp;map.<br>
-<a name="2"></a><sup>2</sup>The super shotgun is only available in *DOOM II*.<br>
-<a name="3"></a><sup>3</sup>The plasma rifle and BFG-9000 are not available in *DOOM Shareware*.
+<a name="1"></a><sup>[1](#fists)</sup>The chainsaw replaces the fists once it is picked up. Only once the player has also picked up the<br>&nbsp;&nbsp;berserk power-up are they able to switch between their fists and the chainsaw until the end of the<br>&nbsp;&nbsp;map.<br>
+<a name="2"></a><sup>[2](#shotgun)</sup>The super shotgun is only available in *DOOM II*.<br>
+<a name="3"></a><sup>[3](#plasmarifle)</sup>The plasma rifle and BFG-9000 are not available in *DOOM Shareware*.
