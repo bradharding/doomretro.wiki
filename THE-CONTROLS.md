@@ -1,6 +1,6 @@
 <br>
 
-You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many controls can be reconfigured by using the `bind` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+You can play *DOOM Retro* using the keyboard and/or mouse, or a gamepad. Many controls can be reconfigured by using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 <br>
 <br>
@@ -64,7 +64,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 
 Moving the mouse left and right will turn the player, and while also holding down the <kbd>ALT</kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
-The mouse may be used to look up and down by enabling the <code>mouselook</code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The mouse may be used to look up and down by enabling the <code><b>mouselook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 <br>
 <br>
