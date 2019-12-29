@@ -1,4 +1,4 @@
-Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name and its new value, separated by a space, and then press <kbd>ENTER</kbd>. The values of CVARs are saved in `doomretro.cfg`.
+Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name and its new value, separated by a space, and then press <kbd>ENTER</kbd>. The values of CVARs are saved in <code><b>doomretro.cfg</b></code>.
 
 &nbsp; | CVAR | DEFAULT | DESCRIPTION
 :--- | :--- | :--- | :--- | 
@@ -151,4 +151,4 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <a name="2"></a><sup>2</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
 <a name="3"></a><sup>3</sup>This CVAR is read-only.<br>
 <a name="4"></a><sup>4</sup>Changing this CVAR won’t be effective until the player warps to the next map.<br>
-<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code>doomretro.cfg</code>.
+<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code><b>doomretro.cfg</b></code>.
