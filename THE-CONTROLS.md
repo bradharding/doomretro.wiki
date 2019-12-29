@@ -49,7 +49,7 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>&rarr;</kbd>                                    | Turns right.
 <kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Runs.
 <kbd>CAPSLOCK</kbd>                                  | Toggles always run mode.
-<kbd>ALT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes.
+<kbd>ALT</kbd> + <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes left/right.
 <kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
 <kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires the currently equipped weapon.
