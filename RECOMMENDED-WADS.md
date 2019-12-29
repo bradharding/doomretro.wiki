@@ -50,7 +50,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz et al.
 **N** | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
-**P** | [*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
+**P** | <a name="phobosmissioncontrol"></a>[*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
 **R** | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 &nbsp; | [*REKKR*](http://manbitesshark.com/)|Revae et al.
 &nbsp; | [*Remnant*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/remnant)|Aurelius
@@ -87,4 +87,4 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>The maps *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero are included<br>&nbsp;&nbsp;with *DOOM Retro*. They can be played by entering `map E1M4B` or `map E1M8B` in the console when a<br>&nbsp;&nbsp;*DOOM* or *The Ultimate DOOM* IWAD is loaded.
+<a name="1"></a><sup>[1](#phobosmissioncontrol)</sup>The maps *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero are included<br>&nbsp;&nbsp;with *DOOM Retro*. They can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the console when a<br>&nbsp;&nbsp;*DOOM* or *The Ultimate DOOM* IWAD is loaded.
