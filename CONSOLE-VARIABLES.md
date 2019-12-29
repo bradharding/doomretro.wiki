@@ -11,7 +11,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>7.</b> | <code><b>am_crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>8.</b> | <code><b>am_external</b></code> | <code><b>on</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) on an external display.
 <b>9.</b> | <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating a change in floor height (<code><b>0</b></code> to <code><b>255</b></code>).
-<b>10.</b> | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[1](#1)</sup>
+<a name="am_followmode"></a><b>10.</b> | <code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[1](#1)</sup>
 <b>11.</b> | <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
 <b>12.</b> | <code><b>am_gridcolor</b></code> | <code><b>111</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>13.</b> | <code><b>am_gridsize</b></code> | <code><b>128×128</b></code> | The size of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><i>width</i><b>×</b><i>height</i></code>).
@@ -28,7 +28,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>24.</b> | <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <b>25.</b> | <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <b>26.</b> | <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
-<b>27.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
+<a name="autoload"></a><b>27.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
 <b>28.</b> | <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
 <b>29.</b> | <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down flights of stairs.
 <b>30.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using a door or switch when the player is nearby.
@@ -41,7 +41,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>37.</b> | <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <b>38.</b> | <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <b>39.</b> | <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
-<b>40.</b> | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
+<a name="gametime"></a><b>40.</b> | <code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <b>41.</b> | <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
 <b>42.</b> | <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <b>43.</b> | <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -83,7 +83,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>79.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <b>80.</b> | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <b>81.</b> | <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of <i>BOOM</i>-compatible translucent wall textures.
-<b>82.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing of mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
+<a name="r_fixmaperrors"></a><b>82.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing of mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
 <b>83.</b> | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing of sprite offsets.
 <b>84.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <b>85.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s horizontal field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
@@ -130,7 +130,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>126.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
 <b>127.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <b>128.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<b>129.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
+<a name="vid_showfps"></a><b>129.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
 <b>130.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate.
 <b>131.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <b>132.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
@@ -147,8 +147,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>This CVAR is reset at the start of each map.<br>
-<a name="2"></a><sup>2</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
-<a name="3"></a><sup>3</sup>This CVAR is read-only.<br>
-<a name="4"></a><sup>4</sup>Changing this CVAR won’t be effective until the player warps to the next map.<br>
-<a name="5"></a><sup>5</sup>This CVAR isn’t saved in <code><b>doomretro.cfg</b></code>.
+<a name="1"></a><sup>[1](#am_followmode)</sup>This CVAR is reset to its default value at the start of each map.<br>
+<a name="2"></a><sup>[2](#autoload)</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
+<a name="3"></a><sup>[3](#gametime)</sup>This CVAR is read-only.<br>
+<a name="4"></a><sup>[4](#r_fixmaperrors)</sup>Changing this CVAR won’t be effective until the player warps to the next map.<br>
+<a name="5"></a><sup>[5](#vid_showfps)</sup>This CVAR isn’t saved in <code><b>doomretro.cfg</b></code>.
