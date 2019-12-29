@@ -30,8 +30,8 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>F7</kbd>                                        | Ends a game.
 <kbd>F8</kbd>                                        | Toggles player messages on/off.
 <kbd>F9</kbd>                                        | Quickloads a game.
-<kbd>F10</kbd> and <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quits *DOOM Retro*.
-<kbd>F11</kbd> and <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
+<kbd>F10</kbd> or <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quits *DOOM Retro*.
+<kbd>F11</kbd> or <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between fullscreen and a window.
@@ -43,17 +43,16 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>5</kbd>                                         | Equips the rocket launcher.
 <kbd>6</kbd>                                         | Equips the <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
 <kbd>7</kbd>                                         | Equips the BFG-9000.<sup>[3](#3)</sup>
-<kbd>&uarr;</kbd> and <kbd>W</kbd>                   | Moves forward.
-<kbd>&darr;</kbd> and <kbd>D</kbd>                   | Moves back.
+<kbd>&uarr;</kbd> or <kbd>W</kbd>                   | Moves forward.
+<kbd>&darr;</kbd> or <kbd>D</kbd>                   | Moves back.
 <kbd>&larr;</kbd>                                    | Turns left.
 <kbd>&rarr;</kbd>                                    | Turns right.
 <kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Runs.
 <kbd>CAPSLOCK</kbd>                                  | Toggles always run mode.
-<kbd>ALT</kbd> + <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Strafes left/right.
-<kbd>A</kbd> and <kbd>,</kbd>                        | Strafes left.
-<kbd>D</kbd> and <kbd>.</kbd>                        | Strafes right.
+<kbd>ALT</kbd> + <kbd>&larr;</kbd>, <kbd>A</kbd> or <kbd>,</kbd> | Strafes left.
+<kbd>ALT</kbd> + <kbd>&rarr;</kbd>, <kbd>D</kbd> or <kbd>.</kbd> | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires the currently equipped weapon.
-<kbd>SPACE</kbd> and <kbd>E</kbd>                    | Uses a switch or door.
+<kbd>SPACE</kbd> or <kbd>E</kbd>                    | Uses a switch or door.
 
 <br>
 <br>
