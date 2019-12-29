@@ -8,7 +8,7 @@ Stats about the current map can be displayed by entering the `mapstats` [CCMD](h
 | [<b>Title</b>] | [<i>title</i>] |
 | [<b>Author</b>] | [<i>author</i>] |
 | [<b>PWAD</b>] | [<i>filename</i><b>.wad</b>] |
-| <b>IWAD</b> | <i>filename</i><b>.wad</b> |
+| <b>IWAD</b> | <i>filename</i><b>.wad</b>[ <b><i>(BFG Edition)</i></b>] |
 | <b>Compatibility</b> | <b>Vanilla</b>, <b>Limit removing</b>, <b><i>BOOM</i></b> or <b><i>MBF</i></b> |
 | [<b>Par time</b>] | [<i>minutes</i><b>:</b><i>seconds</i>] |
 | <b>Things</b> | <i>things</i> |
