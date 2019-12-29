@@ -51,4 +51,4 @@ Stats about the player, both for the current map and an accumulative total, can 
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the `units` [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to `metric`.
+<a name="1"></a><sup>1</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
