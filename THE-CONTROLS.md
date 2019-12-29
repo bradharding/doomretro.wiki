@@ -22,9 +22,9 @@ CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 <kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
 <kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <kbd>F1</kbd>                                        | Opens the help screen.
-<kbd>F2</kbd>                                        | Opens the `Save Game` menu.
-<kbd>F3</kbd>                                        | Opens the `Load Game` menu.
-<kbd>F4</kbd>                                        | Opens the `Sound Volume` menu.
+<kbd>F2</kbd>                                        | Opens the <code><b>Save Game</b></code> menu.
+<kbd>F3</kbd>                                        | Opens the <code><b>Load Game</b></code> menu.
+<kbd>F4</kbd>                                        | Opens the <code><b>Sound Volume</b></code> menu.
 <kbd>F5</kbd>                                        | Toggles low/high graphic detail.
 <kbd>F6</kbd>                                        | Quicksaves a game.
 <kbd>F7</kbd>                                        | Ends a game.
