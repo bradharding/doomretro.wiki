@@ -12,9 +12,9 @@ CONTROL                                              | ACTION
 <kbd>R</kbd>                                         | Toggles rotate mode.
 <kbd>G</kbd>                                         | Toggles the grid.
 <kbd>M</kbd>                                         | Marks a spot.
-<kbd>C</kbd>                                         | Clears mark(s).<sup>[1](#1)</sup>
+<kbd>C</kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
 <kbd>0</kbd>                                         | Toggles full zoom.
-<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Pans around the map.<sup>[2](#2)</sup>
+<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
 <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
 
 <br>
@@ -46,5 +46,5 @@ The path the player takes around a map may be displayed by enabling the <code><b
  
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>Press <kbd>C</kbd> to clear the last mark. Hold <kbd>C</kbd> to clear them all.<br>
-<a name="2"></a><sup>2</sup>The player may only pan around the automap while follow mode is off.<br>
+<a name="1"></a><sup>[1](#clearsmarks)</sup>Press <kbd>C</kbd> to clear the last mark. Hold <kbd>C</kbd> to clear them all.<br>
+<a name="2"></a><sup>[2](#pans)</sup>The player may only pan around the automap while follow mode is off.
