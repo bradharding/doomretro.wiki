@@ -37,7 +37,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Objects are partially submerged and bob up and down when in liquid, and the player’s view is lowered.
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
-- [x] Corpses react to splash damage from rockets and barrel explosions, and smear blood on the floor as they slide about.
+- [x] Corpses react to splash damage from nearby rockets and barrel explosions, and smear blood on the floor as they slide about.
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
