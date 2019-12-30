@@ -45,7 +45,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>41.</b> | <code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEM)</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEM)</i> from the player.
 <b>42.</b> | <code><b>teleport</b> <i>x</i> <i>y</i></code> | Teleports the player to (<i>x</i>,<i>y</i>) in the current map.
 <b>43.</b> | <code><b>thinglist</b></code> | Lists all things in the current map.
-<b>44.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a timer on each map.
+<b>44.</b> | <code><b>timer</b> <i>minutes</i></code> | Sets a timer for each map.
 <b>45.</b> | <code><b>unbind</b> <i>[control](#CONTROL)</i>&#124;<b>+</b><i>[action](#ACTION)</i></code> | Unbinds the <i>[action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
 <a name="vanilla"></a><b>46.</b> | <code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
