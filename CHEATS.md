@@ -10,20 +10,20 @@ CHEAT          | DESCRIPTION
 <code><b>idbeholdv</b></code>  | Toggles the invulnerability power-up.
 <code><b>idchoppers</b></code> | Gives the player a chainsaw and toggles the invulnerability power-up.
 <code><b>idclev</b><i>xy</i></code>   | Warps to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
-<code><b>idclip</b></code>     | Toggles no clipping mode.<sup>[1](#1)</sup>
+<a name="idclip"></a><code><b>idclip</b></code>     | Toggles no clipping mode.<sup>[1](#1)</sup>
 <code><b>iddqd</b></code>      | Toggles degreelessness mode. If entered while the player is dead, they are resurrected.
-<code><b>iddt</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with things, and the default [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[2](#2)</sup>
+<a name="iddt"></a><code><b>iddt</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with things, and the default [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[2](#2)</sup>
 <code><b>idfa</b></code>       | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor and a berserk power-up.
 <code><b>idkfa</b></code>      | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor, a berserk power-up and all the keys needed in the current map.
 <code><b>idmus</b><i>xy</i></code>    | Changes the music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>idmypos</b></code>    | Toggles the display of the player’s position in the map.
-<code><b>idspispopd</b></code> | Toggles no clipping mode.<sup>[3](#3)</sup>
+<a name="idspispopd"></a><code><b>idspispopd</b></code> | Toggles no clipping mode.<sup>[3](#3)</sup>
 
 <br>
 <br>
 
 ![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
 
-<a name="1"></a><sup>1</sup>This cheat can only be entered while playing <i>DOOM II</i>.<br>
-<a name="2"></a><sup>2</sup>This cheat can only be entered while in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<br>
-<a name="3"></a><sup>3</sup>This cheat can only be entered while playing <i>DOOM</i>.
+<a name="1"></a><sup>[1](#idclip)</sup>This cheat can only be entered while playing <i>DOOM II</i>.<br>
+<a name="2"></a><sup>[2](#iddt)</sup>This cheat can only be entered while in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<br>
+<a name="3"></a><sup>[3](#idspispopd)</sup>This cheat can only be entered while playing <i>DOOM</i>.
