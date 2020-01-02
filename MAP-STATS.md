@@ -28,7 +28,7 @@ Stats about the current map can be displayed by entering the `mapstats` [CCMD](h
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid sectors</i> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging sectors</i> |
 | [<b>Blockmap</b>] | [<b>Rebuilt</b>] |
-| <b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
+| <a name="dimensions"></a><b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
 | <b>Music lump</b> | <i>lump</i>[ <b>(modified)</b>] |
 | [<b>Music title</b>] | [<i>title</i>] |
 | [<b>Music composer</b>] | [<i>composer</i>] |
@@ -41,4 +41,4 @@ Stats about the current map can be displayed by entering the `mapstats` [CCMD](h
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>1</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
+<a name="1"></a><sup>[1](#dimensions)</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
