@@ -88,59 +88,60 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>84.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <b>85.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s horizontal field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <b>86.</b> | <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
-<b>87.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
-<b>88.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
-<b>89.</b> | <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
-<b>90.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
-<b>91.</b> | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
-<b>92.</b> | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
-<b>93.</b> | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
-<b>94.</b> | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
-<b>95.</b> | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>96.</b> | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
-<b>97.</b> | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
-<b>98.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
-<b>99.</b> | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>7</b></code>).
-<b>100.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
-<b>101.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
-<b>102.</b> | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
-<b>103.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>104.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
-<b>105.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
-<b>106.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
-<b>107.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
-<b>108.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>109.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
-<b>110.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
-<b>111.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>112.</b> | <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
-<b>113.</b> | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
-<b>114.</b> | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
-<b>115.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>116.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
-<b>117.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
-<b>118.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<b>119.</b> | <code><b>version</b></code> | <code><b>3.3</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<b>120.</b> | <code><b>vid_borderlesswindow</b></code> | <code><b>off</b></code> | Toggles using a borderless window when fullscreen.
-<b>121.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
-<b>122.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
-<b>123.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<b>124.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>125.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
-<b>126.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
-<b>127.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
-<b>128.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<a name="vid_showfps"></a><b>129.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
-<b>130.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
-<b>131.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
-<b>132.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
-<b>133.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<b>134.</b> | <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
-<b>135.</b> | <code><b>warninglevel</b></code> | <code><b>1</b></code> | The console’s warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
-<b>136.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<b>137.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
-<b>138.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
-<b>139.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
+<b>87.</b> | <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
+<b>88.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
+<b>89.</b> | <code><b>r_hud</b></code> | <code><b>on</b></code> | Toggles the heads-up display when in widescreen mode.
+<b>90.</b> | <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
+<b>91.</b> | <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
+<b>92.</b> | <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
+<b>93.</b> | <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
+<b>94.</b> | <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
+<b>95.</b> | <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
+<b>96.</b> | <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of pixels when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
+<b>97.</b> | <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
+<b>98.</b> | <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
+<b>99.</b> | <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
+<b>100.</b> | <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>7</b></code>).
+<b>101.</b> | <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
+<b>102.</b> | <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
+<b>103.</b> | <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
+<b>104.</b> | <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>105.</b> | <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+<b>106.</b> | <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
+<b>107.</b> | <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and *BOOM*-compatible wall textures.
+<b>108.</b> | <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
+<b>109.</b> | <code><b>s_musicvolume</b></code> | <code><b>67%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>110.</b> | <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music at the start of each map.
+<b>111.</b> | <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
+<b>112.</b> | <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>113.</b> | <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
+<b>114.</b> | <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
+<b>115.</b> | <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
+<b>116.</b> | <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>117.</b> | <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
+<b>118.</b> | <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
+<b>119.</b> | <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
+<b>120.</b> | <code><b>version</b></code> | <code><b>3.4</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<b>121.</b> | <code><b>vid_borderlesswindow</b></code> | <code><b>off</b></code> | Toggles using a borderless window when fullscreen.
+<b>122.</b> | <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
+<b>123.</b> | <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
+<b>124.</b> | <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
+<b>125.</b> | <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when the player turns quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>126.</b> | <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the black pillarboxes either side of the screen for palette effects.
+<b>127.</b> | <code><b>vid_scaleapi</b></code> | <code><b>“opengl”</b></code> | The API used to scale each frame (<code><b>“opengl”</b></code>, <code><b>“direct3d”</b></code> or <code><b>“software”</b></code>).
+<b>128.</b> | <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
+<b>129.</b> | <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
+<a name="vid_showfps"></a><b>130.</b> | <code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
+<b>131.</b> | <code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
+<b>132.</b> | <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
+<b>133.</b> | <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
+<b>134.</b> | <code><b>vid_windowsize</b></code> | <code><b>768×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
+<b>135.</b> | <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
+<b>136.</b> | <code><b>warninglevel</b></code> | <code><b>1</b></code> | The console’s warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
+<b>137.</b> | <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<b>138.</b> | <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
+<b>139.</b> | <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
+<b>140.</b> | <code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
 
 <br>
 <br>
