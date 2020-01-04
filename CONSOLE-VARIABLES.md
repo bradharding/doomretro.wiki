@@ -31,7 +31,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <a name="autoload"></a><b>27.</b> | <code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
 <b>28.</b> | <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
 <b>29.</b> | <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down flights of stairs.
-<b>30.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using a door or switch when the player is nearby.
+<b>30.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
 <b>31.</b> | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 <b>32.</b> | <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>).
 <b>33.</b> | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed or resurrected.
