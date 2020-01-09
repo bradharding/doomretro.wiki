@@ -34,7 +34,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>30.</b> | <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
 <b>31.</b> | <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 <b>32.</b> | <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>).
-<b>33.</b> | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when monsters are killed or resurrected.
+<b>33.</b> | <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when the player or monsters are killed.
 <b>34.</b> | <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <b>35.</b> | <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles a crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
 <b>36.</b> | <code><b>crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
