@@ -4,7 +4,7 @@
 <br>
 *DOOM Retro* is the classic, refined *DOOM* source port for Windows PC. It represents how I like my *DOOM* to be today, in all its dark, gritty, unapologetically pixelated glory. I’ve strived to implement a set of features and maintain a certain attention to detail, while still respecting that classic, nostalgic *DOOM* experience we all hold dear.
 
-*DOOM Retro* has been under relentless, meticulous development since its debut release on Tuesday, December 10, 2013, commemorating *DOOM’s* 20th anniversary. Its [source code](https://github.com/bradharding/doomretro) was originally forked from [*Chocolate DOOM*](http://www.chocolate-doom.org) but is now very much its own beast. It includes enhancements from other *DOOM* source ports as well as many original ideas.
+*DOOM Retro* has been under relentless, meticulous development since its debut release on Tuesday, December 10, 2013, commemorating *DOOM’s* 20th anniversary. Its [source code](https://github.com/bradharding/doomretro) was originally forked from [*Chocolate DOOM*](https://github.com/chocolate-doom/chocolate-doom) but is now very much its own beast. It includes enhancements from other *DOOM* source ports as well as many original ideas.
 
 *DOOM Retro* is intentionally minimalistic, and does a few things differently if compared with other modern *DOOM* source ports. It supports vanilla, [limit removing](https://doomwiki.org/wiki/Limit_removing), [*BOOM*](https://doomwiki.org/wiki/Boom) and [*MBF*](https://doomwiki.org/wiki/MBF)-compatible maps and mods. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support their recording or playback.
 
@@ -18,7 +18,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/features.png?raw=true)
 
 - [x] A simple, convenient, built-in [WAD launcher](https://github.com/bradharding/doomretro/wiki/STARTING-A-GAME#USING-THE-WAD-LAUNCHER).
-- [x] Uses version 2.0.10 of the [*SDL (Simple DirectMedia Layer)*](http://www.libsdl.org/) library.
+- [x] Uses version 2.0.10 of the [*SDL (Simple DirectMedia Layer)*](https://www.libsdl.org/) library.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer, where each frame is scaled up onto the screen using hardware acceleration with either the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://docs.microsoft.com/en-au/windows/win32/getting-started-with-direct3d) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
@@ -42,7 +42,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
 - [x] The limits of the original *DOOM* are either raised or removed completely.
-- [x] There is support for [*DeHackEd*](http://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](http://doomwiki.org/wiki/BEX).
+- [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
 - [x] There is partial support for *Hexen*-style [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which will be automatically loaded if found).
@@ -50,7 +50,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion (which will be automatically loaded if found).
 - [x] There is also specific support for:
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
-  - [x] [*Chex Quest*](http://doomwiki.org/wiki/Chex_Quest),
+  - [x] [*Chex Quest*](https://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/).
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
@@ -60,7 +60,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] Changes in height are drawn more accurately,
   - [x] Smoother, darker lighting,
   - [x] A better and more consistent “fuzz” effect for spectres and the player’s weapon when they have a partial invisibility power-up.
-- [x] A majority of the known [“bugs” from the original *DOOM*](http://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] A majority of the known [“bugs” from the original *DOOM*](https://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] A “vanilla” mode is available that allows you to easily compare the many but subtle differences between *DOOM Retro* and the original *DOOM*.
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
