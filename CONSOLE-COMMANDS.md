@@ -20,7 +20,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <b>16.</b> | <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | If a <i>CVAR</i> equals a <i>value</i> then execute a string of <i>commands</i>.
 <b>17.</b> | <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i>&#124;<b>barrels</b>&#124;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTER)</i>, or explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
 <b>18.</b> | <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
-<b>19.</b> | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>name</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b><br>&#124;<b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
+<b>19.</b> | <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>name</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b></code><br><code>&#124;<b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
 <b>20.</b> | <code><b>maplist</b></code> | Lists all maps in the currently loaded WADs.
 <b>21.</b> | <code><b>mapstats</b></code> | Shows [stats about the current map](https://github.com/bradharding/doomretro/wiki/MAP-STATS).
 <b>22.</b> | <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTER)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the <i>[monster](#MONSTER)</i> nearest to the player.
