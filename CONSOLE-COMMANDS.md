@@ -3,7 +3,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 &nbsp; |  CCMD    | DESCRIPTION
 :--- | :--- | :---
 <b>1.</b> | <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
-<a name="bind"></a><b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
+<a name="bind"></a><b>2.</b> | <code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;</b></code><br><code><i>command</i> …<b>”</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
 <b>3.</b> | <code><b>bindlist</b></code> | Lists all bound controls.
 <b>4.</b> | <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <b>5.</b> | <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
