@@ -78,7 +78,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <b>74.</b> | <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
 <b>75.</b> | <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
 <b>76.</b> | <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when the player and monsters walk over them.
-<b>77.</b> | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to barrel and rocket explosions.
+<b>77.</b> | <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to nearby barrel and rocket explosions.
 <b>78.</b> | <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <b>79.</b> | <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <b>80.</b> | <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
