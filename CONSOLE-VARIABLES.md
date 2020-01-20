@@ -86,7 +86,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <a name="r_fixmaperrors"></a><b>82.</b> | <code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing of mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
 <b>83.</b> | <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing of sprite offsets.
 <b>84.</b> | <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
-<b>85.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s horizontal field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
+<b>85.</b> | <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <b>86.</b> | <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <b>87.</b> | <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
 <b>88.</b> | <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
