@@ -6,7 +6,7 @@ While the console is open, there are a few controls that have special functions:
 
 CONTROL                                              | ACTION
 :--- | :---
-<kbd>&uarr;</kbd> / <kbd>&darr;</kbd><br><br> | Cycles up/down through a history of recently typed [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) and [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
+<kbd>&uarr;</kbd> / <kbd>&darr;</kbd><br><br> | Cycles up/down through a history of recently typed input.
 <kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Moves the text caret one character to the left/right in the input.
 <kbd>SHIFT</kbd> + <kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Selects the character to the left/right of the text caret in the input.
 <kbd>CTRL</kbd> + <kbd>A</kbd>                       | Selects all of the text in the input.
