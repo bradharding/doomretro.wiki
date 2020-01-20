@@ -41,6 +41,13 @@ Here is a list of people who have contributed to the development of *DOOM Retro*
 <br>
 <br>
 
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bundled-content.png?raw=true)
+
+*E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero.
+
+<br>
+<br>
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/libraries-utilized.png?raw=true)
 
 *Simple DirectMedia Layer (SDL)* by Sam Lantinga et al.
