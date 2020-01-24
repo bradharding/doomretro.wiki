@@ -1,4 +1,4 @@
-PARAMETER              | DESCRIPTION
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/parameter.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :---
 <code><b>–blockmap</b></code>       |Forces the blockmap of every map to be rebuilt when loaded.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
