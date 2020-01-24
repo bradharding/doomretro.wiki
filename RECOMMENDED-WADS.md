@@ -1,6 +1,6 @@
 Here is a curated list of the very best PWADs, made by talented members of the *DOOM* community over the past 26 years. I recommend playing them using *DOOM Retro*.
 
-&nbsp; | PWAD | AUTHOR
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/pwad.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/author.png?raw=true)
 :---: | :--- | :---
 **A** | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
