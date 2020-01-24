@@ -15,7 +15,7 @@
 
 The following additional entries are supported in `Thing` blocks:
 
-&nbsp; |  ENTRY    | DESCRIPTION
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/entry.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :--- | :---
 <b>1.</b> | <code><b>Gib&nbsp;health</b></code> | -
 <b>2.</b> | <code><b>Dropped&nbsp;item</b></code> | -
@@ -37,7 +37,7 @@ The following additional entries are supported in `Thing` blocks:
 
 Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i> <b>"</b><i>mapname</i><b>"</b></code> and then one or more of the following:
 
-&nbsp; |  ENTRY    | DESCRIPTION
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/entry.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :--- | :---
 <b>1.</b> | <code><b>AUTHOR</b> <i>string</i></code> | -
 <b>2.</b> | <code><b>LIQUID</b> <i>flatname</i></code> | -
