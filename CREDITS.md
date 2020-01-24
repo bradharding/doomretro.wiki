@@ -45,7 +45,7 @@ Here is a list of people who have contributed to the development of *DOOM Retro*
 
 *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero.
 
-`DOGSA1` to `DOGSN0` lumps by Nash Muhandes.
+<b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes.
 
 <br>
 <br>
