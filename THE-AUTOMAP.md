@@ -4,7 +4,7 @@ The automap is a top-down representation of the current map, and the player’s 
 
 While the automap is open, there are a few controls that have special functions:
 
-CONTROL                                              | ACTION
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
 :--- | :---
 <kbd>TAB</kbd>                                       | Closes the automap.
 <kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zooms in/out.
