@@ -16,7 +16,7 @@ You can play *DOOM Retro* using the keyboard, the keyboard and a mouse, or a gam
 
 Here’s a list of the default keyboard controls:
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true)![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gap.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/controlwithgap.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
 :--- | :---
 <kbd>ESC</kbd>                                       | Opens the menu.
 <kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
