@@ -1,6 +1,6 @@
 Stats about the player, both for the current map and an accumulative total, can be displayed by entering the `playerstats` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
 
-| STAT | CURRENT MAP | TOTAL |
+| ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/stat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/currentmap.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/total.png?raw=true) |
 | :--- | :--- | :--- | 
 | <b>Map explored</b> | <i>percent</i><b>%</b> | - |
 | <b>Maps started</b> | - | <i>total</i> |
