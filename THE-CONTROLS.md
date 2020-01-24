@@ -30,12 +30,12 @@ Here’s a list of the default keyboard controls:
 <kbd>F7</kbd>                                        | Ends a game.
 <kbd>F8</kbd>                                        | Toggles player messages on/off.
 <kbd>F9</kbd>                                        | Quickloads a game.
-<kbd>F10</kbd> or <kbd>ALT</kbd> + <kbd>F4</kbd>    | Quits *DOOM Retro*.
-<kbd>F11</kbd> or <kbd>SHIFT</kbd> + <kbd>F11</kbd> | Changes the gamma correction level.
+<kbd>F10</kbd>&nbsp;or&nbsp;<kbd>ALT</kbd>&nbsp;+&nbsp;<kbd>F4</kbd>    | Quits *DOOM Retro*.
+<kbd>F11</kbd>&nbsp;or&nbsp;<kbd>SHIFT</kbd>&nbsp;+&nbsp;<kbd>F11</kbd> | Changes the gamma correction level.
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between fullscreen and a window.
-<kbd>&ndash;</kbd> / <kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
+<kbd>&ndash;</kbd>&nbsp;/&nbsp;<kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
 <kbd>1</kbd>                                         | Equips the <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Equips the pistol.
 <kbd>3</kbd>                                         | Equips the <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
@@ -43,14 +43,14 @@ Here’s a list of the default keyboard controls:
 <kbd>5</kbd>                                         | Equips the rocket launcher.
 <kbd>6</kbd>                                         | Equips the <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
 <kbd>7</kbd>                                         | Equips the BFG-9000.<sup>[3](#3)</sup>
-<kbd>&uarr;</kbd> or <kbd>W</kbd>                   | Moves forward.
-<kbd>&darr;</kbd> or <kbd>D</kbd>                   | Moves back.
+<kbd>&uarr;</kbd>&nbsp;or&nbsp;<kbd>W</kbd>                   | Moves forward.
+<kbd>&darr;</kbd>&nbsp;or&nbsp;<kbd>D</kbd>                   | Moves back.
 <kbd>&larr;</kbd>                                    | Turns left.
 <kbd>&rarr;</kbd>                                    | Turns right.
-<kbd>SHIFT</kbd> + <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Runs.
+<kbd>SHIFT</kbd>&nbsp;+&nbsp;<kbd>&uarr;</kbd>&nbsp;/&nbsp;<kbd>&darr;</kbd>&nbsp;/&nbsp;<kbd>&larr;</kbd>&nbsp;/&nbsp;<kbd>&rarr;</kbd> | Runs.
 <kbd>CAPSLOCK</kbd>                                  | Toggles always run mode.
-<kbd>ALT</kbd> + <kbd>&larr;</kbd>, <kbd>A</kbd> or <kbd>,</kbd> | Strafes left.
-<kbd>ALT</kbd> + <kbd>&rarr;</kbd>, <kbd>D</kbd> or <kbd>.</kbd> | Strafes right.
+<kbd>ALT</kbd>&nbsp;+&nbsp;<kbd>&larr;</kbd>,&nbsp;<kbd>A</kbd>&nbsp;or&nbsp;<kbd>,</kbd> | Strafes left.
+<kbd>ALT</kbd>&nbsp;+&nbsp;<kbd>&rarr;</kbd>,&nbsp;<kbd>D</kbd>&nbsp;or&nbsp;<kbd>.</kbd> | Strafes right.
 <kbd>CTRL</kbd>                                      | Fires the currently equipped weapon.
 <kbd>SPACE</kbd> or <kbd>E</kbd>                    | Uses a switch or door.
 
