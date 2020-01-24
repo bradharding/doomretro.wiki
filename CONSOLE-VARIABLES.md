@@ -1,6 +1,6 @@
 Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name and its new value, separated by a space, and then press <kbd>ENTER</kbd>. The values of CVARs are saved in <code><b>doomretro.cfg</b></code>.
 
-&nbsp; | CVAR | DEFAULT | DESCRIPTION
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/cvar.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/default.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :--- | :--- | :--- | 
 <b>1.</b> | <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player to always run when they move.
 <b>2.</b> | <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating a change in ceiling height and when the player has a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
