@@ -4,7 +4,7 @@
 
 While the console is open, there are a few controls that have special functions:
 
-CONTROL                                              | ACTION
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
 :--- | :---
 <kbd>&uarr;</kbd> / <kbd>&darr;</kbd><br><br> | Cycles up/down through a history of recently typed input.
 <kbd>&larr;</kbd> / <kbd>&rarr;</kbd>              | Moves the text caret one character to the left/right in the input.
