@@ -2,7 +2,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 
 | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/stat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/currentmap.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/total.png?raw=true) |
 | :--- | :--- | :--- | 
-| <b>Map explored</b> | <i>percent</i><b>%</b> | - |
+| <b>Map explored</b> | <i>current</i><b>%</b> | - |
 | <b>Maps started</b> | - | <i>total</i> |
 | <b>Maps completed</b> | - | <i>total</i> |
 | <b>Games saved</b> | <i>current</i> | <i>total</i> |
