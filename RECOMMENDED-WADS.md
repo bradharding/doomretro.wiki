@@ -42,7 +42,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/j.png?raw=true) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/k.png?raw=true) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/l.png?raw=true) | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
-&nbsp; | [*Lost Civilization*](https://www.doomworld.com/forum/topic/105215/)|Jaska
+&nbsp; | [*Lost Civilization*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/joi_lstcv15)|Jaakko “Jaska” Impola
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/m.png?raw=true) | [*Maskim Xul*](https://www.doomworld.com/files/file/19071-maskim-xul/)|Obsidian
 &nbsp; | [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
