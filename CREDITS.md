@@ -32,8 +32,6 @@ Here is a list of people who have contributed to the development of *DOOM Retro*
 
 *Odamex* by “Dr. Sean” Leonard.
 
-*PrBoom* by Colin Phipps and Florian Schulze.
-
 *PrBoom+* by Andrey Budko.
 
 *Crispy DOOM* by Fabian Greffrath.
