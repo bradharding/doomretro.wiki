@@ -45,6 +45,10 @@ Here is a list of people who have contributed to the development of *DOOM Retro*
 
 <b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes.
 
+<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on “Mr Dog_01.wav” by apolloaiello.
+
+<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on “DogYelp.wav” by TobiasKosmos.
+
 <br>
 <br>
 
