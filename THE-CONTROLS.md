@@ -35,7 +35,7 @@ Here’s a list of the default keyboard controls:
 <kbd>PAUSE</kbd>                                     | Pauses the game.
 <kbd>PRINTSCREEN</kbd>                               | Takes a screenshot.
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>                    | Toggles between fullscreen and a window.
-<kbd>&ndash;</kbd>&nbsp;/&nbsp;<kbd>+</kbd>                    | Decreases/increases the screen size. Toggles widescreen mode with/without a HUD.
+<kbd>&ndash;</kbd>&nbsp;/&nbsp;<kbd>+</kbd>                    | Decreases/increases the screen size.<br>Toggles widescreen mode with/without a HUD.
 <kbd>1</kbd>                                         | Equips the <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
 <kbd>2</kbd>                                         | Equips the pistol.
 <kbd>3</kbd>                                         | Equips the <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
