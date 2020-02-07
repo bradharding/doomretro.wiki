@@ -34,6 +34,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>con_edgecolor</b></code> | <code><b>180</b></code> | The color of the console’s bottom edge (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when the player or monsters are killed.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles a crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
@@ -75,6 +76,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
 <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
+<code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses that are spawned when a map is loaded.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses being nudged when the player and monsters walk over them.
@@ -121,7 +123,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>mapstats</b></code> and <code><b>playerstats</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>3.4</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>3.5</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to render the game.
