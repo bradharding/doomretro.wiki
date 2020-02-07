@@ -1,38 +1,38 @@
-Stats about the current map can be displayed by entering the `mapstats` [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
+Stats about the current map can be displayed by entering the <code><b>mapstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
 
 | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/stat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/currentmap.png?raw=true) |
 | :--- | :--- | 
-| [<b>Episode</b>]<br>&nbsp; | [<b><i>Knee-Deep In The Dead</i></b>, <b><i>The Shores Of Hell</i></b>, <b><i>Inferno</i></b>,<br><b><i>Thy Flesh Consumed</i></b> or <b><i>SIGIL</i></b> <b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b>] |
-| [<b>Expansion</b>] | [<b><i>Hell On Earth</i></b> or <b><i>No Rest For The Living</i></b> <b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b>] |
-| [<b>Map</b>] | [<i>map</i> <b>of</b> <i>total</i>[ <b>(secret)</b>]] |
-| [<b>Title</b>] | [<i>title</i>] |
-| [<b>Author</b>] | [<i>author</i>] |
-| [<b>PWAD</b>] | [<i>filename</i><b>.wad</b>] |
-| <b>IWAD</b> | <i>filename</i><b>.wad</b>[ <b><i>(BFG Edition)</i></b>] |
-| <b>Compatibility</b> | <b>Vanilla</b>, <b>Limit removing</b>, <b><i>BOOM</i></b> or <b><i>MBF</i></b> |
-| [<b>Par time</b>] | [<i>minutes</i><b>:</b><i>seconds</i>] |
-| <b>Things</b> | <i>things</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Monsters</b> | <i>monsters</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Pickups</b> | <i>pickups</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Decorations</b> | <i>decorations</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Barrels</b> | <i>barrels</i> |
-| <b>Lines</b> | <i>lines</i> |
-| <b>Sides</b> | <i>sides</i> |
-| <b>Vertices</b> | <i>vertices</i> |
-| <b>Segments</b> | <i>segments</i> |
-| <b>Subsectors</b> | <i>subsectors</i> |
-| <b>Nodes</b> | <i>nodes</i> |
-| <b>Node format</b> | <b>Regular</b>, <b><i>DeePBSP v4</i></b> or <b><i>ZDoom</i> (uncompressed)</b> |
-| <b>Sectors</b> | <i>sectors</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Secret</b> | <i>secret sectors</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Liquid</b> | <i>liquid sectors</i> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Damaging</b> | <i>damaging sectors</i> |
-| [<b>Blockmap</b>] | [<b>Rebuilt</b>] |
-| <a name="dimensions"></a><b>Dimensions</b> | <i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b><sup>[1](#1)</sup> |
-| <b>Music lump</b> | <i>lump</i>[ <b>(modified)</b>] |
-| [<b>Music title</b>] | [<i>title</i>] |
-| [<b>Music composer</b>] | [<i>composer</i>] |
-| <b>Music format</b> | <b>MUS</b>, <b>MIDI</b>, <b>Ogg Vorbis</b>, <b>MP3</b>, <b>WAV</b>, <b>FLAC</b> or <b>MOD</b> |
+| [<code><b>Episode</b></code>]<br>&nbsp; | [<code><b><i>Knee-Deep In The Dead</i></b></code>, <code><b><i>The Shores Of Hell</i></b></code>, <code><b><i>Inferno</i></b></code>,<br><code><b><i>Thy Flesh Consumed</i></b></code> or <code><b><i>SIGIL</i></b></code> <code><b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b></code>] |
+| [<code><b>Expansion</b></code>] | [<code><b><i>Hell On Earth</i></b></code> or <code><b><i>No Rest For The Living</i></b></code> <code><b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b></code>] |
+| [<code><b>Map</b></code>] | [<code><i>map</i> <b>of</b> <i>total</i></code>[ <code><b>(secret)</b></code>]] |
+| [<code><b>Title</b></code>] | [<code><i>title</i></code>] |
+| [<code><b>Author</b></code>] | [<code><i>author</i></code>] |
+| [<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
+| <code><b>IWAD</b></code> | <code><i>filename</i><b>.wad</b></code>[ <code><b><i>(BFG Edition)</i></b></code>] |
+| <code><b>Compatibility</b></code> | <code><b>Vanilla</b></code>, <code><b>Limit removing</b></code>, <code><b><i>BOOM</i></b></code> or <code><b><i>MBF</i></b></code> |
+| [<code><b>Par time</b></code>] | [<code><i>minutes</i><b>:</b><i>seconds</i></code>] |
+| <code><b>Things</b></code> | <code><i>things</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Monsters</b></code> | <code><i>monsters</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pickups</b></code> | <code><i>pickups</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
+| <code><b>Lines</b></code> | <code><i>lines</i></code> |
+| <code><b>Sides</b></code> | <code><i>sides</i></code> |
+| <code><b>Vertices</b></code> | <code><i>vertices</i></code> |
+| <code><b>Segments</b></code> | <code><i>segments</i></code> |
+| <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
+| <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
+| <code><b>Node format</b></code> | <code><b>Regular</b></code>, <code><b><i>DeePBSP v4</i></b></code> or <code><b><i>ZDoom</i> (uncompressed)</b></code> |
+| <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret sectors</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Liquid</b></code> | <code><i>liquid sectors</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Damaging</b></code> | <code><i>damaging sectors</i></code> |
+| [<code><b>Blockmap</b></code>] | [<code><b>Rebuilt</b></code>] |
+| <a name="dimensions"></a><code><b>Dimensions</b></code> | <code><i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i></code> <code><b>feet</b></code>/<code><b>miles</b></code><sup>[1](#1)</sup> |
+| <code><b>Music lump</b></code> | <code><i>lump</i></code>[ <code><b>(modified)</b></code>] |
+| [<code><b>Music title</b></code>] | [<code><i>title</i></code>] |
+| [<code><b>Music composer</b></code>] | [<code><i>composer</i></code>] |
+| <code><b>Music format</b></code> | <code><b>MUS</b></code>, <code><b>MIDI</b></code>, <code><b>Ogg Vorbis</b></code>, <code><b>MP3</b></code>, <code><b>WAV</b></code>, <code><b>FLAC</b></code> or <code><b>MOD</b></code> |
 
 <br>
 <br>
