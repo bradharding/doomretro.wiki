@@ -9,11 +9,11 @@
 <a name="DEHACKED-LUMPS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/dehacked-lumps.png?raw=true)
 
-*DOOM Retro* fully supports both [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) and [*DeHackEd with BOOM extensions*](http://doomwiki.org/wiki/BEX) patches, in the form of either a `.deh` or `.bex` file, or a `DEHACKED` lump in a PWAD file.
+*DOOM Retro* fully supports both [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) and [*DeHackEd with BOOM extensions*](http://doomwiki.org/wiki/BEX) patches, in the form of either a <code><b>.deh</b></code> or <code><b>.bex</b></code> file, or a <code><b>DEHACKED</b></code> lump in a PWAD file.
 
 *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional things (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244). Examples of this extended support being put to great use include [*Smoothed*](https://www.doomworld.com/vb/wads-mods/85991-smoothed-wip-smooth-monsters-for-doom-retro/) and [*Black Ops*](https://www.doomworld.com/vb/wads-mods/84859-black-ops-smooth-weapons-dehacked-mod-for-doom-retro-and-eternity/) by VGA.
 
-The following additional entries are supported in `Thing` blocks:
+The following additional entries are supported in <code><b>Thing</b></code> blocks:
 
 &nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/entry.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :--- | :---
@@ -33,7 +33,7 @@ The following additional entries are supported in `Thing` blocks:
 <a name="MAPINFO-LUMPS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/mapinfo-lumps.png?raw=true)
 
-*DOOM Retro* partially supports `MAPINFO` lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named `RMAPINFO` and can contain some entries specific to *DOOM Retro’s* features.
+*DOOM Retro* partially supports <code><b>MAPINFO</b></code> lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named <code><b>RMAPINFO</b></code> and can contain some entries specific to *DOOM Retro’s* features.
 
 Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i> <b>"</b><i>mapname</i><b>"</b></code> and then one or more of the following:
 
