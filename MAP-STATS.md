@@ -28,7 +28,7 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Liquid</b></code> | <code><i>liquid sectors</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Damaging</b></code> | <code><i>damaging sectors</i></code> |
 | [<code><b>Blockmap</b></code>] | [<code><b>Rebuilt</b></code>] |
-| <a name="dimensions"></a><code><b>Dimensions</b></code> | <code><i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i></code> <code><b>feet</b></code>/<code><b>miles</b></code><sup>[1](#1)</sup> |
+| <a name="dimensions"></a><code><b>Dimensions</b></code> | <code><i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
 | <code><b>Music lump</b></code> | <code><i>lump</i></code>[ <code><b>(modified)</b></code>] |
 | [<code><b>Music title</b></code>] | [<code><i>title</i></code>] |
 | [<code><b>Music composer</b></code>] | [<code><i>composer</i></code>] |
