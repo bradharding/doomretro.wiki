@@ -60,7 +60,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] Changes in height are drawn more accurately,
   - [x] Smoother and slightly darker lighting,
   - [x] A better and more consistent “fuzz” effect for spectres and the player’s weapon when they have a partial invisibility power-up.
-- [x] A majority of the known [“bugs” from the original *DOOM*](https://doomwiki.org/wiki/Engine_bug) have been fixed.
+- [x] The majority of [“bugs” from the original *DOOM*](https://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] A “vanilla” mode is available that allows you to easily compare the many but often subtle differences between *DOOM Retro* and the original *DOOM*.
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
