@@ -60,7 +60,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
 &nbsp; | [*SIGIL*](https://www.romerogames.ie/sigil)|John Romero
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
-&nbsp; | [*Smoothed*](https://www.doomworld.com/forum/topic/85991/)|VGA
+&nbsp; | [*SMOOTHED*](https://www.doomworld.com/forum/topic/85991/)|VGA
 &nbsp; | [*Stardate 20X6*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Sucker Punch*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sckrpnch)|Rook
