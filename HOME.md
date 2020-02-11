@@ -93,7 +93,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] Screenshots are saved as PNGs instead of the now obsolete PCX format,
   - [x] Screenshots are the same size as the screen,
   - [x] There is no limit to the number of screenshots that can be taken.
-- [x] Several improvements have been made to monster animations.
+- [x] Several improvements have been made to the monsters’ animations.
 <br>
 <br>
 
