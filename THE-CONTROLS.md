@@ -76,7 +76,6 @@ The mouse may be used to look up and down by enabling the <code><b>mouselook</b>
 <br>
 <br>
 <br>
-<br>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
