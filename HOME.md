@@ -95,7 +95,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Several improvements have been made to the monsters’ animations.
 
 <br>
-<br>
 
 <a name="SCREENSHOTS"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshots.png?raw=true)
@@ -103,7 +102,6 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot2.png?raw=true)
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot3.png?raw=true)
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot4.png?raw=true)
-<br>
 <br>
 <br>
 <br>
