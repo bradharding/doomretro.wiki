@@ -16,8 +16,8 @@ Here’s a list of the default keyboard controls:
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
 :--- | :---
 <kbd>ESC</kbd>                                       | Opens the menu.
-<kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
+<kbd>~</kbd>                                         | Opens the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <kbd>F1</kbd>                                        | Opens the help screen.
 <kbd>F2</kbd>                                        | Opens the <code><b>Save Game</b></code> menu.
 <kbd>F3</kbd>                                        | Opens the <code><b>Load Game</b></code> menu.
