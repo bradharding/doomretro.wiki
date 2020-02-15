@@ -33,8 +33,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down flights of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
-<code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the console’s background (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>con_edgecolor</b></code> | <code><b>180</b></code> | The color of the console’s bottom edge (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) background (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>con_edgecolor</b></code> | <code><b>180</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) bottom edge (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when the player or monsters are killed.
 <code><b>con_timestamps</b></code> | <code><b>on</b></code>  | Toggles timestamps next to player messages and obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles a crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
