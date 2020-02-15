@@ -15,10 +15,10 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
 &nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
-&nbsp; | [*Brotherhood Of Ruin, The*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
+&nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/c.png?raw=true) | [*Cabal*](https://www.doomworld.com/forum/topic/102961/)|Scotty
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
-&nbsp; | [*Cursed Hangar, The*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
+&nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/d.png?raw=true) | [*Dimension of the Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
@@ -39,7 +39,7 @@ Here is a curated list of the very best PWADs, made by talented members of the *
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/g.png?raw=true) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/h.png?raw=true) | [*High Resolution DOOM Sound Effects Pack, The*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/h.png?raw=true) | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/i.png?raw=true) | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/j.png?raw=true) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco et al.
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/k.png?raw=true) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
