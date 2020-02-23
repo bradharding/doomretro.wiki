@@ -11,7 +11,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the content yo
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/wadlauncher.png?raw=true)
 
-The best and simplest way to start a game in *DOOM Retro* is to double-click on the <code><b>doomretro.exe</b></code> icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
+The best and simplest way to start a game in *DOOM Retro* is to double-click on the <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe</b></code> icon. A dialog box will open asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed. Once in the correct folder, select one of the following IWADs that *DOOM Retro* supports:
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/iwad.png?raw=true)|![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/game.png?raw=true)
 :--- | :---
