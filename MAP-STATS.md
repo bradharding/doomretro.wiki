@@ -24,9 +24,10 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
 | <code><b>Node format</b></code> | <code><b>Regular</b></code>, <code><b><i>DeePBSP v4</i></b></code> or <code><b><i>ZDoom</i> (uncompressed)</b></code> |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret sectors</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Liquid</b></code> | <code><i>liquid sectors</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Damaging</b></code> | <code><i>damaging sectors</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Indoor/outdoor</b></code> | <code><i>indoor</i><b>%/</b><i>outdoor</i><b>%</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Liquid</b></code> | <code><i>liquid</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Damaging</b></code> | <code><i>damaging</i></code> |
 | [<code><b>Blockmap</b></code>] | [<code><b>Rebuilt</b></code>] |
 | <a name="dimensions"></a><code><b>Dimensions</b></code> | <code><i>width</i><b>×</b><i>height</i><b>×</b><i>depth</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
 | <code><b>Music lump</b></code> | <code><i>lump</i></code>[ <code><b>(modified)</b></code>] |
