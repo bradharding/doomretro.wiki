@@ -24,7 +24,7 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
 | <code><b>Node format</b></code> | <code><b>Regular</b></code>, <code><b><i>DeePBSP v4</i></b></code> or <code><b><i>ZDoom</i> (uncompressed)</b></code> |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Indoor/outdoor</b></code> | <code><i>indoor</i><b>%/</b><i>outdoor</i><b>%</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Inside/outside</b></code> | <code><i>inside</i><b>%/</b><i>outside</i><b>%</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Liquid</b></code> | <code><i>liquid</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Damaging</b></code> | <code><i>damaging</i></code> |
