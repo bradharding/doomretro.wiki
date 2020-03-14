@@ -38,6 +38,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Damage inflicted</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
 | <code><b>Damage received</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
 | <code><b>Deaths</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>Suicides</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Cheated</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Shots fired</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Shots hit</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
