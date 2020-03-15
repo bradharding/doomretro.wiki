@@ -63,8 +63,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A “vanilla” mode is available that allows you to easily compare the many but often subtle differences between *DOOM Retro* and the original *DOOM*.
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
-  - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”,
-  - [x] The <kbd>WINDOWS</kbd> key is disabled during gameplay.
+  - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”.
 - [x] Support has been added for *DirectInput* and *XInput* gamepads:
   - [x] *XInput* gamepads vibrate when the player is injured, fires their weapon, or a barrel explodes nearby,
   - [x] Gamepads can be connected in the middle of a game.
