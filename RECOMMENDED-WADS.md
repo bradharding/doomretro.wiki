@@ -53,6 +53,7 @@ Here is a curated list of the very best PWADs made by talented members of the *D
 &nbsp; | [*Mutabor*](https://www.doomworld.com/forum/topic/112651-mutabor/)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz et al.
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/n.png?raw=true) | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/o.png?raw=true) | [*https://www.doomworld.com/forum/topic/112484-dbp21-occult-secrets-of-the-third-reich-on-mars/*](https://www.doomworld.com/forum/topic/112484-dbp21-occult-secrets-of-the-third-reich-on-mars/)|Big Ol’ Billy et al.
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/p.png?raw=true) | <a name="phobosmissioncontrol"></a>[*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/r.png?raw=true) | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 &nbsp; | [*REKKR*](http://manbitesshark.com/)|Revae et al.
