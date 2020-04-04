@@ -8,7 +8,7 @@ Here is a curated list of the very best PWADs made by talented members of the *D
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/b.png?raw=true) | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
 &nbsp; | [*Back To Saturn X E1:<br>Get Out Of My Stations*](https://www.doomworld.com/idgames/levels/doom2/megawads/btsx_e1)|Sarah “Esselfortium” Mancuso et al.
-&nbsp; | [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/forum/topic/69960)|Sarah “Esselfortium” Mancuso et al.
+&nbsp; | [*Back To Saturn X E2:<br>Tower In The Fountain Of Sparks*](https://www.doomworld.com/forum/topic/69960/)|Sarah “Esselfortium” Mancuso et al.
 &nbsp; | [*Bijou DOOM*](https://www.doomworld.com/idgames/levels/doom/megawads/bijou)|Philnemba
 &nbsp; | [*Black Ops*](https://www.doomworld.com/forum/topic/84859/)|VGA
 &nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298/)|StormCatcher.77 et al.
@@ -50,11 +50,11 @@ Here is a curated list of the very best PWADs made by talented members of the *D
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
 &nbsp; | [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
-&nbsp; | [*Mutabor*](https://www.doomworld.com/forum/topic/112651-mutabor/)|Tourniquet
+&nbsp; | [*Mutabor*](https://www.doomworld.com/forum/topic/112651/)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz et al.
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/n.png?raw=true) | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/o.png?raw=true) | [*Occult Secrets Of The Third Reich On Mars*](https://www.doomworld.com/forum/topic/112484-dbp21-occult-secrets-of-the-third-reich-on-mars/)|Big Ol’ Billy et al.
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/p.png?raw=true) | [*Pathogen*](https://www.doomworld.com/forum/topic/112939-pathogenwad-an-episode-in-isolation/)|Crunchynut44
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/o.png?raw=true) | [*Occult Secrets Of The Third Reich On Mars*](https://www.doomworld.com/forum/topic/112484/)|Big Ol’ Billy et al.
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/p.png?raw=true) | [*Pathogen*](https://www.doomworld.com/forum/topic/112939/)|Crunchynut44
 &nbsp; | <a name="phobosmissioncontrol"></a>[*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/r.png?raw=true) | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
 &nbsp; | [*REKKR*](http://manbitesshark.com/)|Revae et al.
