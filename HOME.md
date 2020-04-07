@@ -70,8 +70,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is improved mouse support:
   - [x] A higher mouse sensitivity is allowed,
   - [x] Vertical mouse movement is disabled by default,
-  - [x] The mouse wheel can be used to change weapons,
-  - [x] A mouselook feature where the player’s weapon is dynamically positioned.
+  - [x] The mousewheel can be used to change weapons,
+  - [x] A mouselook feature where the vertical position of the player’s weapon is updated dynamically.
 - [x] Over 1,400 level-specific fixes for the original *DOOM* IWADs have been implemented, which include:
   - [x] Missing textures that cause floors and ceilings to “bleed”,
   - [x] Incorrect textures,
