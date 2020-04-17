@@ -11,7 +11,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the content yo
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/wadlauncher.png?raw=true)
 
-The easiest way to start a game in *DOOM Retro* is to double-click on the <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe</b></code> file. A dialog box will then appear asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed, but if it doesn’t find them, navigate to the correct folder. Once there, select one of the following IWADs that *DOOM Retro* supports:
+The easiest way to start a game in *DOOM Retro* is to double-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe</b></code>. A dialog box will then appear asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed, but if it doesn’t find them, navigate to the correct folder. Once there, select one of the following IWADs that *DOOM Retro* supports:
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/iwad.png?raw=true)|![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/game.png?raw=true)
 :--- | :---
@@ -34,7 +34,7 @@ The next time *DOOM Retro* is run, the folder that you last navigated to will op
 <a name="USING-THE-COMMAND-LINE"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-command-line.png?raw=true)
 
-Alternatively, you may want to create shortcuts for each WAD in your collection. To do this, right-click on the <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe</b></code> file and then click “Create shortcut”. A new file called <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
+Alternatively, you may want to create shortcuts for each WAD in your collection. To do this, right-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe</b></code> and then click “Create shortcut”. A new file called <code><b>![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/icon.png?raw=true) doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
 ```
 doomretro.exe -iwad C:\DOOM\doom.wad
 ```
