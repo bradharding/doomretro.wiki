@@ -17,6 +17,7 @@ Here is a curated list of the very best PWADs made by talented members of the *D
 &nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/c.png?raw=true) | [*Cabal*](https://www.doomworld.com/forum/topic/102961/)|Scotty
+&nbsp; | [*Candlemass*](https://www.doomworld.com/forum/topic/113688/)|Obsidian
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
