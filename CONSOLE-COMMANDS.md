@@ -16,7 +16,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
 <code><b>give</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEM)</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEM)</i> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
-<code><b>help</b></code> | Opens the <i>DOOM Retro Wiki</i>.
+<code><b>help</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | If a <i>CVAR</i> equals a <i>value</i> then execute a string of <i>commands</i>.
 <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTER)</i>&#124;<b>barrels</b>&#124;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTER)</i>, or explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
 <code><b>license</b></code> | Displays the [<i>GNU General Public License</i>](https://github.com/bradharding/doomretro/wiki/LICENSE).
