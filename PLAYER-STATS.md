@@ -10,7 +10,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Monsters killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Arachnotrons</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Arch-viles</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barons of hell</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barons of Hell</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cacodemons</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cyberdemons</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Demons</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
