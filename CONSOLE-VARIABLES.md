@@ -143,7 +143,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
-<code><b>wipe</b></code> | <code><b>on</b></code> | Toggles the wipe effect when transitioning between screens.
+<code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between screens.
 
 <br>
 <br>
