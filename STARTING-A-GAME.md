@@ -51,4 +51,4 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
-<a name="1"></a><sup>[1](#shareware)</sup>PWADs may not be loaded with the *DOOM Shareware* IWAD.
+<a name="1"></a><sup>[1](#shareware)</sup>PWADs may not be loaded with *DOOM (Shareware)’s* IWAD.
