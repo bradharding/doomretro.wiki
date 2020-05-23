@@ -43,7 +43,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
 - [x] The various limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
-- [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
+- [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244). This feature has since been adopted by a number of other *DOOM* source ports.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which is automatically loaded if found).
 - [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included with permission. (These can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
