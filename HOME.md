@@ -8,7 +8,7 @@
 
 *DOOM Retro* is intentionally minimalistic, and does a few things differently if compared with other modern *DOOM* source ports. It supports vanilla, [limit removing](https://doomwiki.org/wiki/Limit_removing), [*BOOM*](https://doomwiki.org/wiki/Boom) and [*MBF*](https://doomwiki.org/wiki/MBF)-compatible maps and mods. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support their recording or playback.
 
-*DOOM Retro* is single-player only, and runs under <a name="windowsxp"></a>*Windows XP*<sup>[1](#1)</sup> and above. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as open source under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 81,300 lines of code are maintained in a public [*Git*](https://git-scm.com/) repository and compiled into both 32 and 64-bit *Windows* binaries using [*Microsoft Visual Studio Community 2019*](https://www.visualstudio.com/vs/). *DOOM Retro* may also be compiled and run under *Linux* and *macOS*.
+*DOOM Retro* is single-player only, and runs under <a name="windowsxp"></a>*Windows XP*<sup>[1](#1)</sup> and above. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as open source under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 81,200 lines of code are maintained in a public [*Git*](https://git-scm.com/) repository and compiled into both 32 and 64-bit *Windows* binaries using [*Microsoft Visual Studio Community 2019*](https://www.visualstudio.com/vs/). *DOOM Retro* may also be compiled and run under *Linux* and *macOS*.
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
@@ -40,6 +40,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
+- [x] A low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
 - [x] The various limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249) and 100 additional sprites (numbered 145 to 244).
