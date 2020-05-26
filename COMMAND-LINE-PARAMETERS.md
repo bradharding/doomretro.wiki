@@ -9,8 +9,8 @@
 <code><b>–file</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads a PWAD.
 <code><b>–iwad</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads an IWAD.
 <code><b>–loadgame</b> <i>savegame</i></code>   |Loads a previously saved game.
-<code><b>–nodeh</b>&#124;<b>bex</b></code>               |Disables loading of [`DEHACKED`](http://doomwiki.org/wiki/DeHackEd) lumps.
-<code><b>–nomapinfo</b></code>           |Disables loading of [`MAPINFO`](https://doomwiki.org/wiki/MAPINFO) lumps.
+<code><b>–nodeh</b>&#124;<b>nobex</b></code>               |Disables loading of [<code><b>DEHACKED</b></code>](http://doomwiki.org/wiki/DeHackEd) lumps.
+<code><b>–nomapinfo</b></code>           |Disables loading of [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 <code><b>–nomonsters</b></code>          |Disables monsters.
 <code><b>–nomusic</b></code>             |Disables music.
 <code><b>–nosfx</b></code>               |Disables sound effects.
