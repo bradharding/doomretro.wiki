@@ -24,7 +24,7 @@ Here is a curated list of the very best PWADs made by talented members of the *D
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/d.png?raw=true) | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468-devils-grip-a-boom-compatible-episode-rc1-released/)|universal-quantifier
-&nbsp; | [*Dimension of the Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
+&nbsp; | [*Dimension Of The Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725/)|Noiser et al.
