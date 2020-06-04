@@ -3,8 +3,8 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/cheat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :---
 <code><b>idbeholda</b></code>  | Toggles the computer area map power-up.
-<code><b>idbeholdl</b></code>  | Toggles the light amplification visor power-up.
 <code><b>idbeholdi</b></code>  | Toggles the partial invisibility power-up.
+<code><b>idbeholdl</b></code>  | Toggles the light amplification visor power-up.
 <code><b>idbeholdr</b></code>  | Toggles the radiation shielding suit power-up.
 <code><b>idbeholds</b></code>  | Toggles the berserk power-up.
 <code><b>idbeholdv</b></code>  | Toggles the invulnerability power-up.
