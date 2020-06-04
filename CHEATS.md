@@ -16,7 +16,7 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 <code><b>idfa</b></code>       | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor and a berserk power-up.
 <code><b>idkfa</b></code>      | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor, a berserk power-up and all the keys needed in the current map.
 <code><b>idmus</b><i>xy</i></code>    | Changes the music to the music played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
-<code><b>idmypos</b></code>    | Toggles the display of the player’s position in the map.
+<code><b>idmypos</b></code>    | Toggles the display of the player’s position in the current map.
 <a name="idspispopd"></a><code><b>idspispopd</b></code> | Toggles no clipping mode.<sup>[3](#3)</sup>
 
 <br>
