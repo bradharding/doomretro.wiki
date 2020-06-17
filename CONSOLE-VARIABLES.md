@@ -121,7 +121,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
-<code><b>turbo</b></code> | <code><b>100%</b></code> | The speed of the player (<code><b>10%</b></code> to <code><b>400%</b></code>).
+<code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used in the <code><b>[mapstats](https://github.com/bradharding/doomretro/wiki/MAP-STATS)</b></code> and <code><b>[playerstats](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS)</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>3.5.10</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
