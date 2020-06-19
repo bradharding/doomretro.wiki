@@ -1,6 +1,6 @@
 <br>
 
-🚧 Under construction. If you'd like to contribute to this page, please [let me know](mailto:brad@doomretro.com).
+🚧 This page is under construction. If you'd like to contribute, please [let me know](mailto:brad@doomretro.com).
 
 <br>
 <br>
