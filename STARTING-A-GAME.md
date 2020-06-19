@@ -4,7 +4,6 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the content yo
 
 <br>
 <br>
-<br>
 
 <a name="USING-THE-WAD-LAUNCHER"></a>
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-wad-launcher.png?raw=true)
