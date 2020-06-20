@@ -24,6 +24,5 @@ If you enjoy *DOOM Retro* and would like to sponsor its development by way of a 
 <br>
 <br>
 <br>
-<br>
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
