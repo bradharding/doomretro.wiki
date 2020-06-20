@@ -22,7 +22,7 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 <br>
 <br>
 
-![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
 
 <a name="1"></a><sup>[1](#idclip)</sup>This cheat can only be entered while playing <i>DOOM II</i>.<br>
 <a name="2"></a><sup>[2](#iddt)</sup>This cheat can only be entered while the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) is open.<br>
