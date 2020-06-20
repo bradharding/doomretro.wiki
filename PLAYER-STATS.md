@@ -40,9 +40,16 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Deaths</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Suicides</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Cheated</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
-| <code><b>Shots fired</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
-| <code><b>Shots hit</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>Shots hit/fired</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pistol</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shotgun</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Super shotgun</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Chaingun</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Rocket launcher</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Plasma rifle</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>BFG-9000</b></code> | <code><i>hit</i><b>/</b><i>fired</i></code> | <code><i>hit</i><b>/</b><i>fired</i></code> |
 | <code><b>Weapon accuracy</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
+| <code><b>Favorite weapon</b></code><br><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> |
 | <a name="distancetraveled"></a><code><b>Distance traveled</b></code> | <code><i>current</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> | <code><i>total</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
 
 <br>
