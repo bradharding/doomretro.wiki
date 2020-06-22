@@ -1,6 +1,6 @@
 Cheats may be entered while playing a game or in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). Most cheats can’t be entered while the player is dead or while playing the *Nightmare!* skill level.
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/cheat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/cheat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
 <code><b>idbeholda</b></code>  | Toggles the computer area map power-up.
 <code><b>idbeholdi</b></code>  | Toggles the partial invisibility power-up.
@@ -22,7 +22,7 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#idclip)</sup>This cheat can only be entered while playing <i>DOOM II</i>.<br>
 <a name="2"></a><sup>[2](#iddt)</sup>This cheat can only be entered while the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) is open.<br>
