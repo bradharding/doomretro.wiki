@@ -94,7 +94,7 @@ Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 <br>
 <br>
 
-![](https://2.bp.blogspot.com/-XteUcXkdkeo/V8liVumKBDI/AAAAAAAAFpQ/IRjmy2lC4xg237BDenWuNf25xtL9I1I_gCLcB/s1600/bigdivider.png)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#bind)</sup>Not all [<i>actions</i>](#ACTION) can be bound to all [<i>controls</i>](#CONTROL).<br>
 <a name="2"></a><sup>[2](#nomonsters)</sup>Using this CCMD won’t be effective until the player warps to the next map.<br>
