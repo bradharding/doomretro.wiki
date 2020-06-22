@@ -1,10 +1,10 @@
 *DOOM Retro’s* console is a sophisticated command-line interface that displays system and player messages, as well as allowing the player to enter [console commands (CCMDs)](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) and change [console variables (CVARs)](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES). It may be accessed at any time by pressing the <kbd>~</kbd> key. When pressed, the console will appear from the top of the screen and extend downwards to cover half the player’s view, pausing any gameplay. CCMDs and CVARs may then be typed directly at the prompt.
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/screenshot4.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot4.png)
 
 While the console is open, there are a few controls that have special functions:
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
 <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> | Cycles up/down through a history of recently typed input.
 <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | Moves the caret one character to the left/right in the input.
@@ -26,4 +26,4 @@ While the console is open, there are a few controls that have special functions:
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
