@@ -7,7 +7,7 @@
 <br>
 
 <a name="DEHACKED-LUMPS"></a>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/dehacked-lumps.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/dehacked-lumps.png)
 
 *DOOM Retro* fully supports both [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) and [*DeHackEd with BOOM extensions*](http://doomwiki.org/wiki/BEX) patches, in the form of either a <code><b>.deh</b></code> or <code><b>.bex</b></code> file, or a <code><b>DEHACKED</b></code> lump in a PWAD file.
 
@@ -15,7 +15,7 @@
 
 The following additional entries are supported in <code><b>Thing</b></code> blocks:
 
-&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/entry.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :--- | :---
 <b>1.</b> | <code><b>Gib&nbsp;health</b></code> | -
 <b>2.</b> | <code><b>Dropped&nbsp;item</b></code> | -
@@ -31,13 +31,13 @@ The following additional entries are supported in <code><b>Thing</b></code> bloc
 <br>
 
 <a name="MAPINFO-LUMPS"></a>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/mapinfo-lumps.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/mapinfo-lumps.png)
 
 *DOOM Retro* partially supports <code><b>MAPINFO</b></code> lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named <code><b>RMAPINFO</b></code> and can contain some entries specific to *DOOM Retro’s* features.
 
 Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i> <b>"</b><i>mapname</i><b>"</b></code> and then one or more of the following:
 
-&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/entry.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
+&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :--- | :---
 <b>1.</b> | <code><b>AUTHOR</b> <i>string</i></code> | -
 <b>2.</b> | <code><b>LIQUID</b> <i>flatname</i></code> | -
@@ -59,4 +59,4 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
