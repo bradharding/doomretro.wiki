@@ -2,18 +2,18 @@
 
 You can play *DOOM Retro* using just the keyboard, the keyboard and a mouse, or a gamepad. Many controls may be changed by using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/keyboardmouse.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/keyboardmouse.png)
 
 <br>
 <br>
 <br>
 
 <a name="USING-THE-KEYBOARD"></a>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-keyboard.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-keyboard.png)
 
 Here’s a list of the default keyboard controls:
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/control.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/action.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
 <kbd>ESC</kbd>                                       | Opens the menu.
 <kbd>TAB</kbd>                                       | Opens the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
@@ -56,7 +56,7 @@ Here’s a list of the default keyboard controls:
 <br>
 
 <a name="USING-THE-MOUSE"></a>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-the-mouse.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-mouse.png)
 
 Moving the mouse left or right will turn the player, and while also holding down the <kbd>ALT</kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
@@ -67,17 +67,17 @@ The mouse may be used to look up and down by enabling the <code><b>mouselook</b>
 <br>
 
 <a name="USING-A-GAMEPAD"></a>
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/using-a-gamepad.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-a-gamepad.png)
 
 *DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Xbox Elite Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DUALSHOCK 4*](https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller-ps4/) wireless controllers. Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured, fires their weapon, or a nearby barrel explodes.
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gamepad.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/gamepad.png)
 
 <br>
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#fists)</sup>The chainsaw replaces the fists once the player picks it up. Only once the player has also picked up a berserk power-up, and only until the end of the map, are they able to switch between their fists and the chainsaw.<br>
 <a name="2"></a><sup>[2](#shotgun)</sup>The super shotgun is only available in *DOOM II*.<br>
