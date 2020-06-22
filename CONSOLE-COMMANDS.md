@@ -1,6 +1,6 @@
 Here is a complete list of *DOOM Retro’s* console commands (CCMDs).
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/ccmd.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/ccmd.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
 <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
 <a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b></code><br><code><i>command</i> …<b>”</b>]]</code> | Binds an [<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
