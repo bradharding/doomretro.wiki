@@ -1,4 +1,4 @@
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/based-on-works.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/based-on-works.png)
 
 *DOOM* by id Software.
 
@@ -9,7 +9,7 @@
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/contributors.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/contributors.png)
 
 Here is a list of people who have contributed to the development of *DOOM Retro* in some way over the years, whether it be by providing some code, reporting a bug or suggesting a feature:
 
@@ -19,7 +19,7 @@ Joshua Savarese, Julia Nechaevsky, Juza, Kaan88, kb1, Khorus, Killer5, kohijin, 
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/code-also-utilized-from.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/code-also-utilized-from.png)
 
 *Heretic* by Raven Software.
 
@@ -40,7 +40,7 @@ Joshua Savarese, Julia Nechaevsky, Juza, Kaan88, kb1, Khorus, Killer5, kohijin, 
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bundled-content.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bundled-content.png)
 
 *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero.
 
@@ -53,7 +53,7 @@ Joshua Savarese, Julia Nechaevsky, Juza, Kaan88, kb1, Khorus, Killer5, kohijin, 
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/libraries-utilized.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/libraries-utilized.png)
 
 *Simple DirectMedia Layer (SDL)* by Sam Lantinga et al.
 
@@ -66,4 +66,4 @@ Joshua Savarese, Julia Nechaevsky, Juza, Kaan88, kb1, Khorus, Killer5, kohijin, 
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
