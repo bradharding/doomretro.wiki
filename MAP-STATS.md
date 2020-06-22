@@ -1,6 +1,6 @@
 Stats about the current map can be displayed by entering the <code><b>mapstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
 
-| ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/stat.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/currentmap.png?raw=true) |
+| ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) |
 | :--- | :--- | 
 | [<code><b>Episode</b></code>]<br>&nbsp; | [<code><b><i>Knee-Deep In The Dead</i></b></code>, <code><b><i>The Shores Of Hell</i></b></code>, <code><b><i>Inferno</i></b></code>,<br><code><b><i>Thy Flesh Consumed</i></b></code> or <code><b><i>SIGIL</i></b></code> <code><b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b></code>] |
 | [<code><b>Expansion</b></code>] | [<code><b><i>Hell On Earth</i></b></code> or <code><b><i>No Rest For The Living</i></b></code> <code><b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b></code>] |
@@ -42,6 +42,6 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#dimensions)</sup>The units may be changed to <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
