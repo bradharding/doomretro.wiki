@@ -1,6 +1,6 @@
 Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see the current value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd>ENTER</kbd>. To change the value of a CVAR, type its name and its new value, separated by a space, and then press <kbd>ENTER</kbd>. The values of CVARs are saved in <code><b>doomretro.cfg</b></code>.
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/cvar.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/default.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/cvar.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/default.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :--- | :--- | 
 <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player to always run when they move.
 <code><b>am_allmapcdwallcolor</b></code> | <code><b>106</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating a change in ceiling height and the player has a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
@@ -148,7 +148,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#am_followmode)</sup>This CVAR is reset to its default at the start of each map.<br>
 <a name="2"></a><sup>[2](#autoload)</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
