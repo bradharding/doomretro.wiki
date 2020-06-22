@@ -1,4 +1,4 @@
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/gnu-general-public-license.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/gnu-general-public-license.png)
 
 Version 3, 29 June 2007
 
@@ -261,4 +261,4 @@ The *GNU General Public License* does not permit incorporating your program into
 <br>
 <br>
 
-![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/bigdivider.png?raw=true)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
