@@ -4,7 +4,6 @@ The best way to play *DOOM Retro* is using both a mouse and keyboard. You can al
 
 <br>
 <br>
-<br>
 
 <a name="USING-THE-KEYBOARD"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-keyboard.png)
