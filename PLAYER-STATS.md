@@ -3,7 +3,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/total.png) |
 | :--- | :--- | :--- | 
 | <code><b>Map explored</b></code> | <code><i>current</i><b>%</b></code> | - |
-| <code><b>Maps started</b></code> | - | <code><i>total</i></code> |
+| <code><b>Maps started</b></code> | <code><b>1</b></code> | <code><i>total</i></code> |
 | <code><b>Maps completed</b></code> | - | <code><i>total</i></code> |
 | <code><b>Games saved</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Favorite skill level</b></code><br><br><br><br><br> | -<br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> |
