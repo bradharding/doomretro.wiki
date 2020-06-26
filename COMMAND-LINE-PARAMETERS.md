@@ -1,3 +1,5 @@
+The following parameters may be entered on the command-line when loading *DOOM Retro*.
+
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/parameter.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :---
 <code><b>–blockmap</b></code>       |Forces the blockmap of every map to be rebuilt when<br>loaded.
