@@ -41,6 +41,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>fade</b></code> | <code><b>on</b></code> | Toggles fading when transitioning between some screens.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -143,7 +144,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
-<code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between screens.
+<code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between some screens.
 
 <br>
 <br>
