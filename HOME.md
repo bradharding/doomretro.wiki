@@ -66,7 +66,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Keyboard support is improved:
   - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
   - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”.
-- [x] Support has been added for *DirectInput* and *XInput* gamepads:
+- [x] Support has been added for [*DirectInput*](https://docs.microsoft.com/previous-versions/windows/desktop/ee416842(v=vs.85)) and [*XInput*](https://docs.microsoft.com/windows/win32/xinput/getting-started-with-xinput) gamepads:
   - [x] *XInput* gamepads vibrate when the player is injured, fires their weapon, or a barrel explodes nearby,
   - [x] Gamepads can be connected in the middle of a game.
 - [x] There is improved mouse support:
