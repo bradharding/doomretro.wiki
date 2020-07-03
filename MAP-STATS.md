@@ -18,13 +18,13 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pickups</b></code> | <code><i>pickups</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
-| <code><b>Lines</b></code> | <code><i>lines</i></code> |
-| <code><b>Sides</b></code> | <code><i>sides</i></code> |
+| <code><b>Linedefs</b></code> | <code><i>lines</i></code> |
+| <code><b>Sidedefs</b></code> | <code><i>sides</i></code> |
 | <code><b>Vertices</b></code> | <code><i>vertices</i></code> |
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
-| <code><b>Node format</b></code> | <code><b>BSP</b></code>, <code><b>DeePBSP v4</b></code> or <code><b>ZDBSP (uncompressed)</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>BSP</b></code>, <code><b>DeePBSP v4</b></code> or <code><b>ZDBSP (uncompressed)</b></code> |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Inside/outside</b></code> | <code><i>inside</i><b>%/</b><i>outside</i><b>%</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret</i></code> |
