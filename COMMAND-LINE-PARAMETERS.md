@@ -2,9 +2,9 @@ Here is a list of parameters that may be entered on the command-line when loadin
 
 ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/parameter.png?raw=true) | ![](https://github.com/bradharding/www.doomretro.com/blob/master/wiki/description.png?raw=true)
 :--- | :---
-<code><b>–blockmap</b></code>       |Forces the blockmap of every map to be rebuilt when<br>loaded.
+<code><b>–blockmap</b></code>       |Forces the blockmap of every map to be rebuilt when loaded.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
-<code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM<br>extensions*](https://doomwiki.org/wiki/BEX) file.
+<code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game on a specific *DOOM II* expansion.
 <code><b>–fast</b></code>                |Enables fast monsters.
@@ -17,7 +17,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–nomusic</b></code>             |Disables music.
 <code><b>–nosfx</b></code>               |Disables sound effects.
 <code><b>–nosound</b></code>             |Disables music and sound effects.
-<code><b>–pistolstart</b></code>             |Forces the player to start each map with 100% health,<br>no armor, and only a pistol and 50 bullets.
+<code><b>–pistolstart</b></code>             |Forces the player to start each map with 100% health, no armor, and only a pistol and 50 bullets.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames will be saved and loaded.
 <code><b>–shotdir</b> <i>folder</i></code>      |Specifies where screenshots will be saved.
