@@ -11,7 +11,7 @@
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/contributors.png)
 
-Here is a list of people who have contributed to the development of *DOOM Retro* in some way over the years, whether it be by providing some code, reporting a bug or suggesting a feature:
+Here’s a list of people who have contributed to the development of *DOOM Retro* in some way over the years, whether it be by providing code, reporting a bug or suggesting a feature:
 
 **Adrian Piotr Gryko, ajs91, Alexey Lysiuk, AlexMax (Alex Mayfield), alfasketer, Alia Immortalis, AnotherLife/VGA, Anton, arneolavhal, arromdee, Auberginux, AXDOOMER (Alexandre-Xavier Labonté-Lamoureux), Beezle, Ben Paddon, bETAmEN, BionicLuke, Blitzy (Ryan Cook), brandleesee (Brandon Camilleri), Brewtal_Legend, brzegorz, bzzrak (Драган Поняшкин-Спаркс), CapnClever, Chamelenoel, ChampionHyena, Chris Greene, chungy (Mike Swanson), ConSiGno/sneakernets (Claude Freeman), cyan0s1s, Da Werecat, Dani Ventas, Darren Mason, Death Egg (Michael Jurich), DemonExterminator, derek57 (Ronald Lasmanowicz), derekmd (Derek MacDonald), devnexen (David Carlier), Doohnibor, Dragonsbrethren, drnooooo, Dugan Chen, DustArma, Fabian Greffrath, Fists_Akimbo, Fraggle (Simon Howard), FreaKzero, FrenchGuy, Gaerzi, garoto, Get Phobo, grawlinson (George Rawlinson), GuyNamedErick, HAK3180, Henito Kisou, HeyItsLollie, Hoodie, Iain Macfarlane, ice44 (Michael), Im TPhentr, Jason Carlough, Jeff Doggett, jewellds, jmickle66666666 (Jazz Mickle), Jon Krazov, Joshua Savarese, Julia Nechaevsky, Juza, Kaan88, kb1, Khorus, Killer5, kohijin, Kroc Camen, L3gend, lagz89, LazyLazurus (Jonathan Bergeron), Lemonjack, Lila Feuer, Linguica (Andrew Stine), Lord_Kane, Luis Antonio, Luke-Nukem (Luke Jones), lunixoid (Roman Kalashnikov), Manuel-K, Mati9319 (Mateusz Rzempołuch), maxmanium, mfrancis95 (Michael Francis), Misha Druzik, 倉敷楠花 (Nanka Kurashiki), Nathan Varner, Noiser, Noxat, ozy24, P41R47 (Pablo Martin), Phobos Anomaly (Tim Woodacre), phredreeke, Plat1num, Psycho Rockter, RamessesXIII, rnasshat, ryan-sg (Ryan Freeman), seed, segfault, sgt dopey, Shockwave_S08, simc2, Spowmtom, Steampunkery, stupacshakur, sylux, Tea&Cakes, TheLonerD, Thomas Dutra, Tohan Marchand, toshiaki2115, TurboGurra, UNERXAi, Urthar (Stephen Wadsworth), Vados, valkiriforce, vanfanel (Manuel Alfayate Corchete), vesperas, viggles (Alun Bestor), xDShot, xvz0 and Zodomaniac.**
 
@@ -54,7 +54,7 @@ Here is a list of people who have contributed to the development of *DOOM Retro*
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/libraries-utilized.png)
 
-*Simple DirectMedia Layer (SDL)* by Sam Lantinga et al.
+*Simple DirectMedia Layer (SDL)* by Sam Lantinga and others.
 
 *SDL_image* by Sam Lantinga and Mattias Engdegård.
 
