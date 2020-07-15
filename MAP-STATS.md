@@ -20,7 +20,7 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
 | <code><b>Linedefs</b></code> | <code><i>linedefs</i></code> |
 | <code><b>Sidedefs</b></code> | <code><i>sidedefs</i></code> |
-| <code><b>Vertices</b></code> | <code><i>vertices</i></code> |
+| <code><b>Vertexes</b></code> | <code><i>vertexes</i></code> |
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
