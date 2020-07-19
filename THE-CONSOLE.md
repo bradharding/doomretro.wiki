@@ -18,7 +18,7 @@ While the console is open, there are a few controls that have special functions:
 <kbd>HOME</kbd> | Moves the caret to the start of the input, or scrolls to the top of the console.
 <kbd>END</kbd> | Moves the caret to the end of the input, or scrolls to the end of the console.
 <kbd>SHIFT</kbd> + <kbd>HOME</kbd> / <kbd>END</kbd> | Selects all the text to the left/right of the caret in the input.
-<kbd>TAB</kbd> or <kbd>SHIFT</kbd> + <kbd>TAB</kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br><br><br> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS), [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) or one of their parameters and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all other matches until you find the one you want.
+<kbd>TAB</kbd> or <kbd>SHIFT</kbd> + <kbd>TAB</kbd> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS), [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) or one of their parameters and then press the <kbd>TAB</kbd> key to use the autocomplete feature. This will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd>TAB</kbd> to cycle through all other matches until you find the one you want.
 <kbd>~</kbd> | Closes the console and returns to the game.
 
 <br>
