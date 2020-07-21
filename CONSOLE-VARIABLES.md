@@ -23,7 +23,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>am_teleportercolor</b></code> | <code><b>184</b></code> | The color of teleporters in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with no change in height (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of one-sided walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently equipped weapon.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
