@@ -6,7 +6,7 @@ Stats about the current map can be displayed by entering the <code><b>mapstats</
 | [<code><b>Expansion</b></code>] | [<code><b><i>Hell On Earth</i></b></code> or <code><b><i>No Rest For The Living</i></b></code> <code><b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b></code>] |
 | [<code><b>Map</b></code>] | [<code><i>map</i> <b>of</b> <i>total</i></code>[ <code><b>(secret)</b></code>]] |
 | [<code><b>Title</b></code>] | [<code><i>title</i></code>] |
-| [<code><b>Alternate Title</b></code>] | [<code><i>title</i></code>] |
+| [<code><b>Alternative Title</b></code>] | [<code><i>title</i></code>] |
 | [<code><b>Author</b></code>] | [<code><i>author</i></code>] |
 | [<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
 | <code><b>IWAD</b></code> | <code><i>filename</i><b>.wad</b></code>[ <code><b><i>(BFG Edition)</i></b></code>] |
