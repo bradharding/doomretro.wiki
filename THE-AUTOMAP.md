@@ -11,7 +11,7 @@ While the automap is open, there are a few controls that have special functions:
 <kbd>F</kbd>                                         | Toggles follow mode.
 <kbd>R</kbd>                                         | Toggles rotate mode.
 <kbd>G</kbd>                                         | Toggles the grid.
-<kbd>M</kbd>                                         | Marks a spot.
+<kbd>M</kbd>                                         | Adds a mark.
 <kbd>C</kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
 <kbd>0</kbd>                                         | Toggles full zoom.
 <kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
