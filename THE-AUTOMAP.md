@@ -6,16 +6,16 @@ While the automap is open, there are a few controls that have special functions:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
-<kbd>TAB</kbd>                                       | Closes the automap.
-<kbd>+</kbd> / <kbd>&ndash;</kbd>                    | Zooms in/out.
-<kbd>F</kbd>                                         | Toggles follow mode.
-<kbd>R</kbd>                                         | Toggles rotate mode.
-<kbd>G</kbd>                                         | Toggles the grid.
-<kbd>M</kbd>                                         | Adds a mark.
-<kbd>C</kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
-<kbd>0</kbd>                                         | Toggles full zoom.
-<kbd>&uarr;</kbd> / <kbd>&darr;</kbd> / <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
-<kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> | Pans around the map.<sup>[2](#2)</sup>
+<kbd><b>TAB</b></kbd>                                       | Closes the automap.
+<kbd><b>+</b></kbd> / <kbd><b>&ndash;</b></kbd>                    | Zooms in/out.
+<kbd><b>F</b></kbd>                                         | Toggles follow mode.
+<kbd><b>R</b></kbd>                                         | Toggles rotate mode.
+<kbd><b>G</b></kbd>                                         | Toggles the grid.
+<kbd><b>M</b></kbd>                                         | Adds a mark.
+<kbd><b>C</b></kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
+<kbd><b>0</b></kbd>                                         | Toggles full zoom.
+<kbd><b>&uarr;</b></kbd> / <kbd><b>&darr;</b></kbd> / <kbd><b>&larr;</b></kbd> / <kbd><b>&rarr;</b></kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
+<kbd><b>W</b></kbd> / <kbd><b>A</b></kbd> / <kbd><b>S</b></kbd> / <kbd><b>D</b></kbd> | Pans around the map.<sup>[2](#2)</sup>
 
 <br>
 <br>
