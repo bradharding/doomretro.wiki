@@ -15,16 +15,16 @@
 
 The following additional entries are supported in <code><b>Thing</b></code> blocks:
 
-&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
-:--- | :--- | :---
-<b>1.</b> | <code><b>Gib&nbsp;health</b></code> | -
-<b>2.</b> | <code><b>Dropped&nbsp;item</b></code> | -
-<b>3.</b> | <code><b>Pickup&nbsp;width</b></code> | -
-<b>4.</b> | <code><b>Projectile&nbsp;pass&nbsp;height</b></code> | -
-<b>5.</b> | <code><b>Retro&nbsp;bits</b></code> | Can be set to one or more of the following flags: <code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_REDTOGREEN_33</b></code>, <code><b>TRANSLUCENT_REDTOBLUE_33</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>TRANSLUCENT</b></code>, <code><b>GREENTORED</b></code>, <code><b>REDTOBLUE</b></code>, <code><b>FLOATBOB</b></code>, <code><b>MIRRORED</b></code>, <code><b>FALLING</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>FEETARECLIPPED</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>BLOOD</b></code>, <code><b>DONTMAP</b></code>, <code><b>SMOKETRAIL</b></code>, <code><b>CRUSHABLE</b></code>, <code><b>MASSACRE</b></code>, <code><b>DECORATION</b></code>, <code><b>DONTDRAW</b></code> and <code><b>MONSTERMISSILE</b></code>
-<b>6.</b> | <code><b>Fullbright</b></code> | -
-<b>7.</b> | <code><b>Blood</b></code> | -
-<b>8.</b> | <code><b>Shadow&nbsp;offset</b></code> | -
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
+:--- | :---
+<code><b>Gib&nbsp;health</b></code> | -
+<code><b>Dropped&nbsp;item</b></code> | -
+<code><b>Pickup&nbsp;width</b></code> | -
+<code><b>Projectile&nbsp;pass&nbsp;height</b></code> | -
+<code><b>Retro&nbsp;bits</b></code> | Can be set to one or more of the following flags: <code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_REDTOGREEN_33</b></code>, <code><b>TRANSLUCENT_REDTOBLUE_33</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>TRANSLUCENT</b></code>, <code><b>GREENTORED</b></code>, <code><b>REDTOBLUE</b></code>, <code><b>FLOATBOB</b></code>, <code><b>MIRRORED</b></code>, <code><b>FALLING</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>FEETARECLIPPED</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>BLOOD</b></code>, <code><b>DONTMAP</b></code>, <code><b>SMOKETRAIL</b></code>, <code><b>CRUSHABLE</b></code>, <code><b>MASSACRE</b></code>, <code><b>DECORATION</b></code>, <code><b>DONTDRAW</b></code> and <code><b>MONSTERMISSILE</b></code>
+<code><b>Fullbright</b></code> | -
+<code><b>Blood</b></code> | -
+<code><b>Shadow&nbsp;offset</b></code> | -
 
 <br>
 <br>
@@ -37,23 +37,23 @@ The following additional entries are supported in <code><b>Thing</b></code> bloc
 
 Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i>y</i>|<b>MAP</b><i>xy</i> <b>"</b><i>mapname</i><b>"</b></code> and then one or more of the following:
 
-&nbsp; | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
-:--- | :--- | :---
-<b>1.</b> | <code><b>AUTHOR</b> <i>string</i></code> | -
-<b>2.</b> | <code><b>LIQUID</b> <i>flatname</i></code> | -
-<b>3.</b> | <code><b>MUSIC</b> <i>lumpname</i></code> | -
-<b>4.</b> | <code><b>MUSICCOMPOSER</b> <i>string</i></code> | -
-<b>5.</b> | <code><b>MUSICTITLE</b> <i>string</i></code> | -
-<b>6.</b> | <code><b>NEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
-<b>7.</b> | <code><b>NOBRIGHTMAP</b> <i>texturename</i></code> | -
-<b>8.</b> | <code><b>NOJUMP</b></code> | -
-<b>9.</b> | <code><b>NOLIQUID</b> <i>flatname</i></code> | -
-<b>10.</b> | <code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code> | -
-<b>11.</b> | <code><b>PAR</b> <i>partime</i></code> | -
-<b>12.</b> | <code><b>PISTOLSTART</b></code> | -
-<b>13.</b> | <code><b>SECRETNEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
-<b>14.</b> | <code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code> | -
-<b>15.</b> | <code><b>TITLEPATCH</b> <i>patchname</i></code> | -
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
+:--- | :---
+<code><b>AUTHOR</b> <i>string</i></code> | -
+<code><b>LIQUID</b> <i>flatname</i></code> | -
+<code><b>MUSIC</b> <i>lumpname</i></code> | -
+<code><b>MUSICCOMPOSER</b> <i>string</i></code> | -
+<code><b>MUSICTITLE</b> <i>string</i></code> | -
+<code><b>NEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
+<code><b>NOBRIGHTMAP</b> <i>texturename</i></code> | -
+<code><b>NOJUMP</b></code> | -
+<code><b>NOLIQUID</b> <i>flatname</i></code> | -
+<code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code> | -
+<code><b>PAR</b> <i>partime</i></code> | -
+<code><b>PISTOLSTART</b></code> | -
+<code><b>SECRETNEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
+<code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code> | -
+<code><b>TITLEPATCH</b> <i>patchname</i></code> | -
 
 <br>
 <br>
