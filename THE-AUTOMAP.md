@@ -15,6 +15,7 @@ While the automap is open, there are a few controls that have special functions:
 <kbd><b>C</b></kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
 <kbd><b>0</b></kbd>                                         | Toggles full zoom.
 <kbd><b>&uarr;</b></kbd> / <kbd><b>&darr;</b></kbd> / <kbd><b>&larr;</b></kbd> / <kbd><b>&rarr;</b></kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
+<kbd><b>W</b></kbd> / <kbd><b>A</b></kbd> / <kbd><b>S</b></kbd> / <kbd><b>D</b></kbd> | <a name="pans"></a>Pans around the map.<sup>[2](#2)</sup>
 
 <br>
 <br>
