@@ -44,7 +44,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>MUSIC</b> <i>lumpname</i></code> | -
 <code><b>MUSICCOMPOSER</b> <i>string</i></code> | -
 <code><b>MUSICTITLE</b> <i>string</i></code> | -
-<code><b>NEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
+<code><b>NEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | -
 <code><b>NOBRIGHTMAP</b> <i>texturename</i></code> | -
 <code><b>NOJUMP</b></code> | -
 <code><b>NOLIQUID</b> <i>flatname</i></code> | -
