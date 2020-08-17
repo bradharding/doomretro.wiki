@@ -33,7 +33,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map.
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
-- [x] Objects are partially submerged and bob up and down when in liquid, and the player’s view is lowered.
+- [x] Objects are partially submerged and bob up and down, and the player’s view is lowered, when in liquid.
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
 - [x] Corpses react to splash damage from nearby rockets and barrel explosions, and smear blood on the floor as they slide about.
