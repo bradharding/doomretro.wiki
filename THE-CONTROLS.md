@@ -1,6 +1,6 @@
 <br>
 
-The best way to play *DOOM Retro* is using both a mouse and keyboard. You can also play using just the keyboard, or a gamepad. Most controls may be changed by using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The best way to play *DOOM Retro* is using both a mouse and keyboard. You can also play using just the keyboard, or a gamepad. Most controls may be changed using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 <br>
 <br>
