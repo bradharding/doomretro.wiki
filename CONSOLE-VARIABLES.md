@@ -63,6 +63,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>melt</b></code> | <code><b>on</b></code> | Toggles melting when transitioning between some screens.
 <code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -144,7 +145,6 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when dropping from a greater height.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when fired.
-<code><b>wipe</b></code> | <code><b>on</b></code> | Toggles wiping when transitioning between some screens.
 
 <br>
 <br>
