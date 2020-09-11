@@ -33,7 +33,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 | | <code><i>current</i> <b>shells</b></code> | <code><i>total</i> <b>shells</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Armor</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Health</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
-| <code><b>Secrets revealed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Secrets found</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Time played</b></code> | <code><i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i></code> | <code><i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i></code> |
 | <code><b>Damage inflicted</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
 | <code><b>Damage received</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
