@@ -25,7 +25,7 @@ The following additional entries are supported in <code><b>Thing</b></code> bloc
 <code><b>Fullbright</b></code> | -
 <code><b>Blood</b></code> | -
 <code><b>Shadow&nbsp;offset</b></code> | -
-<code><b>Name1</b>&#124;<b>Plural1</b></code> | The name used in obituaries in the console, and as a parameter for the <code><b>spawn</b></code> CCMD.
+<code><b>Name1</b></code> | The name used in obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE), and as a parameter for the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
 
 <br>
 <br>
