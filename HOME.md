@@ -21,8 +21,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer, and each frame is scaled up onto the screen using hardware acceleration with either the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://docs.microsoft.com/windows/win32/direct3d) APIs.
 - [x] A 16:10 widescreen mode with a choice of two different heads-up displays.
-- [x] Windowed and fullscreen modes, switchable at any time by pressing <kbd>ALT</kbd> + <kbd>ENTER</kbd>.
-- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing the <kbd>~</kbd> key, where all messages are displayed and all settings may be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
+- [x] Windowed and fullscreen modes, switchable at any time by pressing <kbd><b>ALT</b></kbd> + <kbd><b>ENTER</b></kbd>.
+- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing the <kbd><b>~</b></kbd> key, where all messages are displayed and all settings may be changed, keeping the options menu uncluttered and consistent with the original *DOOM*.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MUS, MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
@@ -65,8 +65,8 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] The majority of [“bugs” from the original *DOOM*](https://doomwiki.org/wiki/Engine_bug) have been fixed.
 - [x] A “vanilla” mode is available that allows you to easily compare the many but often subtle differences between *DOOM Retro* and the original *DOOM*.
 - [x] Keyboard support is improved:
-  - [x] The <kbd>W</kbd> / <kbd>A</kbd> / <kbd>S</kbd> / <kbd>D</kbd> keys are set by default,
-  - [x] The <kbd>CAPSLOCK</kbd> key can be used to “always run”.
+  - [x] The <kbd><b>W</b></kbd> / <kbd><b>A</b></kbd> / <kbd><b>S</b></kbd> / <kbd><b>D</b></kbd> keys are set by default,
+  - [x] The <kbd><b>CAPSLOCK</b></kbd> key can be used to “always run”.
 - [x] Support has been added for [*DirectInput*](https://docs.microsoft.com/previous-versions/windows/desktop/ee416842(v=vs.85)) and [*XInput*](https://docs.microsoft.com/windows/win32/xinput/getting-started-with-xinput) gamepads:
   - [x] *XInput* gamepads vibrate when the player is injured, fires their weapon, or a barrel explodes nearby,
   - [x] Gamepads can be connected in the middle of a game.
@@ -84,7 +84,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP):
   - [x] The automap updates dynamically as the player moves about the map,
   - [x] The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
-  - [x] A rotate mode can be toggled on or off using the <kbd>R</kbd> key, 
+  - [x] A rotate mode can be toggled on or off using the <kbd><b>R</b></kbd> key, 
   - [x] Thing triangles are scaled based on the sizes of the things they represent,
   - [x] Solid walls are twice as wide and are drawn over other lines,
   - [x] Secrets are drawn correctly as they are discovered by the player,
