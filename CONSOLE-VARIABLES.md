@@ -86,8 +86,8 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_dither</b></code> | <code><b>off</b></code> | Toggles dithering of [<i>BOOM</i>](https://doomwiki.org/wiki/Boom)-compatible translucent wall textures.
-<a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing of mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
-<code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing of sprite offsets.
+<a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing the mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
+<code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <code><b>r_fov</b></code> | <code><b>90</b></code> | The player’s field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
