@@ -41,13 +41,15 @@ Here’s a list of people who have contributed to the development of *DOOM Retro
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bundled-content.png)
 
-*E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero.
+*E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero. Bundled with express permission.
 
-<b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes.
+<b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes. Released under the Creative Commons (BY 3.0) license.
 
-<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on “Mr Dog_01.wav” by apolloaiello.
+<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on “Mr Dog_01.wav” by apolloaiello. Released under the Creative Commons (CC0 1.0 Universal) license.
 
-<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on “DogYelp.wav” by TobiasKosmos.
+<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on “DogYelp.wav” by TobiasKosmos. Released under the Creative Commons (BY 3.0) license.
+
+*DOOM* widescreen modding assets. Available under license by Bethesda.
 
 <br>
 <br>
