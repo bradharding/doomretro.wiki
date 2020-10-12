@@ -40,7 +40,7 @@ Here is a complete list of *DOOM Retro’s* console variables (CVARs). To see th
 <code><b>crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
-<code><b>facebackcolor</b></code> | <code><b>none</b></code> | The color behind the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>facebackcolor</b></code> | <code><b>none</b></code> | The background color of the player’s face in the status bar (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
