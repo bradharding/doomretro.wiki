@@ -43,7 +43,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
 - [x] The various limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
-- [x] *DeHackEd* support has been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699, and named `DSFRE000` to `DSFRE199`). This feature has since been adopted by a number of other *DOOM* source ports.
+- [x] *DeHackEd* support has been extended to allow for 2,910 additional states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699, and named `DSFRE000` to `DSFRE199`). This feature has since been adopted by a number of other *DOOM* source ports.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is partial support for <code><b>UMAPINFO</b></code> lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which is automatically loaded if found).
