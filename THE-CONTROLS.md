@@ -41,7 +41,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd>                   | Moves back.
 <kbd><b>&larr;</b></kbd>                                    | Turns left.
 <kbd><b>&rarr;</b></kbd>                                    | Turns right.
-<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Runs forward/back/left/right.
+<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Runs.
 <kbd><b>CAPSLOCK</b></kbd>                                  | Toggles always run mode.
 <kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Strafes left.
 <kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Strafes right.
