@@ -71,7 +71,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] *XInput* gamepads vibrate when the player is injured, fires their weapon, or a barrel explodes nearby,
   - [x] Gamepads can be connected in the middle of a game.
 - [x] There is improved mouse support:
-  - [x] A higher mouse sensitivity is allowed,
+  - [x] A higher mouse sensitivity is possible,
   - [x] Vertical mouse movement is disabled by default,
   - [x] The mousewheel can be used to change weapons,
   - [x] A mouselook feature where the vertical position of the player’s weapon is updated dynamically.
