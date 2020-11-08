@@ -84,6 +84,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen and others
 &nbsp; | [*TNT Revilution*](https://www.doomworld.com/idgames/levels/doom2/megawads/tntr)|Jaws in Space and others
 &nbsp; | [*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|The_trigger
+&nbsp; | [*Trihard*](https://www.doomworld.com/forum/topic/117797/)|Szymanski
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/u.png) | [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/v.png) | [*Valiant*](https://www.doomworld.com/idgames/?file=levels/doom2/Ports/megawads/valiant)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Vanguard*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vanguard)|Paul “skillsaw” DeBruyne
