@@ -91,7 +91,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] The [path](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-PLAYERS-PATH) the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and player messages.
 - [x] Screenshots have been enhanced:
-  - [x] Screenshots can be taken at any time using the <kbd>PRINTSCREEN</kbd> key,
+  - [x] Screenshots can be taken at any time using the <kbd><b>PRINTSCREEN</b></kbd> key,
   - [x] Screenshots are saved as PNGs instead of the now obsolete PCX format,
   - [x] Screenshots are the same size as the screen,
   - [x] There is no limit to the number of screenshots that can be taken.
