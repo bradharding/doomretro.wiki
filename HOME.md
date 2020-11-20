@@ -41,7 +41,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be changed.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
-- [x] A low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
+- [x] There is a low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
 - [x] The various limits of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for 2,910 additional states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699, and named <code><b>DSFRE000</b></code> to <code><b>DSFRE199</b></code>). These extensions have since been adopted by a number of other *DOOM* source ports.
