@@ -153,7 +153,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the current
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#am_followmode)</sup>This CVAR is reset to its default at the start of each map.<br>
-<a name="2"></a><sup>[2](#autoload)</sup>This CVAR has no effect when the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
+<a name="2"></a><sup>[2](#autoload)</sup>This CVAR has no effect while the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) is used.<br>
 <a name="3"></a><sup>[3](#gametime)</sup>This CVAR is read-only.<br>
 <a name="4"></a><sup>[4](#r_fixmaperrors)</sup>Changing this CVAR won’t be effective until the next map.<br>
 <a name="5"></a><sup>[5](#vid_showfps)</sup>This CVAR is reset during startup.
