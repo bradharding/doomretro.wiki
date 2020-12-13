@@ -57,7 +57,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the current
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
-<code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder where an IWAD was last opened.
+<code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder of the last IWAD to be opened.
 <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button for the <code><b>+use</b></code> action.
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
