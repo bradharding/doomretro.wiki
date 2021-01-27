@@ -34,13 +34,25 @@ The next time *DOOM Retro* is run, the folder that you last navigated to will op
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-command-line.png)
 
 Alternatively, you may want to create shortcuts for each WAD in your collection. To do this, right-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe</b></code> and then click “Create shortcut”. A new file called <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
+
+<b>
+
 ```
 doomretro.exe -iwad C:\DOOM\doom.wad
 ```
+
+</b>
+
 To load a PWAD as well, use the <code><b>–file</b></code> command-line parameter, like in the following example:
+
+<b>
+
 ```
-doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\wads\brigandine.wad
+doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Users\brad\Downloads\brigandine.wad
 ```
+
+</b>
+
 Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Retro*.
 
 <br>
