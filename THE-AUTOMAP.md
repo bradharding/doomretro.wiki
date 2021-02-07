@@ -2,7 +2,7 @@ The automap is a top-down representation of the current map, and the player’s 
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap1.png)
 
-While the automap is open, there are a few controls that have special functions:
+While the automap is open, there are a few additional controls that can be used:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
