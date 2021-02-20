@@ -2,6 +2,8 @@ The automap is a top-down representation of the current map, and the player’s 
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap1.png)
 
+Red lines indicate solid walls, brown lines indicate a change in the floor’s height, and yellow lines indicate a change in the ceiling’s height.
+
 While the automap is open, there are a few additional controls that can be used:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
