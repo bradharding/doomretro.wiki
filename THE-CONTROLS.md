@@ -42,7 +42,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>&larr;</b></kbd> | Turns the player to their left.
 <kbd><b>&rarr;</b></kbd> | Turns the player to their right.
 <kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Causes the player to run instead of walk.
-<kbd><b>CAPSLOCK</b></kbd> | Toggles “always run mode”.
+<kbd><b>CAPSLOCK</b></kbd> | Toggles the player to always run instead of walk.
 <kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Causes the player to strafe to their left.
 <kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Causes the player to strafe to their right.
 <kbd><b>CTRL</b></kbd> | Fires the player’s currently equipped weapon.
