@@ -21,7 +21,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–respawn</b></code>          |Enables respawning monsters.
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames will be saved and loaded.
 <code><b>–shotdir</b> <i>folder</i></code>      |Specifies where screenshots will be saved.
-<code><b>–skill</b> <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
+<code><b>–skill</b>[<b>level</b>] <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
 <code><b>–timer</b> <i>minutes</i></code>       |Specifies a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game in a specific map.
