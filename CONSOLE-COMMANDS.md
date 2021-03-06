@@ -3,7 +3,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/ccmd.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
 <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
-<a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[<b>+</b><i>[action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b></code><br><code><i>command</i> …<b>”</b>]]</code> | Binds an <b>+</b>[<i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
+<a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#CONTROL)</i>&nbsp;[[<b>+</b><i>action](#ACTION)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b></code><br><code><i>command</i> …<b>”</b>]]</code> | Binds an [<b>+</b><i>action</i>](#ACTION) or string of <i>commands</i> to a [<i>control</i>](#CONTROL).<sup>[1](#1)</sup>
 <code><b>bindlist</b></code> | Lists all bound controls.
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
@@ -47,7 +47,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>teleport</b> <i>x</i> <i>y</i>[ <i>z</i>]</code> | Teleports the player to (<i>x</i>,<i>y</i>,<i>z</i>) in the current map.
 <code><b>thinglist</b></code> | Lists all things in the current map.
 <code><b>timer</b> <i>minutes</i></code> | Sets a timer for each map.
-<code><b>unbind</b> <i>[control](#CONTROL)</i>&#124;<b>+</b>[<i>action</i>](#ACTION)</code> | Unbinds the <b>+</b><i>[action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
+<code><b>unbind</b> <i>[control](#CONTROL)</i>&#124;[<b>+</b><i>action</i>](#ACTION)</code> | Unbinds the [<b>+</b><i>action](#ACTION)</i> from a <i>[control](#CONTROL)</i>.
 <a name="vanilla"></a><code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
 <br>
