@@ -64,7 +64,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the current
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
-<code><b>messages</b></code> | <code><b>off</b></code> | Toggles player messages.
+<code><b>messages</b></code> | <code><b>on</b></code> | Toggles player messages.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>playergender</b></code> | <code><b>male</b></code> | The gender identity of the player (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
