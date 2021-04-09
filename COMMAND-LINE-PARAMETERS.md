@@ -20,7 +20,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–pistolstart</b></code>             |Forces the player to start each map with 100% health, no armor, and only a pistol and 50 bullets.
 <code><b>–respawn</b></code>          |Enables respawning monsters.
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames will be saved and loaded.
-<code><b>–shotdir</b> <i>folder</i></code>      |Specifies where screenshots will be saved.
+<code><b>–shot</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where screenshots will be saved.
 <code><b>–skill</b>[<b>level</b>] <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
 <code><b>–timer</b> <i>minutes</i></code>       |Specifies a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
