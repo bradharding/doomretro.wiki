@@ -41,7 +41,7 @@ Here’s a list of people who have contributed to the development of *DOOM Retro
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bundled-content.png)
 
-*E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero. Bundled with his express permission.
+[*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero. Bundled with his express permission.
 
 <b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes. Released under the *Creative Commons (BY 3.0)* license.
 
