@@ -43,13 +43,13 @@ Here’s a list of people who have contributed to the development of *DOOM Retro
 
 [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero. Bundled with his express permission.
 
-<b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by Nash Muhandes. Released under the *Creative Commons (BY 3.0)* license.
+<b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by [Nash Muhandes](https://forum.zdoom.org/viewtopic.php?f=59&t=58035). Released under the [*Creative Commons (BY 3.0)*](https://creativecommons.org/licenses/by/3.0/) license.
 
-<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on “Mr Dog_01.wav” by apolloaiello. Released under the *Creative Commons (CC0 1.0 Universal)* license.
+<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on [“Mr Dog_01.wav”](http://freesound.org/people/apolloaiello/sounds/276267/) by apolloaiello. Released under the [*Creative Commons (CC0 1.0 Universal)*](http://creativecommons.org/publicdomain/zero/1.0/) license.
 
-<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on “DogYelp.wav” by TobiasKosmos. Released under the *Creative Commons (BY 3.0)* license.
+<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on [“DogYelp.wav”](http://freesound.org/people/TobiasKosmos/sounds/163280/) by TobiasKosmos. Released under the [*Creative Commons (BY 3.0)*](https://creativecommons.org/licenses/by/3.0/) license.
 
-*DOOM* widescreen modding assets. Available under license by Bethesda.
+[*DOOM* widescreen modding assets](https://bethesda.net/en/game/doom-widescreen-mods). Available under license by Bethesda.
 
 <br>
 <br>
