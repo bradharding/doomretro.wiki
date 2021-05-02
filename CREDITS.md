@@ -20,10 +20,6 @@ Here’s a list of people who have contributed to the development of *DOOM Retro
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/code-also-utilized-from.png)
 
-*Heretic* by Raven Software.
-
-*Hexen* by Raven Software.
-
 *Marine’s Best Friend (MBF)* by Lee Killough.
 
 *Smack My Marine Up (SMMU)* by Simon Howard.
