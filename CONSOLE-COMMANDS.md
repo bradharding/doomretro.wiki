@@ -35,8 +35,8 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>print “</b><i>message</i><b>”</b></code> | Prints a player “<i>message</i>”.
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
 <code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health when below 100%.
-<code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default.
-<code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their defaults.
+<code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default value.
+<code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their default values.
 <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
 <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
 <code><b>restartmap</b></code> | Restarts the current map.
@@ -47,6 +47,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>teleport</b> <i>x</i> <i>y</i>[ <i>z</i>]</code> | Teleports the player to (<i>x</i>,<i>y</i>,<i>z</i>) in the current map.
 <code><b>thinglist</b></code> | Lists all things in the current map.
 <code><b>timer</b> <i>minutes</i></code> | Sets a timer for each map.
+<code><b>toggle</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Toggles a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> between <code><b>on</b></code> and <code><b>off</b></code>.
 <code><b>unbind</b> <i>[control](#CONTROLS)</i>&#124;[<b>+</b><i>action</i>](#ACTIONS)</code> | Unbinds the [<b>+</b><i>action](#ACTIONS)</i> from a <i>[control](#CONTROLS)</i>.
 <a name="vanilla"></a><code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 
