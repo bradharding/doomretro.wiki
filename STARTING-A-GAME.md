@@ -43,7 +43,7 @@ doomretro.exe -iwad C:\DOOM\doom.wad
 
 </b>
 
-To load a PWAD as well, use the <code><b>–file</b></code> command-line parameter, like in the following example:
+To load a PWAD as well, use the <code><b>–file</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS), like in the following example:
 
 <b>
 
