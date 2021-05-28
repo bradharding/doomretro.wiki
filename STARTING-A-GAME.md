@@ -10,7 +10,7 @@ As with all *DOOM* source ports, *DOOM Retro* doesn’t come with the content yo
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/wadlauncher.png)
 
-The easiest way to start a game in *DOOM Retro* is to simply double-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe</b></code>. A dialog box will appear asking you “where’s all the data”. *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed, but if it doesn’t, please navigate to the correct folder yourself. Once there, select one of the following IWADs that *DOOM Retro* supports:
+The easiest way to start a game in *DOOM Retro* is to simply double-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe</b></code>. <a name="WAD"></a>A dialog box will appear asking you “where’s all the data”.<sup>[1](#1)</sup> *DOOM Retro* will do its best to find where *DOOM* or *DOOM II: Hell On Earth* has been installed, but if it doesn’t, please navigate to the correct folder yourself. Once there, select one of the following IWADs that *DOOM Retro* supports:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/iwad.png)|![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/game.png)
 :--- | :---
@@ -20,7 +20,7 @@ The easiest way to start a game in *DOOM Retro* is to simply double-click on <co
 <code><b>plutonia.wad</b></code>          |*Final DOOM: The Plutonia Experiment*
 <code><b>tnt.wad</b></code>               |*Final DOOM: TNT – Evilution*
 
-*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — built by diligent members of the *DOOM* community over the past 27 years. <a name="shareware"></a>All PWADs need one of the above IWADs in order to work.<sup>[1](#1)</sup> To open a PWAD, click on it, and then <kbd><b>CTRL</b></kbd>-click on the IWAD from the list above that it was designed for. With both WAD files selected, click the “Open” button.
+*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — built by diligent members of the *DOOM* community over the past 27 years. <a name="shareware"></a>All PWADs need one of the above IWADs in order to work.<sup>[2](#2)</sup> To open a PWAD, click on it, and then <kbd><b>CTRL</b></kbd>-click on the IWAD from the list above that it was designed for. With both WAD files selected, click the “Open” button.
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
@@ -62,4 +62,5 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#shareware)</sup>PWADs may not be loaded with *DOOM (Shareware)’s* IWAD.
+<a name="1"></a><sup>[1](#WAD)</sup>“WAD” is an acronym for “Where’s All the Data”.<br>
+<a name="2"></a><sup>[2](#shareware)</sup>PWADs may not be loaded with *DOOM (Shareware)’s* IWAD.
