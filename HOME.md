@@ -2,7 +2,7 @@
 <br>
 <br>
 
-*DOOM Retro* is the classic, refined *DOOM* source port for Windows PC. It represents how I like my *DOOM* to be today, in all its dark and gritty, unapologetically pixelated glory. I’ve strived in crafting a unique assemble of compelling features, while still respecting that classic, nostalgic *DOOM* experience many of us still hold dear.
+*DOOM Retro* is the classic, refined *DOOM* source port for Windows PC. It represents how I like my *DOOM* to be today, in all its dark and gritty, unapologetically pixelated glory. I’ve strived in crafting a unique ensemble of compelling features, while still respecting that classic, nostalgic *DOOM* experience many of us still hold dear.
 
 *DOOM Retro* has been under relentless, meticulous development since its debut on Tuesday, December 10, 2013 to commemorate *DOOM’s* 20th anniversary, and it has absolutely no intention of stopping. Its [source code](https://github.com/bradharding/doomretro) was originally forked from [*Chocolate DOOM*](https://github.com/chocolate-doom/chocolate-doom) but is now very much its own beast. It does include the usual enhancements you’ll find in those other *DOOM* source ports out there, but it also has many of its own cool and original ideas.
 
