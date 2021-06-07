@@ -25,7 +25,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>F8</b></kbd> | Toggles player messages on/off.
 <kbd><b>F9</b></kbd> | Quickloads a game.
 <kbd><b>F10</b></kbd>&nbsp;or&nbsp;<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>F4</b></kbd> | Quits *DOOM Retro*.
-<kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Changes the gamma correction level.
+<kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Decreases/increases the gamma correction level.
 <kbd><b>PAUSE</b></kbd> | Pauses the game.
 <kbd><b>PRINTSCREEN</b></kbd> | Takes a screenshot.
 <kbd><b>ALT</kbd> + <kbd><b>ENTER</b></kbd> | Toggles between fullscreen and a window.
