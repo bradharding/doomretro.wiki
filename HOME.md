@@ -21,7 +21,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] A resolution of 640×400 (twice that of the original *DOOM*), accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer.
 - [x] Every frame is scaled up onto the screen using hardware acceleration with either the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://docs.microsoft.com/windows/win32/direct3d) APIs.
-- [x] A widescreen mode, easily accessible at any time by pressing the <kbd><b>+</b></kbd> and <kbd><b>-</b></kbd> keys, with a choice of two different heads-up displays.
+- [x] A widescreen mode, easily accessible at any time by pressing the <kbd><b>+</b></kbd> and <kbd><b>&ndash;</b></kbd> keys, with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes, switchable at any time by pressing <kbd><b>ALT</b></kbd> + <kbd><b>ENTER</b></kbd>.
 - [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing the <kbd><b>~</b></kbd> key, where all messages are displayed and all settings may be changed.
 - [x] The framerate is uncapped.
