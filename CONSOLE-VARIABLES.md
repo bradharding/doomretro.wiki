@@ -30,7 +30,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
 <a name="autoload"><code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
 <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
-<code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down flights of stairs.
+<code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering the player’s weapon when firing.
 <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) background (<code><b>0</b></code> to <code><b>255</b></code>).
