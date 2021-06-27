@@ -7,7 +7,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>bindlist</b></code> | Lists all bound controls.
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
-<code><b>condump</b> [<i>filename</i><b>.txt</b>]</code> | Dumps the contents of the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
+<code><b>condump</b> [<i>filename</i>[<b>.txt</b>]]</code> | Dumps the contents of the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Lists all [console variables](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
 <code><b>endgame</b></code> | Ends a game.
 <code><b>exec</b> <i>filename</i><b>.cfg</b></code> | Executes a series of commands stored in a file.
