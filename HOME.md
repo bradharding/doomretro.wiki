@@ -8,7 +8,7 @@
 
 *DOOM Retro* is and will always be intentionally minimalistic in its approach, and does a few things differently. It supports all [vanilla](https://doomwiki.org/wiki/Doom_engine#Vanilla_Doom), [limit removing](https://doomwiki.org/wiki/Limit_removing), [*BOOM*](https://doomwiki.org/wiki/Boom) and [*MBF*](https://doomwiki.org/wiki/MBF)-compatible maps and mods. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support their recording or playback.
 
-*DOOM Retro* is single-player only, and runs under <a name="windowsxp"></a>*Windows XP*<sup>[1](#1)</sup> and above. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)), and released as [open source](https://en.wikipedia.org/wiki/Open_source) under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 100,000 or so lines of code are maintained in a public [*Git*](https://git-scm.com/) repository and compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community 2019*](https://www.visualstudio.com/vs/). (Although no support is provided, *DOOM Retro’s* source code may also be compiled under *Linux* and *macOS*.)
+*DOOM Retro* is single-player only. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)), and released as [open source](https://en.wikipedia.org/wiki/Open_source) under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 100,000 or so lines of code are maintained in a public [*Git*](https://git-scm.com/) repository and compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community 2019*](https://www.visualstudio.com/vs/). (Although no support is provided, *DOOM Retro’s* source code may also be compiled under *Linux* and *macOS*.)
 
 The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
@@ -108,6 +108,3 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 <br>
 <br>
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
-
-<a name="1"></a><sup>[1](#windowsxp)</sup>*Windows XP* requires *Service Pack 3*.
