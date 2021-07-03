@@ -39,7 +39,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] Corpses are randomly mirrored.
 - [x] Corpses react to splash damage from nearby rockets and barrel explosions, and smear blood on the floor as they slide about.
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
-- [x] The player’s field of view can be changed.
+- [x] The player’s field of view can be between 45&deg; and 135&deg;.
 - [x] There are 10 darker gamma correction levels to accommodate for today’s brighter LCD screens (with a darker gamma correction level of 0.90 set as the default).
 - [x] There is a low detail mode that emulates the original 320×200 resolution, but enhanced with SSAA (supersampling anti-aliasing).
 - [x] The various limits of the original *DOOM* are either raised or removed completely.
