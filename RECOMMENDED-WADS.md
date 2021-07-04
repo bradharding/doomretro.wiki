@@ -4,7 +4,8 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 :---: | :--- | :---
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/a.png) | [*Abandon*](https://www.doomworld.com/forum/topic/108251/)|Benjogami
 &nbsp; | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
-&nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
+&nbsp; | [*Ancient Aliens*](https://www.doomworld.com/forum/topic/123042/)|Doomer Boards
+&nbsp; | [*AUGER;ZENITH*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647/)|Eradrop
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/b.png) | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
