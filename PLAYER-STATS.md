@@ -7,8 +7,8 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Maps completed</b></code> | <code><b>0</b></code> | <code><i>total</i></code> |
 | <code><b>Games saved</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Favorite skill level</b></code><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> |
-| <code><b>Monsters killed by you</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| <code><b>Monsters killed by infighting</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Monsters killed by</b> <i>playername</i></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Monsters killed by infighting</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Arachnotrons killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Arch-viles killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Barons of Hell killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
