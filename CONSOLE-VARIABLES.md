@@ -87,7 +87,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
-<code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting on all textures and sprites.
+<code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
 <a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing the mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
