@@ -102,9 +102,17 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 
 <a name="SCREENSHOTS"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshots.png)
+<br>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot1.png)
+<br>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot2.png)
+<br>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot3.png)
+<br>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot4.png)
 <br>
 <br>
