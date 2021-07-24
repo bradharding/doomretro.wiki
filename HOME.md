@@ -114,6 +114,9 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <br>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshot4.png)
+
 <br>
 <br>
 <br>
+
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
