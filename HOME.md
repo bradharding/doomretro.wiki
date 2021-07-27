@@ -30,7 +30,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is spilled when shooting monsters.
 - [x] All blood spilled leaves permanent splats on the floor.
-- [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, spectres have partially invisible blood, and lost souls have no blood.
+- [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, and lost souls have no blood.
 - [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map using the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
