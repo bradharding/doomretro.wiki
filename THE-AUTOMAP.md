@@ -1,4 +1,4 @@
-The automap is a top-down representation of the current map, and the player’s position within it. It can be opened at any time during a game by pressing the <kbd><b>TAB</b></kbd> key.
+The automap is a top-down representation of the current map, and the player’s position within it. It may be opened at any time during a game by pressing the <kbd><b>TAB</b></kbd> key.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap1.png)
 
