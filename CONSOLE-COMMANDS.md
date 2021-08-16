@@ -75,7 +75,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 
 <i><a name="MONSTERS"></a>[monsters](#MONSTERS)</i> |
 ---------------------------------- |
-<code><b>arachnotron</b></code>, <code><b>archvile</b></code>, <code><b>baronofhell</b></code>, <code><b>cacodemon</b></code>, <code><b>commanderkeen</b></code>, <code><b>cyberdemon</b></code> <code><b>dog</b></code>, <code><b>heavyweapondude</b></code>, <code><b>hellknight</b></code>, <code><b>iconofsin</b></code>, <code><b>imp</b></code>, <code><b>lostsoul</b></code>, <code><b>mancubus</b></code>, <code><b>painelemental</b></code>, <code><b>pinkydemon</b></code>, <code><b>revenant</b></code>, <code><b>shotgunguy</b></code>, <code><b>spectre</b></code>, <code><b>spidermastermind</b></code>, <code><b>wolfensteinss</b></code>, <code><b>zombieman</b></code> |
+<code><b>arachnotron</b></code>, <code><b>archvile</b></code>, <code><b>baronofhell</b></code>, <code><b>cacodemon</b></code>, <code><b>commanderkeen</b></code>, <code><b>cyberdemon</b></code>, <code><b>dog</b></code>, <code><b>heavyweapondude</b></code>, <code><b>hellknight</b></code>, <code><b>iconofsin</b></code>, <code><b>imp</b></code>, <code><b>lostsoul</b></code>, <code><b>mancubus</b></code>, <code><b>painelemental</b></code>, <code><b>pinkydemon</b></code>, <code><b>revenant</b></code>, <code><b>shotgunguy</b></code>, <code><b>spectre</b></code>, <code><b>spidermastermind</b></code>, <code><b>wolfensteinss</b></code>, <code><b>zombieman</b></code> |
 
 <br>
 
