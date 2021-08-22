@@ -71,8 +71,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles the display of player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>playergender</b></code> | <code><b>male</b></code> | The gender identity of the player (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
-<code><b>playername</b></code> | <code><b>“you”</b></code> | The name of the player.
+<code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
+<code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkintensity</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by the player and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
