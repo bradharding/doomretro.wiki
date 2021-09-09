@@ -39,8 +39,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>con_backcolor</b></code> | <code><b>12</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) background (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>con_edgecolor</b></code> | <code><b>180</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) bottom edge (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when the player or monsters are killed.
-<code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles a crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
-<code><b>crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles the player’s crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
+<code><b>crosshaircolor</b></code> | <code><b>4</b></code> | The color of the player’s crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The background color of the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
