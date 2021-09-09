@@ -27,7 +27,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating no change in height (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_yellowdoorcolor</b></code> | <code><b>160</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) unlocked using a yellow keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo for the player’s currently equipped weapon.
+<code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo the player has for their currently equipped weapon.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
