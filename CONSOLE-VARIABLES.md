@@ -129,7 +129,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
-<code><b>units</b></code> | <code><b>imperial</b></code> | The units used by the <code><b>[mapstats](https://github.com/bradharding/doomretro/wiki/MAP-STATS)</b></code> and <code><b>[playerstats](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS)</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) (<code><b>imperial</b></code> or <code><b>metric</b></code>).
+<code><b>units</b></code> | <code><b>imperial</b></code> | The type of units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>4.2.2</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>10</b></code> to <code><b>1,000</b></code>). Interpolation is disabled when this CVAR is <code><b>35</b></code>.
