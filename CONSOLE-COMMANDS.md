@@ -43,7 +43,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>resurrect</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;<i>[monster](#MONSTERS)</i></code> | Resurrects the <code><b>player</b></code>, <code><b>all</b></code> monsters or a type of <i>[monster](#MONSTERS)</i>.
 <code><b>save</b>&nbsp;<i>filename</i><b>.save</b></code> | Saves the game to a file.
 <code><b>spawn</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTERS)</i>&#124;<i>[item](#ITEMS)</i></code> | Spawns a <i>[monster](#MONSTERS)</i> or <i>[item](#ITEMS)</i> in front of the player.
-<code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEMS)</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEMS)</i> from the player.
+<code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEMS)</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEMS)</i> away from the player.
 <code><b>teleport</b> <i>x</i> <i>y</i>[ <i>z</i>]</code> | Teleports the player to (<i>x</i>,<i>y</i>,<i>z</i>) in the current map.
 <code><b>thinglist</b></code> | Lists all things in the current map.
 <code><b>timer</b> <i>minutes</i></code> | Sets a timer for each map.
