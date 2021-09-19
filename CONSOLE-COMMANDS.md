@@ -34,7 +34,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>playerstats</b></code> | Shows [stats about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 <code><b>print</b> [<b>“</b>]<i>message</i>[<b>”</b>]</code> | Prints a player “<i>message</i>”.
 <code><b>quit</b></code> | Quits <i>DOOM Retro</i>.
-<code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health when below 100%.
+<code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the regeneration of the player’s health at 1% per second whenever it’s below 100%.
 <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default value.
 <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their default values.
 <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
