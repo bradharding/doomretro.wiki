@@ -1,4 +1,4 @@
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/based-on-works.png)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/based-on.png)
 
 *DOOM* by id Software.
 
