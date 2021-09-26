@@ -58,7 +58,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
-<code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
 <code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder of the current IWAD.
