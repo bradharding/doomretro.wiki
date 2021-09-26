@@ -85,7 +85,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats around corpses spawned when a map is loaded.
-<code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they dropped being nudged when the player or a monster walks over them.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
@@ -107,6 +106,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of each pixel when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
+<code><b>r_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and items the player can pick up being nudged when walked over.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
