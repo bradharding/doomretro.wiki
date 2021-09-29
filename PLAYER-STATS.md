@@ -26,6 +26,7 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Spectres killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Spider masterminds killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Zombiemen killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Monsters resurrected</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Barrels exploded</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Items picked up</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Ammo picked up</b></code> | <code><i>current</i> <b>bullets</b></code> | <code><i>total</i> <b>bullets</b></code> |
