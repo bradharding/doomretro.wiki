@@ -71,7 +71,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles the display of player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
-<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
@@ -148,7 +148,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened using the WAD launcher.<sup>[3](#3)</sup>
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
-<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs up and down when they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bouncing of the player’s weapon when they drop from a greater height.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoiling of the player’s weapon when they fire it.
 
