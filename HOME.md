@@ -54,7 +54,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
   - [x] [*Chex Quest*](https://doomwiki.org/wiki/Chex_Quest),
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/),
-  - [x] [*REKKR*](http://manbitesshark.com/).
+  - [x] [*REKKR*](http://manbitesshark.com/) and [*REKKR: Sunken Land*](https://store.steampowered.com/app/1715690/REKKR_Sunken_Land/).
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
