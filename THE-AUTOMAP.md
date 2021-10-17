@@ -44,7 +44,7 @@ The path the player takes around a map may be displayed by enabling the <code><b
 <br>
 <br>
 
-<a name="THE-PLAYERS-PATH"></a>
+<a name="PLAYER-STATS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
 The number of monsters the player has killed, the items they have picked up and the secrets they have found may be displayed by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
