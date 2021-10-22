@@ -55,7 +55,7 @@ Here’s a list of the default keyboard controls:
 <a name="USING-THE-MOUSE"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-mouse.png)
 
-Moving the mouse left or right will turn the player, and while also holding down the <kbd>ALT</kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
+Moving the mouse left or right will turn the player, and while also holding down the <kbd><b>ALT</b></kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
 The mouse may be used to look up and down by enabling the <code><b>mouselook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
