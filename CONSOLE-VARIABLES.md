@@ -75,7 +75,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-<code><b>r_berserkeffect</b></code> | <code><b>2</b></code> | The intensity of the effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
+<code><b>r_berserkeffect</b></code> | <code><b>4</b></code> | The intensity of the effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by the player and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
 <code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in the current map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
