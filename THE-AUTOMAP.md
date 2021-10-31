@@ -36,7 +36,7 @@ The automap may be shown on an external display by enabling the <code><b>am_exte
 <a name="THE-PLAYERS-PATH"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/the-players-path.png)
 
-The path the player takes around a map may be displayed by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The path the player takes, and the distance they travel, may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
@@ -47,7 +47,7 @@ The path the player takes around a map may be displayed by enabling the <code><b
 <a name="PLAYER-STATS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
-The number of monsters the player has killed, the items they have picked up and the secrets they have found may be displayed by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The number of monsters the player has killed, the items they have picked up and the secrets they have found may be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap4.png)
 
