@@ -75,7 +75,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-<code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
+<code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by the player and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
 <code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in the current map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
@@ -89,7 +89,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they drop being nudged when walked over.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
-<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the effect when the player is injured.
+<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when the player is injured.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
@@ -109,9 +109,9 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of each pixel when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
-<code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the effect when the player picks something up.
+<code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the yellow effect when the player picks something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
-<code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the effect when the player has a radiation shielding suit power-up.
+<code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect when the player has a radiation shielding suit power-up.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trails of smoke behind rockets fired by the player and cyberdemons.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
