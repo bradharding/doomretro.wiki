@@ -54,7 +54,8 @@ Stats about the player, both for the current map and an accumulative total, can 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>BFG-9000</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> |
 | <code><b>Favorite weapon</b></code><br><br><br><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>The fists</i></b></code><br> or <code><b><i>The chainsaw</i></b></code><br> or <code><b><i>The pistol</i></b></code><br> or <code><b><i>The shotgun</i></b></code><br> or <code><b><i>The super shotgun</i></b></code><br> or <code><b><i>The chaingun</i></b></code><br> or <code><b><i>The rocket launcher</i></b></code><br> or <code><b><i>The plasma rifle</i></b></code><br> or <code><b><i>The BFG-9000</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>The fists</i></b></code><br> or <code><b><i>The chainsaw</i></b></code><br> or <code><b><i>The pistol</i></b></code><br> or <code><b><i>The shotgun</i></b></code><br> or <code><b><i>The super shotgun</i></b></code><br> or <code><b><i>The chaingun</i></b></code><br> or <code><b><i>The rocket launcher</i></b></code><br> or <code><b><i>The plasma rifle</i></b></code><br> or <code><b><i>The BFG-9000</i></b></code> |
 | <a name="distancetraveled"></a><code><b>Distance traveled</b></code> | <code><i>current</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> | <code><i>total</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
-
+| <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>[Console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 <br>
 <br>
 <br>
