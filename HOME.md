@@ -46,7 +46,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for 2,910 additional states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699). These extensions have since been adopted by a number of other *DOOM* source ports.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
-- [x] There is partial support for <code><b>UMAPINFO</b></code> lumps.
+- [x] There is partial support for [<code><b>UMAPINFO</b></code>](https://doomwiki.org/wiki/UMAPINFO) lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (which is automatically loaded if found).
 - [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
 - [x] There is specific support for the *BFG Edition* of *DOOM* and *DOOM II: Hell On Earth*, including Nerve Software’s *No Rest For The Living* expansion (which is automatically loaded if found).
