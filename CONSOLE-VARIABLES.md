@@ -1,7 +1,5 @@
 Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd><b>ENTER</b></kbd>. To change the value of a CVAR, type its name followed by its new value, and then press <kbd><b>ENTER</b></kbd>. The values of CVARs are saved in <code><b>doomretro.cfg</b></code>.
 
-<br>
-
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/cvar.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/default.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :--- | :--- | 
 <code><b>alwaysrun</b></code> | <code><b>off</b></code> | Toggles the player to always run instead of walk.
