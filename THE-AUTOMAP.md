@@ -22,8 +22,8 @@ While the automap is open, there are a few additional controls that can be used:
 <br>
 <br>
 
-<a name="THE-EXTERNAL-AUTOMAP"></a>
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/the-external-automap.png)
+<a name="EXTERNAL-AUTOMAP"></a>
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/external-automap.png)
 
 The automap may be shown on an external display by enabling the <code><b>am_external</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
