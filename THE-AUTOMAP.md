@@ -36,7 +36,7 @@ The automap may be shown on an external display by enabling the <code><b>am_exte
 <a name="PLAYER-PATH"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-path.png)
 
-The path the player takes, and the distance they have traveled, may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The path the player takes and the distance they have traveled may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
