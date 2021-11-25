@@ -1,4 +1,5 @@
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/introduction_light.png)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/introduction_light.png?theme=light)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/introduction_dark.png?theme=dark)
 <br>
 <br>
 
