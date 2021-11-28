@@ -16,7 +16,7 @@ The latest version of *DOOM Retro* may be downloaded [here](https://github.com/b
 <a name="FEATURES"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/features.png)
 
-- [x] A simple, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/STARTING-A-GAME#USING-THE-WAD-LAUNCHER) is built in.
+- [x] A smart, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/STARTING-A-GAME#USING-THE-WAD-LAUNCHER) is built in.
 - [x] Version 2.0.18 of the [*SDL (Simple DirectMedia Layer)*](https://www.libsdl.org/) library is used.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*) is used, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer is used.
