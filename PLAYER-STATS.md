@@ -55,7 +55,6 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Favorite weapon</b></code><br><br><br><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Fists</i></b></code><br> or <code><b><i>Chainsaw</i></b></code><br> or <code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Fists</i></b></code><br> or <code><b><i>Chainsaw</i></b></code><br> or <code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> |
 | <a name="distancetraveled"></a><code><b>Distance traveled</b></code> | <code><i>current</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> | <code><i>total</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
 | <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
-| <code><b>[Console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 <br>
 <br>
 <br>
