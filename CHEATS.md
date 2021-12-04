@@ -14,7 +14,7 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 <code><b>IDDQD</b></code>      | Toggles god mode. If entered while the player is dead, they are resurrected.
 <a name="IDDT"></a><code><b>IDDT</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP), a full [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) with all things displayed, and the default [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[2](#2)</sup>
 <code><b>IDFA</b></code>       | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor and a berserk power-up.
-<code><b>IDKFA</b></code>      | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor, a berserk power-up and all the keys needed in the current map.
+<code><b>IDKFA</b></code>      | Gives the player all weapons, a backpack, full ammo for each weapon, 200% blue armor, a berserk power-up and all keys needed in the current map.
 <code><b>IDMUS</b><i>xy</i></code>    | Changes the music to the music that is played on E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
 <code><b>IDMYPOS</b></code>    | Toggles displaying the player’s position in the current map.
 <a name="IDSPISPOPD"></a><code><b>IDSPISPOPD</b></code> | Toggles no clipping mode.<sup>[3](#3)</sup>
