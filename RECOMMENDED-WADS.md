@@ -5,9 +5,9 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/a.png) | [*Abandon*](https://www.doomworld.com/forum/topic/108251/)|Benjogami
 &nbsp; | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
-&nbsp; | [*Arceon*](https://www.doomworld.com/forum/topic/124893/)|DMPhobos
+&nbsp; | [*Arceon*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/arceon)|DMPhobos
 &nbsp; | [*Atmospheric Extinction*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vel_aex)|Kevin “Velvetic” Martins
-&nbsp; | [*AUGER;ZENITH*](https://www.doomworld.com/forum/topic/123042/)|Doomer Boards
+&nbsp; | [*AUGER;ZENITH*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/dbp37_augzen)|Doomer Boards
 &nbsp; | [*Avactor: End Of The Fifth Circle*](https://www.doomworld.com/forum/topic/101647/)|Eradrop
 &nbsp; | [*Axiom*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/axiom)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/b.png) | [*Back To Basics*](https://www.doomworld.com/idgames/levels/doom/a-c/b2b)|Esa “Espi” Repo
@@ -24,7 +24,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/c.png) | [*Cabal*](https://www.doomworld.com/forum/topic/102961/)|Scotty
-&nbsp; | [*Candlemass*](https://www.doomworld.com/forum/topic/113688/)|Obsidian
+&nbsp; | [*Candlemass*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/candlemass)|Obsidian
 &nbsp; | [*Carnage Oasis*](https://www.doomworld.com/forum/topic/124319/)|Doomer Boards
 &nbsp; | [*Crossbearer*](https://www.doomworld.com/forum/topic/97114/)|Henry “HAK3180” Korver
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
@@ -64,7 +64,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
 &nbsp; | [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
-&nbsp; | [*Mutabor*](https://www.doomworld.com/forum/topic/112651/)|Tourniquet
+&nbsp; | [*Mutabor*](https://www.doomworld.com/idgames/levels/doom2/m-o/mutabor)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/n.png) | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
 &nbsp; | [*Novis*](https://www.doomworld.com/forum/topic/121689/)|jdagenet
