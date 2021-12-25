@@ -13,8 +13,8 @@ Stats about the player, both for the current map and an accumulative total, can 
 | <code><b>Arch-viles killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Barons of Hell killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Cacodemons killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Chaingunners killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Cyberdemons killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| <code><b>Heavy weapon dudes killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Hell knights killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Imps killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Lost souls killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
