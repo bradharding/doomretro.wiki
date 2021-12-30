@@ -10,7 +10,7 @@
 
 *DOOM Retro* is singleplayer only. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)), and released as [open source](https://en.wikipedia.org/wiki/Open_source) software under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 121,000 or so lines of code are diligently maintained in a public [*Git*](https://git-scm.com/) repository and regularly compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community 2022*](https://www.visualstudio.com/vs/). Although next to no support is provided, *DOOM Retro’s* source code may also be compiled under [*Linux*](https://www.linux.org/) and [*macOS*](https://www.apple.com/macos/).
 
-The latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
+The very latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
 <br>
 <a name="FEATURES"></a> 
