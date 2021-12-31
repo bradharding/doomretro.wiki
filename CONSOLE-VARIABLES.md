@@ -101,8 +101,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
-<code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen mode.
-<code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen mode.
+<code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display in widescreen mode.
+<code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display in widescreen mode.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
 <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
