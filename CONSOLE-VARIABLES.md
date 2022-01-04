@@ -51,13 +51,13 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up or down.
+<code><b>gp_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>gp_rumble_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>gp_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>gp_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>gp_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
 <code><b>gp_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks on the gamepad (<code><b>1</b></code> or <code><b>2</b></code>).
-<code><b>gp_vibrate_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>gp_vibrate_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>gp_vibrate_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads vibrate when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
