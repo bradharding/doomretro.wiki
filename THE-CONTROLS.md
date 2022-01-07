@@ -66,7 +66,7 @@ The mouse may be used to look up and down by enabling the <code><b>mouselook</b>
 <a name="USING-A-GAMEPAD"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-a-gamepad.png)
 
-*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Xbox Elite Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense*](https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/) wireless controllers. Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will vibrate when the player is injured, fires their weapon, or a nearby barrel explodes.
+*DOOM Retro* supports modern *XInput* and *DirectInput* gamepads such as the [*Xbox Elite Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense*](https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/) wireless controllers. Gamepads can be connected at any time, even once a game has started. *XInput* gamepads will rumble when the player is injured, fires their weapon, or a nearby barrel explodes.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/gamepad.png)
 
