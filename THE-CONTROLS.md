@@ -1,6 +1,6 @@
 <br>
 
-The best way to play *DOOM Retro* is to use both a mouse and keyboard. You can also play using just the keyboard, or a gamepad. Most controls may be changed using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The best way to play *DOOM Retro* is to use both a mouse and keyboard. You can also play using just the keyboard, or a controller. Most controls may be changed using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 <br>
 <br>
@@ -68,7 +68,7 @@ The mouse may be used to look up and down by enabling the <code><b>mouselook</b>
 
 *DOOM Retro* supports modern *XInput* and *DirectInput* controllers such as the [*Xbox Elite Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense*](https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/) wireless controllers. Controllers can be connected at any time, even once a game has started. *XInput* controllers will rumble when the player is injured, fires their weapon, or a nearby barrel explodes.
 
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/gamepad.png)
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/controller.png)
 
 <br>
 <br>
