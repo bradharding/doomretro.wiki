@@ -47,22 +47,22 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The background color of the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
-<code><b>gp_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the gamepad’s thumbsticks is analog or digital.
-<code><b>gp_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of the gamepad’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>gp_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of the gamepad’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>gp_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the gamepad’s right thumbstick when looking up or down.
-<code><b>gp_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>gp_rumble_damage</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>gp_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount *XInput* gamepads rumble when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>gp_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
-<code><b>gp_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of the gamepad’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
-<code><b>gp_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the gamepad’s left and right thumbsticks.
-<code><b>gp_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks on the gamepad (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
 <code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder of the current IWAD.
+<code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using a controller’s thumbsticks is analog or digital.
+<code><b>joy_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of a controller’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>joy_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of a controller’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when the player looks up or down.
+<code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping a controller’s left and right thumbsticks.
+<code><b>joy_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks to use on a controller (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button for the <code><b>+use</b></code> action.
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
