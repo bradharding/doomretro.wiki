@@ -51,7 +51,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
-<code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder of the current IWAD.
+<code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the current IWAD is in.
 <code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using a controller’s thumbsticks is analog or digital.
 <code><b>joy_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of a controller’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>joy_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of a controller’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
