@@ -4,7 +4,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 :--- | :---
 <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
 <a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#CONTROLS)</i>&nbsp;[[<b>+</b><i>action](#ACTIONS)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b></code><br><code><i>command</i> …<b>”</b>]]</code> | Binds an [<b>+</b><i>action</i>](#ACTIONS) or string of <i>commands</i> to a [<i>control</i>](#CONTROLS).<sup>[1](#1)</sup>
-<code><b>bindlist</b></code> | Lists all bound controls.
+<code><b>bindlist</b></code> | Lists all controls bound to an [<b>+</b><i>action</i>](#ACTIONS) or string of commands.
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
 <code><b>condump</b> [<i>filename</i>[<b>.txt</b>]]</code> | Dumps the contents of the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
