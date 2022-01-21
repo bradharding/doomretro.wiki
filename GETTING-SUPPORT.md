@@ -1,4 +1,4 @@
-If you encounter any issues while using *DOOM Retro* and have been unable to find a resolution here in this wiki, then there are various ways you can get support:
+If you encounter any problems while using *DOOM Retro* and have been unable to find a solution here in this wiki, then there are many ways that you may get support:
 
 - [x] [Raise an issue here on GitHub.](https://github.com/bradharding/doomretro/issues/new)
 - [x] [Direct message or mention <code>@doomretro</code> in a tweet on Twitter.](https://twitter.com/doomretro)
