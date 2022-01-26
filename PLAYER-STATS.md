@@ -1,4 +1,4 @@
-Stats about the player, both for the current map and an accumulative total, can be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
+Comprehensive stats about the player, both for the current map and an accumulative total, can be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/total.png) |
 | :--- | :--- | :--- | 
