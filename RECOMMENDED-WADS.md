@@ -64,6 +64,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
 &nbsp; | [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
+&nbsp; | [*Moonlit District*](https://www.doomworld.com/forum/topic/127139/)|Egg Boy
 &nbsp; | [*Mutabor*](https://www.doomworld.com/idgames/levels/doom2/m-o/mutabor)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/n.png) | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
