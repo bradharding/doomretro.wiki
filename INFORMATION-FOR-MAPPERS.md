@@ -13,7 +13,7 @@
 
 *DeHackEd* support has also been extended to allow for an additional 2,910 states (numbered 1,089 to 3,999), 100 additional things (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699, and named <code><b>DSFRE000</b></code> to <code><b>DSFRE199</b></code>). These extensions have since been adopted by a number of other *DOOM* source ports under the moniker “DEHEXTRA”. Examples of these extensions being put to great use include [*SMOOTHED*](https://www.doomworld.com/forum/topic/85991/) and [*Black Ops*](https://www.doomworld.com/forum/topic/84859/).
 
-The following additional entries are supported in <code><b>Thing</b></code> blocks:
+*DOOM Retro* also supports the following additional entries in <code><b>Thing</b></code> blocks:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
