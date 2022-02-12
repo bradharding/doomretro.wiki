@@ -124,6 +124,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
 <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
 <code><b>s_lowermenumusic</b></code> | <code><b>on</b></code> | Toggles lowering the music’s volume in the menu and console.
+<code><b>s_musicinbackground</b></code> | <code><b>off</b></code> | Toggles continuing to play music in the background when <i>DOOM Retro’s</i> window loses focus.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music of each map.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of monster sound effects.
