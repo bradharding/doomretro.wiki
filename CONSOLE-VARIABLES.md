@@ -154,8 +154,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened using the WAD launcher.<sup>[3](#3)</sup>
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bounce of the player’s weapon when they fall from a greater height.
-<code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoil of the player’s weapon when they fire it.
+<code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing when they fall from a greater height.
+<code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when they fire it.
 
 <br>
 <br>
