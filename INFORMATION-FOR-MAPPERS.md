@@ -40,6 +40,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
+<code><b>ALLOWMONSTERTELEFRAGS</b></code> | -
 <code><b>AUTHOR</b> <i>string</i></code> | -
 <code><b>LIQUID</b> <i>flatname</i></code> | -
 <code><b>MUSIC</b> <i>lumpname</i></code> | -
