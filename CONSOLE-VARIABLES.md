@@ -68,6 +68,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>m_smoothing</b></code> | <code><b>on</b></code> | Toggles the smoothing of mouse movement.
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles the display of player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
