@@ -81,7 +81,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|’rf
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/s.png) | [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
-&nbsp; | [*SIGIL*](https://www.romerogames.ie/sigil)|John Romero
+&nbsp; | [*SIGIL*](https://romero.com/sigil)|John Romero
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
 &nbsp; | [*SMOOTHED*](https://www.doomworld.com/forum/topic/85991/)|VGA
 &nbsp; | [*Stardate 20X6*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
