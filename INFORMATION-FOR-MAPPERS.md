@@ -40,22 +40,24 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/entry.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
-<code><b>ALLOWMONSTERTELEFRAGS</b></code> | -
-<code><b>AUTHOR</b> <i>string</i></code> | -
-<code><b>LIQUID</b> <i>flatname</i></code> | -
-<code><b>MUSIC</b> <i>lumpname</i></code> | -
-<code><b>MUSICCOMPOSER</b> <i>string</i></code> | -
-<code><b>MUSICTITLE</b> <i>string</i></code> | -
-<code><b>NEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | -
-<code><b>NOBRIGHTMAP</b> <i>texturename</i></code> | -
-<code><b>NOJUMP</b></code> | -
-<code><b>NOLIQUID</b> <i>flatname</i></code> | -
-<code><b>NOMOUSELOOK</b></code> or <code><b>NOFREELOOK</b></code> | -
-<code><b>PAR</b> <i>partime</i></code> | -
-<code><b>PISTOLSTART</b></code> | -
-<code><b>SECRETNEXT</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
-<code><b>SKY1</b> <i>texturename</i> <i>scrolldelta</i></code> | -
-<code><b>TITLEPATCH</b> <i>patchname</i></code> | -
+<code><b>allowmonstertelefrags</b></code> | -
+<code><b>author</b> <i>string</i></code> | -
+<code><b>compat_corpsegibs</b></code> | -
+<code><b>compat_limitpain</b></code> | -
+<code><b>liquid</b> <i>flatname</i></code> | -
+<code><b>music</b> <i>lumpname</i></code> | -
+<code><b>musiccomposer</b> <i>string</i></code> | -
+<code><b>musictitle</b> <i>string</i></code> | -
+<code><b>next</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | -
+<code><b>nobrightmap</b> <i>texturename</i></code> | -
+<code><b>nojump</b></code> | -
+<code><b>noliquid</b> <i>flatname</i></code> | -
+<code><b>nomouselook</b></code> or <code><b>nofreelook</b></code> | -
+<code><b>par</b> <i>partime</i></code> | -
+<code><b>pistolstart</b></code> | -
+<code><b>secretnext</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code> | -
+<code><b>sky1</b> <i>texturename</i> <i>scrolldelta</i></code> | -
+<code><b>titlepatch</b> <i>patchname</i></code> | -
 
 <br>
 <br>
