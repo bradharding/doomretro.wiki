@@ -24,7 +24,7 @@ The easiest way to start a game in *DOOM Retro* is to simply double-click on <co
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
-The next time *DOOM Retro* is run, the folder that you last navigated to will open again.
+The next time *DOOM Retro* is run, the folder that you last navigated to will be open again.
 
 <br>
 <br>
