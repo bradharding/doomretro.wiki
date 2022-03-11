@@ -48,7 +48,7 @@ To load a PWAD as well, use the <code><b>–file</b></code> [command-line parame
 <b>
 
 ```
-doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Users\brad\Downloads\brigandine.wad
+doomretro.exe -iwad C:\DOOM2\doom2.wad -file C:\Users\brad\Downloads\one-humanity.wad
 ```
 
 </b>
