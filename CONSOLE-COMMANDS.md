@@ -12,13 +12,14 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>endgame</b></code> | Ends a game.
 <code><b>exec</b> <i>filename</i><b>.cfg</b></code> | Executes all commands in a file.
 <code><b>exitmap</b></code> | Exits the current map.
+<code><b>explode</b>&nbsp;<b>barrels</b>&#124;<b>missiles</b></code> | Explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
 <code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
 <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
 <code><b>give</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#ITEMS)</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#ITEMS)</i> to the player.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 <code><b>help</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | Executes a string of <i>commands</i> if a [<i>CVAR</i>](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) equals a <i>value</i>.
-<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTERS)</i>&#124;<b>barrels</b>&#124;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, a type of <i>[monster](#MONSTERS)</i>, or explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
+<code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTERS)</i>&#124;<b>barrels</b>&#124;<b>missiles</b></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#MONSTERS)</i>.
 <code><b>license</b></code> | Displays the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/LICENSE).
 <code><b>load</b>&nbsp;<i>filename</i><b>.save</b></code> | Loads a game from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>[title](#TITLES)</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;</code><br><code><b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
@@ -35,6 +36,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>print</b> [<b>“</b>]<i>message</i>[<b>”</b>]</code> | Prints a player “<i>message</i>”.
 <code><b>quit</b></code> | Quits to the desktop.
 <code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the regeneration of the player’s health by 1% per second when it’s below 100%.
+<code><b>remove</b>&nbsp;<b>items</b>&#124;<b>decorations</b>&#124;<b>corpses</b>&#124;<b>bloodsplats</b>&#124;<b>everything</b></code> | Removes all <code><b>items</b></code>, <code><b>decorations</b></code>, <code><b>corpses</b></code>, <code><b>bloodsplats</b></code>, or <code><b>everything</b></code>.
 <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default.
 <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their defaults.
 <code><b>respawnitems</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning items.
