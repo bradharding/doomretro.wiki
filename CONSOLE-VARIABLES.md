@@ -12,7 +12,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>am_crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when follow mode is off (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_display</b></code> | <code><b>2</b></code> | The display used to show the external [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
 <code><b>am_external</b></code> | <code><b>off</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) on an external display.
-<code><b>am_display</b></code> | <code><b>2</b></code> | The display used to show the external [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
 <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating a change in a floor’s height (<code><b>0</b></code> to <code><b>255</b></code>).
 <a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).<sup>[1](#1)</sup>
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP).
