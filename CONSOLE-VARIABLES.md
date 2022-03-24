@@ -29,7 +29,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) indicating no change in height (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_wallcolor</b></code> | <code><b>176</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_yellowdoorcolor</b></code> | <code><b>160</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) unlocked using a yellow keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>ammo</b></code> | <code><b>0</b></code> | The amount of ammo the player has for their currently equipped weapon.
+<code><b>ammo</b></code> | <code><b>50</b></code> | The amount of ammo the player has for their currently equipped weapon.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
@@ -49,7 +49,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
-<code><b>health</b></code> | <code><b>0%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
+<code><b>health</b></code> | <code><b>100%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting among monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
 <code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the current IWAD is in.
@@ -154,6 +154,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened using the WAD launcher.<sup>[3](#3)</sup>
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
+<code><b>weapon</b></code> | <code><b>pistol</b></code> | The player’s currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing when they fall from a greater height.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when they fire it.
