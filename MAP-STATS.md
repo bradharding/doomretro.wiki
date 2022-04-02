@@ -20,6 +20,7 @@ Comprehensive stats about the current map can be displayed by entering the <code
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
 | <code><b>Linedefs</b></code> | <code><i>linedefs</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Special</b></code> | <code><i>special</i></code> |
 | <code><b>Sidedefs</b></code> | <code><i>sidedefs</i></code> |
 | <code><b>Vertexes</b></code> | <code><i>vertexes</i></code> |
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
