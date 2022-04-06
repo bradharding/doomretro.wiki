@@ -43,6 +43,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>allowmonstertelefrags</b></code> | -
 <code><b>author</b> <i>string</i></code> | -
 <code><b>compat_corpsegibs</b></code> | -
+<code><b>compat_light</b></code> | -
 <code><b>compat_limitpain</b></code> | -
 <code><b>liquid</b> <i>flatname</i></code> | -
 <code><b>music</b> <i>lumpname</i></code> | -
