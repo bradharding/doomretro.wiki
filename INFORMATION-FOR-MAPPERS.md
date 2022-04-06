@@ -50,6 +50,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>musictitle</b> <i>string</i></code> | -
 <code><b>next</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | -
 <code><b>nobrightmap</b> <i>texturename</i></code> | -
+<code><b>nograduallighting</b></code> | -
 <code><b>nojump</b></code> | -
 <code><b>noliquid</b> <i>flatname</i></code> | -
 <code><b>nomouselook</b></code> or <code><b>nofreelook</b></code> | -
