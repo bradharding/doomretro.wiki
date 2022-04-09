@@ -33,12 +33,12 @@ Comprehensive stats about the player and their performance in the current map an
 | | <code><i>current</i> <b>shells</b></code> | <code><i>total</i> <b>shells</b></code> |
 | | <code><i>current</i> <b>rockets</b></code> | <code><i>total</i> <b>rockets</b></code> |
 | | <code><i>current</i> <b>cells</b></code> | <code><i>total</i> <b>cells</b></code> |
-| <code><b>Armor picked up</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
-| <code><b>Health picked up</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
+| <code><b>Armor picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>Health picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Secrets found</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Time played</b></code> | <code><i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i></code> | <code><i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i></code> |
-| <code><b>Damage inflicted</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
-| <code><b>Damage received</b></code> | <code><i>current</i><b>%</b></code> | <code><i>total</i><b>%</b></code> |
+| <code><b>Damage inflicted</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>Damage received</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Deaths</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Suicides</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Cheated</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
