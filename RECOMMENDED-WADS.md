@@ -2,7 +2,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 
 &nbsp; | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/pwad.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/author.png)
 :---: | :--- | :---
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/1.png) | [*10×10 Project, The*](https://www.doomworld.com/forum/topic/125783/)|lunchlunch
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/1.png) | [*The 10×10 Project*](https://www.doomworld.com/forum/topic/125783/)|lunchlunch
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/a.png) | [*Abandon*](https://www.doomworld.com/forum/topic/108251/)|Benjogami
 &nbsp; | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
@@ -55,7 +55,8 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/h.png) | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*Infection*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/infectio)|exl
+&nbsp; | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/j.png) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/k.png) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/l.png) | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
