@@ -73,7 +73,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles the display of player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles displaying the player’s health as less than 0 if they die.
+<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles displaying the player’s health as less than <code><b>0%</b></code> when they die.
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
