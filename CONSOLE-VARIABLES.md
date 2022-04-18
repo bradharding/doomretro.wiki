@@ -73,7 +73,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles the display of player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount the player’s view bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles displaying the player’s health as less than <code><b>0%</b></code> when they die.
+<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing the player’s health as less than <code><b>0%</b></code> when they die.
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender identity (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
@@ -122,7 +122,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>r_supersampling</b></code> | <code><b>on</b></code> | Toggles SSAA (supersampling anti-aliasing) when the graphic detail is low.
-<code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles displaying all textures.
+<code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
 <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
 <code><b>s_lowermenumusic</b></code> | <code><b>on</b></code> | Toggles lowering the music’s volume in the menu and console.
