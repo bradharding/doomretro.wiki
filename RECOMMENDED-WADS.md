@@ -18,6 +18,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Bijou DOOM*](https://www.doomworld.com/idgames/levels/doom/megawads/bijou)|Philnemba
 &nbsp; | [*Biotech Is Godzilla*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp22)|doomerboardskrew4lyfe
 &nbsp; | [*Black Ops*](https://www.doomworld.com/forum/topic/84859/)|VGA
+&nbsp; | [*Bloodcore Base*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/bloodcore)|Doom_Dude
 &nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298/)|StormCatcher.77 and others
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Bloody Steel*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/bldstlp)|Big Memka
