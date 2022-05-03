@@ -50,6 +50,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The background color of the player’s face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
+<code><b>flashingkeys</b></code> | <code><b>on</b></code> | Toggles flashing the required keycard or skull key when the player tries to open a locked door.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>100%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
