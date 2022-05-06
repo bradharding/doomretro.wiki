@@ -44,6 +44,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*DOOM Zero*](https://www.moddb.com/mods/doom-zero)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Double Impact*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/dbimpact)|RottKing and Ralphis
+&nbsp; | [*Dreamcatcher Apparatus*](https://www.doomworld.com/forum/topic/128956/)|Doomer Boards
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/e.png) | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
@@ -56,6 +57,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/h.png) | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
+&nbsp; | [*Hydrosphere*](https://www.doomworld.com/forum/topic/128979/)|Brian “Bri” Irving
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*Infection*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/infectio)|exl
 &nbsp; | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/j.png) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco and others
