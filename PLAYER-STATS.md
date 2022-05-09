@@ -26,6 +26,7 @@ Comprehensive stats about the player and their performance in the current map an
 | <code><b>Spectres killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Spider masterminds killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Zombiemen killed</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Monsters respawned</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters resurrected</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters telefragged</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Barrels exploded</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
