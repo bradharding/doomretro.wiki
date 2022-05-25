@@ -35,13 +35,13 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468/)|universal-quantifier
-&nbsp; | [*Dimension Of The Boomed*](https://www.moddb.com/mods/dimension-of-the-boomed/downloads/dimension-of-the-boomed-vanilla-boom)|Urthar
+&nbsp; | [*Dimension Of The Boomed*](https://www.doomworld.com/forum/topic/92574/)|Urthar
 &nbsp; | [*Don’t Turn Your Back On The City*](https://www.doomworld.com/forum/topic/126233/)|Suzanne “Trashbang” Will
 &nbsp; | [*DOOM The Way id Did*](https://www.doomworld.com/idgames/levels/doom/megawads/dtwid)|Various
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725/)|Noiser and others
 &nbsp; | [*DOOM 64 For DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
-&nbsp; | [*DOOM Zero*](https://www.moddb.com/mods/doom-zero)|Christopher Golden
+&nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216/)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Double Impact*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/dbimpact)|RottKing and Ralphis
 &nbsp; | [*Dreamcatcher Apparatus*](https://www.doomworld.com/forum/topic/128956/)|Doomer Boards
