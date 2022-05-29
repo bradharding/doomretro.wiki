@@ -80,6 +80,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/o.png) | [*Occult Secrets Of The Third Reich On Mars*](https://www.doomworld.com/forum/topic/112484/)|Big Ol’ Billy and others
 &nbsp; | [*One Humanity*](https://romero.com/shop/p/onehumanity)|John Romero
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/p.png) | [*Pact Of The Damned*](https://www.doomworld.com/forum/topic/122005/)|Blue Phoenix
+&nbsp; | [*Pagodia*](https://www.doomworld.com/idgames/levels/doom2/p-r/pagodia)|Egg Boy
 &nbsp; | [*Pathogen*](https://www.doomworld.com/forum/topic/112939/)|Crunchynut44
 &nbsp; | <a name="phobosmissioncontrol"></a>[*Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)<sup>[1](#1)</sup>|John Romero
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/r.png) | [*Reconstruction/Decomposition*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rc-dc)|Da Werecat
