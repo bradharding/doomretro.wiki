@@ -11,6 +11,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–file</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads a PWAD.
 <code><b>–iwad</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads an IWAD.
 <code><b>–loadgame</b> <i>savegame</i></code>   |Autostarts a game by loading a specific savegame.
+<code><b>–noautoload</b></code>               |Disables automatically loading PWADs in the <code><b>autoload</b></code> folder.
 <code><b>–nodeh</b>&#124;<b>nobex</b></code>               |Disables loading of [<code><b>DEHACKED</b></code>](http://doomwiki.org/wiki/DeHackEd) lumps.
 <code><b>–nomapinfo</b></code>           |Disables loading of [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 <code><b>–nomonsters</b></code>          |Disables monsters.
