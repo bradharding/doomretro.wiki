@@ -5,8 +5,8 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–blockmap</b></code>       |Rebuilds the blockmap of every map.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
 <code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
-<code><b>–episode</b> <i>episode</i></code>     |Autostarts a game on a specific *DOOM* episode.
-<code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game on a specific *DOOM II* expansion.
+<code><b>–episode</b> <i>episode</i></code>     |Autostarts a game in a specific *DOOM* episode.
+<code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game in a specific *DOOM II* expansion.
 <code><b>–fast</b></code>                |Enables fast monsters.
 <code><b>–file</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads a PWAD.
 <code><b>–iwad</b> <i>filename</i>[<b>.wad</b>]</code>       |Loads an IWAD.
