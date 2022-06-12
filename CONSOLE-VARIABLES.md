@@ -118,7 +118,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when the player picks something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect when the player is wearing a radiation shielding suit power-up.
-<code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.<sup>[4](#4)</sup>
+<code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by the player and cyberdemons.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
@@ -138,7 +138,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
 <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
-<code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).<sup>[4](#4)</sup>
+<code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
