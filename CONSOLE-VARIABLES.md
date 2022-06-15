@@ -36,7 +36,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as the player fires their weapon while using mouselook.
-<a name="autoload"><code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame after the player dies.<sup>[2](#2)</sup>
+<a name="autoload"><code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame if the player dies.<sup>[2](#2)</sup>
 <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting the player’s view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of the player.
