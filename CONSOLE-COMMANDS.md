@@ -35,7 +35,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>playerstats</b></code> | Shows [stats about the player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS).
 <code><b>print</b> [<b>“</b>]<i>message</i>[<b>”</b>]</code> | Prints a player “<i>message</i>”.
 <code><b>quit</b></code> | Quits to the desktop.
-<code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health by 1% per second when it’s below 100%.
+<code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health by 1% every second when it’s below 100%.
 <code><b>remove</b>&nbsp;<b>items</b>&#124;<b>decorations</b>&#124;<b>corpses</b>&#124;<b>bloodsplats</b>&#124; <b>items</b>&#124;<i>[item](#ITEMS)</i>&#124;<b>everything</b></code> | Removes all <code><b>decorations</b></code>, <code><b>corpses</b></code>, <code><b>bloodsplats</b></code>, <code><b>items</b></code>, a type of <i>[item](#ITEMS)</i>, or <code><b>everything</b></code>.
 <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES)</i> to its default.
 <code><b>resetall</b></code> | Resets all [CVARs](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to their defaults.
