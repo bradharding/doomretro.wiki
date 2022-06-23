@@ -23,7 +23,7 @@
 <code><b>Projectile&nbsp;pass&nbsp;height</b></code> | -
 <code><b>Retro&nbsp;bits</b></code> | Can be set to one or more of the following flags:<br><code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>FLOATBOB</b></code>, <code><b>MIRRORED</b></code>, <code><b>FALLING</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>FEETARECLIPPED</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>BLOOD</b></code>, <code><b>DONTMAP</b></code>, <code><b>SMOKETRAIL</b></code>, <code><b>CRUSHABLE</b></code>, <code><b>MASSACRE</b></code>, <code><b>DECORATION</b></code>, <code><b>DONTDRAW</b></code> and <code><b>MONSTERMISSILE</b></code>
 <code><b>Fullbright</b></code> | -
-<code><b>Blood</b></code> | -
+<code><b>Blood&nbsp;color</b></code> | -
 <code><b>Shadow&nbsp;offset</b></code> | -
 <code><b>Name</b></code> | The name used in obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE), and as a parameter for the <code><b>spawn</b></code> and <code><b>kill</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
 
