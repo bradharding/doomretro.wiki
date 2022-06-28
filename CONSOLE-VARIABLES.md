@@ -126,9 +126,10 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the screen when the player is near an exploding barrel.
 <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the screen shakes when the player is injured (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_supersampling</b></code> | <code><b>on</b></code> | Toggles SSAA (supersampling anti-aliasing) when the graphic detail is low.
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
-<code><b>r_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of sprites and [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
+<code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
 <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
 <code><b>s_lowermenumusic</b></code> | <code><b>on</b></code> | Toggles lowering the music’s volume in the menu and console.
 <code><b>s_musicinbackground</b></code> | <code><b>off</b></code> | Toggles continuing to play music in the background when <i>DOOM Retro’s</i> window loses focus.
