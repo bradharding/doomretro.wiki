@@ -63,7 +63,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when the player looks up or down.
 <code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_rumble_explosion</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player is near an explosion (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_weapon</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping a controller’s left and right thumbsticks.
