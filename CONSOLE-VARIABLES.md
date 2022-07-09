@@ -164,7 +164,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | The player’s currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing once they land after a fall.
+<code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the player’s weapon bouncing when they land after a fall.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the player’s weapon recoiling when they fire it.
 
 <br>
