@@ -61,9 +61,9 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>joy_deadzone_left</b></code> | <code><b>24%</b></code> | The dead zone of a controller’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>joy_deadzone_right</b></code> | <code><b>26.5%</b></code> | The dead zone of a controller’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when the player looks up or down.
+<code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_explosion</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player is near an explosion (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_weapon</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when the player fires their weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping a controller’s left and right thumbsticks.
@@ -123,8 +123,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
+<code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the player’s view when they are near an exploding barrel.
 <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the player’s view shakes when they receive damage (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>r_shake_explosion</b></code> | <code><b>on</b></code> | Toggles shaking the player’s view when they are near an explosion.
 <code><b>r_skycolor</b></code> | <code><b>none</b></code> | The color of the sky (<code><b>none</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_supersampling</b></code> | <code><b>on</b></code> | Toggles SSAA (supersampling anti-aliasing) when the graphic detail is low.
