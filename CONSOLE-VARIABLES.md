@@ -117,7 +117,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when the player picks something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing the player’s weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect when the player is wearing a radiation shielding suit power-up.
-<code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
+<code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.<sup>[4](#4)</sup>
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by the player and cyberdemons.
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
