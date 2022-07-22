@@ -85,8 +85,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in the current map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
-<code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on certain wall textures.
-<code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of color on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
+<code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of colors on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
@@ -98,13 +98,13 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
-<a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
+<a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing many mapping errors in the <i>DOOM</i> and <i>DOOM II</i> IWADs.<sup>[4](#4)</sup>
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <code><b>r_fov</b></code> | <code><b>90</b></code>° | The player’s field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
-<code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles the flashing “Hall Of Mirrors” indicator.
+<code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display in widescreen mode.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display in widescreen mode.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
