@@ -13,7 +13,7 @@ Comprehensive stats about the current map can be displayed by entering the <code
 | <code><b>IWAD</b></code> | <code><i>filename</i><b>.wad</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Release date</b></code>] | [<code><i>dayofweek</i>, <i>month day</i><b>,</b> <i>year</i></code>] |
 | <code><b>Compatibility</b></code> | <code><b>Vanilla</b></code>, <code><b>Limit removing</b></code>, <code><b><i>BOOM</i></b></code>, <code><b><i>MBF</i></b></code> or <code><b><i>MBF21</i></b></code> |
-| [<code><b>Par time</b></code>] | [<code><i>minutes</i><b>:</b><i>seconds</i></code>] |
+| [<code><b>Par time</b></code>] | [<code><i>hours</i><b>:</b><i>minutes</i><b>:</b><i>seconds</i></code>] |
 | <code><b>Things</b></code> | <code><i>things</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Monsters</b></code> | <code><i>monsters</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pickups</b></code> | <code><i>pickups</i></code> |
