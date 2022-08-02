@@ -90,7 +90,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
-<code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats spawned around corpses when a map is loaded.
+<code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats spawned around corpses at the start of each map.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they drop being nudged when walked over.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding in reaction to nearby barrel and rocket explosions.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
