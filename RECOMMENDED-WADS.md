@@ -49,6 +49,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Dreamcatcher Apparatus*](https://www.doomworld.com/forum/topic/128956/)|Doomer Boards
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/e.png) | [*Emerald Ambush*](https://www.doomworld.com/forum/topic/129304/)|Rook
+&nbsp; | [*Emerald City*](https://www.doomworld.com/forum/topic/130601/)|Doomer Boards
 &nbsp; | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
