@@ -78,6 +78,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing the player’s health as less than <code><b>0%</b></code> when they die.
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
+<code><b>r_altfont</b></code> | <code><b>off</b></code> | Toggles an alternate font for player messages and the current map’s title in the automap.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by the player and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
