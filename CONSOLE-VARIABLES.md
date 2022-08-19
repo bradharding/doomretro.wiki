@@ -78,7 +78,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing the player’s health as less than <code><b>0%</b></code> when they die.
 <code><b>playergender</b></code> | <code><b>male</b></code> | The player’s gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | The player’s name.
-<code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
+<code><b>r_althud</b></code> | <code><b>on</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when the player has a berserk power-up and their fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by the player and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
 <code><b>r_blood_melee</b></code> | <code><b>on</b></code> | Toggles spawning blood during melee attacks from monsters.
@@ -145,7 +145,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>4.5.1</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
+<code><b>vid_borderlesswindow</b></code> | <code><b>off</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>10</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
