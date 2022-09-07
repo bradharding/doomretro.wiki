@@ -9,7 +9,7 @@ While the automap is open, there are a few additional controls:
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
 <kbd><b>TAB</b></kbd>                                       | Closes the automap.
-<kbd><b>+</b></kbd> / <kbd><b>&ndash;</b></kbd>                    | Zooms in/out.
+<kbd><b>+</b></kbd> / <kbd><b>&ndash;</b></kbd>             | Zooms in/out.
 <kbd><b>F</b></kbd>                                         | Toggles follow mode.
 <kbd><b>R</b></kbd>                                         | Toggles rotate mode.
 <kbd><b>G</b></kbd>                                         | Toggles the grid.
@@ -47,7 +47,7 @@ The path the player takes and the distance they have traveled may be displayed i
 <a name="PLAYER-STATS"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
-The amount of time the player has been in the current map, the monsters they have killed, the items they have picked up and the secrets they have found, may be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
+The amount of time the player has been in the current map, the monsters they have killed, the items they have picked up and the secrets they have found, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap4.png)
 
