@@ -16,7 +16,7 @@ While the console is open, there are a few controls that have special functions:
 <kbd><b>CTRL</b></kbd> + <kbd><b>Z</b></kbd> | Undoes the last change made to the input.
 <kbd><b>PGUP</b></kbd> / <kbd><b>PGDN</b></kbd> | Scrolls the text in the console up or down.
 <kbd><b>HOME</b></kbd> | Moves the prompt to the start of the input, or scrolls to the top of the console.
-<kbd><b>END</b></kbd> | Moves the prompt to the end of the input, or scrolls to the end of the console.
+<kbd><b>END</b></kbd> | Moves the prompt to the end of the input, or scrolls to the bottom of the console.
 <kbd><b>SHIFT</b></kbd> + <kbd><b>HOME</b></kbd> / <kbd><b>END</b></kbd> | Selects all of the text to the left or right of the prompt in the input.
 <kbd><b>TAB</b></kbd> or <kbd><b>SHIFT</b></kbd> + <kbd><b>TAB</b></kbd> | You can type the first part of a [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS), [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) or one of their parameters and then press the <kbd><b>TAB</b></kbd> key to use the autocomplete feature. The console will attempt to complete what you’ve typed with the best match found. You can then continue pressing <kbd><b>TAB</b></kbd> to cycle through any other matches until you find the one you want.
 <kbd><b>~</b></kbd> or <kbd><b>ESC</b></kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Closes the console and returns to the game.<br /><br />
