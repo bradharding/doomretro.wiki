@@ -57,7 +57,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
   - [x] [*HacX: Twitch ‘n Kill*](http://www.drnostromo.com/hacx/),
   - [x] [*REKKR*](http://manbitesshark.com/) and [*REKKR: Sunken Land*](https://store.steampowered.com/app/1715690/REKKR_Sunken_Land/).
 - [x] Maps with regular nodes, extended *DeePBSP v4* nodes and extended, uncompressed *ZDoom* nodes are supported.
-- [x] PWADs may be placed in an `autoload` folder so they will be automatically loaded each time *DOOM Retro* is run.
+- [x] PWADs may be placed in an <code><b>autoload</b></code> folder so they will be automatically loaded each time *DOOM Retro* is run.
 - [x] There are various rendering improvements, which include:
   - [x] The removal of many “firelines” and “slime trails”,
   - [x] The removal of “sparkles” along the bottom edge of doors,
