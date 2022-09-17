@@ -30,7 +30,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] There are several alpha, additive and per-pixel translucency effects.
 - [x] More blood is spilled when shooting monsters.
 - [x] All blood spilled leaves permanent splats on the floor.
-- [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, and lost souls have no blood.
+- [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, and lost souls have none.
 - [x] Blood is spilled during a melee attack from a monster.
 - [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map using the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
 - [x] Dynamic shadows are cast by monsters.
@@ -38,7 +38,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] Objects are partially submerged and bob up and down, and the player’s view is lowered, when in liquid.
 - [x] Brightmaps have been applied to certain wall textures.
 - [x] Corpses are randomly mirrored.
-- [x] Corpses react to splash damage from nearby rockets and barrel explosions, and smear blood on the floor as they slide about.
+- [x] Corpses react to splash damage from nearby rockets and barrel explosions, smearing blood on the floor as they slide about.
 - [x] The screen shakes when the player is injured or a nearby barrel explodes.
 - [x] The player’s field of view can be between 45&deg; and 135&deg;.
 - [x] There are 10 darker gamma correction levels to accommodate for the brighter LCD displays of today (with a darker gamma correction level of 0.90 set as the default).
