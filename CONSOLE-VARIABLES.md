@@ -124,6 +124,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
 <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking the player’s view when they are near an exploding barrel.
+<code><b>r_shake_berserk</b></code> | <code><b>on</b></code> | Toggles shaking the player’s view when punching something while they have a berserk power-up.
 <code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount the player’s view shakes when they receive damage (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_supersampling</b></code> | <code><b>on</b></code> | Toggles SSAA (supersampling anti-aliasing) when the graphic detail is low.
