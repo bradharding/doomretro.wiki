@@ -49,7 +49,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>compat_vileghosts</b></code> | -
 <code><b>liquid</b> <i>flatname</i></code> | -
 <code><b>music</b> <i>lumpname</i></code> | -
-<code><b>musiccomposer</b> <i>string</i></code> | -
+<code><b>musicartist</b> <i>string</i></code> | -
 <code><b>musictitle</b> <i>string</i></code> | -
 <code><b>next</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | -
 <code><b>nobrightmap</b> <i>texturename</i></code> | -
