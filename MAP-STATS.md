@@ -38,7 +38,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | <code><b>Music lump</b></code> | <code><i>lump</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Title</b></code>] | [<code><i>title</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Composer</b></code>] | [<code><i>composer</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Artist</b></code>] | [<code><i>artist</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>MUS</b></code>, <code><b>MIDI</b></code>, <code><b>MP3</b></code>, <code><b>Ogg Vorbis</b></code>, <code><b>WAV</b></code>, <code><b>FLAC</b></code> or <code><b>MOD</b></code> |
 
 <br>
