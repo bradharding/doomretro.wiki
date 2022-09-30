@@ -111,7 +111,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
 <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
-<code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when in a liquid sector.
+<code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering the player’s view when they are in a liquid sector.
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of each pixel when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
