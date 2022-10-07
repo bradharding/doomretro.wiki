@@ -1,6 +1,6 @@
 <br>
 
-*DOOM Retro* does not provide all the content you need to actually play *DOOM*. This content (in the form of an “IWAD”) first needs to be obtained by purchasing an official, commercial release of *The Ultimate DOOM* or *DOOM II: Hell On Earth* from [*Steam*](https://store.steampowered.com/app/2280/DOOM_1993/), [*GOG.com*](https://www.gog.com/en/game/doom_1993) or the [*Epic Games Store*](https://store.epicgames.com/en-US/p/doom-1993). Once you have this installed on your PC, you then need to let *DOOM Retro* know where this content is. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
+*DOOM Retro* does not provide all the content you need to actually play *DOOM*. This content (in the form of an “IWAD”) first needs to be obtained by purchasing an official, commercial release of *DOOM* or *DOOM II: Hell On Earth* from [*Steam*](https://store.steampowered.com/app/2280/DOOM_1993/), [*GOG.com*](https://www.gog.com/en/game/doom_1993) or the [*Epic Games Store*](https://store.epicgames.com/en-US/p/doom-1993). Once you have this installed on your PC, you then need to let *DOOM Retro* know where this content is. You can do this by using either the [WAD launcher](#using-the-wad-launcher) or the [command-line](#using-the-command-line).
 
 <br>
 <br>
