@@ -21,7 +21,7 @@
 <code><b>Dropped&nbsp;item</b></code> | -
 <code><b>Pickup&nbsp;width</b></code> | -
 <code><b>Projectile&nbsp;pass&nbsp;height</b></code> | -
-<code><b>Retro&nbsp;bits</b></code> | Can be set to one or more of the following flags:<br><code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>FLOATBOB</b></code>, <code><b>PASSMOBJ</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>DONTMAP</b></code>, <code><b>CRUSHABLE</b></code> and <code><b>DECORATION</b></code>
+<code><b>Retro&nbsp;bits</b></code> | Can be set to one or more of the following flags:<br><code><b>TRANSLUCENT</b></code>, <code><b>TRANSLUCENT_REDONLY</b></code>, <code><b>TRANSLUCENT_GREENONLY</b></code>, <code><b>TRANSLUCENT_BLUEONLY</b></code>, <code><b>TRANSLUCENT_33</b></code>, <code><b>TRANSLUCENT_50</b></code>, <code><b>TRANSLUCENT_REDWHITEONLY</b></code>, <code><b>TRANSLUCENT_BLUE_25</b></code>, <code><b>FLOATBOB</b></code>, <code><b>PASSMOBJ</b></code>, <code><b>FOOTCLIP</b></code>, <code><b>NOLIQUIDBOB</b></code>, <code><b>CASTSHADOW</b></code>, <code><b>DONTMAP</b></code>, <code><b>CRUSHABLE</b></code>, <code><b>DECORATION</b></code> and <code><b>NOMIRROREDCORPSE</b></code>
 <code><b>Fullbright</b></code> | -
 <code><b>Blood&nbsp;color</b></code> | -
 <code><b>Shadow&nbsp;offset</b></code> | -
@@ -43,6 +43,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>allowmonstertelefrags</b></code> | -
 <code><b>author</b> <i>string</i></code> | -
 <code><b>compat_corpsegibs</b></code> | -
+<code><b>compat_floormove</b></code> | -
 <code><b>compat_light</b></code> | -
 <code><b>compat_limitpain</b></code> | -
 <code><b>compat_nopassover</b></code> | -
