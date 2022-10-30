@@ -73,6 +73,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button to perform a <code><b>+use</b></code> action.
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
+<code><b>m_pointer</b></code> | <code><b>on</b></code> | Toggles the mouse pointer in the menu.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>maptime</b></code> | <code><b>00:00</b></code> | The amount of time the player has spent in the current map.
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
