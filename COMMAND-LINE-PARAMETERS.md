@@ -24,7 +24,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames are saved and loaded.
 <code><b>–shot</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where screenshots are saved.
 <code><b>–skill</b>[<b>level</b>] <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
-<code><b>–solo</b>[<b>-</b>]<b>net</b></code>    |Enables all things usually intended for multiplayer to spawn at the start of each map, and the player to respawn when they die.
+<code><b>–solo</b>[<b>-</b>]<b>net</b></code>    |Enables things usually intended for multiplayer to spawn at the start of each map, and the player to respawn if they die.
 <code><b>–timer</b> <i>minutes</i></code>       |Specifies a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game in a specific map.
