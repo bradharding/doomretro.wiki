@@ -2,7 +2,7 @@
 
 Version 3, 29 June 2007
 
-Copyright © 2007 [*Free Software Foundation, Inc.*](https://www.fsf.org)
+Copyright © 2007 [Free Software Foundation, Inc.](https://www.fsf.org)
 
 Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
 
@@ -10,7 +10,7 @@ Everyone is permitted to copy and distribute verbatim copies of this license doc
 
 The *GNU General Public License* is a free, copyleft license for software and other kinds of works.
 
-The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the *GNU General Public License* is intended to guarantee your freedom to share and change all versions of a program&mdash;to make sure it remains free software for all its users. We, the [*Free Software Foundation*](https://www.fsf.org/), use the *GNU General Public License* for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too.
+The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the *GNU General Public License* is intended to guarantee your freedom to share and change all versions of a program&mdash;to make sure it remains free software for all its users. We, the [Free Software Foundation](https://www.fsf.org/), use the *GNU General Public License* for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too.
 
 When we speak of free software, we are referring to freedom, not price. Our *General Public Licenses* are designed to make sure that you have the freedom to distribute copies of free software (and charge for them if you wish), that you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things.
 
@@ -198,9 +198,9 @@ Notwithstanding any other provision of this License, you have permission to link
 
 #### 14. Revised Versions of this License.<a name="14"></a>
 
-The [*Free Software Foundation*](https://www.fsf.org/) may publish revised and/or new versions of the *GNU General Public License* from time to time. Such new versions will be similar in spirit to the present version, but may differ in detail to address new problems or concerns.
+The [Free Software Foundation](https://www.fsf.org/) may publish revised and/or new versions of the *GNU General Public License* from time to time. Such new versions will be similar in spirit to the present version, but may differ in detail to address new problems or concerns.
 
-Each version is given a distinguishing version number. If the Program specifies that a certain numbered version of the *GNU General Public License* “or any later version” applies to it, you have the option of following the terms and conditions either of that numbered version or of any later version published by the [*Free Software Foundation*](https://www.fsf.org/). If the Program does not specify a version number of the *GNU General Public License*, you may choose any version ever published by the [*Free Software Foundation*](https://www.fsf.org/).
+Each version is given a distinguishing version number. If the Program specifies that a certain numbered version of the *GNU General Public License* “or any later version” applies to it, you have the option of following the terms and conditions either of that numbered version or of any later version published by the [Free Software Foundation](https://www.fsf.org/). If the Program does not specify a version number of the *GNU General Public License*, you may choose any version ever published by the [Free Software Foundation](https://www.fsf.org/).
 
 If the Program specifies that a proxy can decide which future versions of the *GNU General Public License* can be used, that proxy’s public statement of acceptance of a version permanently authorizes you to choose that version for the Program.
 
