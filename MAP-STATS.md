@@ -19,10 +19,10 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pickups</b></code> | <code><i>pickups</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
-| <code><b>Linedefs</b></code> | <code><i>linedefs</i></code> |
+| <code><b>Lines</b></code> | <code><i>lines</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Special</b></code> | <code><i>special</i></code> |
-| <code><b>Sidedefs</b></code> | <code><i>sidedefs</i></code> |
-| <code><b>Vertexes</b></code> | <code><i>vertexes</i></code> |
+| <code><b>Sides</b></code> | <code><i>sides</i></code> |
+| <code><b>Vertices</b></code> | <code><i>vertices</i></code> |
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
