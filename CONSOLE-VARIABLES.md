@@ -146,6 +146,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>secretmessages</b></code> | <code><b>on</b></code> | Toggles displaying a message when the player finds a secret.
 <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>sucktime</b></code> | <code><b>1</b></code> | The amount of time in hours the player can spend in the current map before that time “SUCKS”.
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
