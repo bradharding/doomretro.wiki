@@ -47,6 +47,7 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>compat_light</b></code> | -
 <code><b>compat_limitpain</b></code> | -
 <code><b>compat_nopassover</b></code> | -
+<code><b>compat_useblocking</b></code> | -
 <code><b>compat_vileghosts</b></code> | -
 <code><b>liquid</b> <i>flatname</i></code> | -
 <code><b>music</b> <i>lumpname</i></code> | -
