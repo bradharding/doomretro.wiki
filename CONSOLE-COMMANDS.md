@@ -9,7 +9,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
 <code><b>condump</b> [<i>filename</i>[<b>.txt</b>]]</code> | Dumps the contents of the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) to a file.
 <code><b>cvarlist</b> [<i>searchstring</i>]</code> | Lists all [console variables](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES).
-<code><b>endgame</b></code> | Ends a game.
+<code><b>endgame</b></code> | Ends the game.
 <code><b>exec</b> <i>filename</i>[<b>.cfg</b>]</code> | Executes all commands in a file.
 <code><b>exitmap</b></code> | Exits the current map.
 <code><b>explode</b>&nbsp;<b>barrels</b>&#124;<b>missiles</b></code> | Explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
@@ -21,7 +21,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | Executes a string of <i>commands</i> if a [<i>CVAR</i>](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) equals a <i>value</i>.
 <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[<b>friendly</b>&nbsp;]<i>[monster](#MONSTERS)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#MONSTERS)</i>.
 <code><b>license</b></code> | Displays the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/LICENSE).
-<code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a game from a file.
+<code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a savegame from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>[title](#TITLES)</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;</code><br><code><b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
 <code><b>maplist</b></code> | Lists all the maps in the currently loaded WADs.
 <code><b>mapstats</b></code> | Shows [stats about the current map](https://github.com/bradharding/doomretro/wiki/MAP-STATS).
