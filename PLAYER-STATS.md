@@ -26,6 +26,7 @@ Comprehensive stats about the player and their performance in the current map ma
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Spider masterminds</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Zombiemen</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Monsters killed while infighting</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>Monsters gibbed</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters respawned</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters resurrected</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters telefragged</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
