@@ -5,6 +5,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–autoload</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where files are automatically loaded from.
 <code><b>–blockmap</b></code>       |Rebuilds the blockmap of every map.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
+<code><b>–coop_spawns</b></code>    |Enables things usually intended for multiplayer to spawn at the start of each map.
 <code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game in a specific *DOOM* episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game in a specific *DOOM II* expansion.
@@ -24,7 +25,6 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames are saved and loaded.
 <code><b>–shot</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where screenshots are saved.
 <code><b>–skill</b>[<b>level</b>] <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
-<code><b>–solo</b>[<b>-</b>]<b>net</b></code>    |Enables things usually intended for multiplayer to spawn at the start of each map, and the player to respawn if they die.
 <code><b>–timer</b> <i>minutes</i></code>       |Specifies a time limit on each map.
 <code><b>–turbo</b> <i>speed</i></code>         |Changes the speed of the player.
 <code><b>–warp</b> <b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i></code></code>            |Autostarts a game in a specific map.
