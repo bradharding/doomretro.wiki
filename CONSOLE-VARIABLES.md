@@ -142,7 +142,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of sound effects made by monsters.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
-<code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
+<code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>8</b></code>).
 <code><b>secretmessages</b></code> | <code><b>on</b></code> | Toggles displaying a message when the player finds a secret.
 <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount the player’s view and weapon bob up and down when they stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
