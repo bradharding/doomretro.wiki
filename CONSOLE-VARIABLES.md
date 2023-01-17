@@ -138,7 +138,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>s_lowermenumusic</b></code> | <code><b>on</b></code> | Toggles lowering the music’s volume in the menu and console.
 <code><b>s_musicinbackground</b></code> | <code><b>off</b></code> | Toggles continuing to play music in the background when *DOOM Retro* loses focus.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music in each map.
+<code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music for each map.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of sound effects made by monsters.
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
