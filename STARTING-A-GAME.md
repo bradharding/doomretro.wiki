@@ -15,7 +15,7 @@ The most convenient way to start a game in *DOOM Retro* is to simply double-clic
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/iwad.png)|![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/game.png)
 :--- | :---
 <code><b>doom1.wad</b></code>             |*DOOM (Shareware)*
-<code><b>doom.wad</b></code>              |*DOOM* or *The Ultimate DOOM*
+<code><b>doom.wad</b></code>              |*DOOM*
 <code><b>doom2.wad</b></code>             |*DOOM II: Hell On Earth*
 <code><b>plutonia.wad</b></code>          |*Final DOOM: The Plutonia Experiment*
 <code><b>tnt.wad</b></code>               |*Final DOOM: TNT – Evilution*
