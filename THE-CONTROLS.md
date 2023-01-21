@@ -22,7 +22,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>F5</b></kbd> | Toggles low/high graphic detail.
 <kbd><b>F6</b></kbd> | Quicksaves a game.
 <kbd><b>F7</b></kbd> | Ends a game.
-<kbd><b>F8</b></kbd> | Toggles player messages on/off.
+<kbd><b>F8</b></kbd> | Toggles player messages.
 <kbd><b>F9</b></kbd> | Quickloads a game.
 <kbd><b>F10</b></kbd>&nbsp;or&nbsp;<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>F4</b></kbd> | Quits *DOOM Retro*.
 <kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Increases/decreases the gamma correction level.
