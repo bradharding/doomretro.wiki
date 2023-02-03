@@ -111,6 +111,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/t.png) | [*Tangerine Nightmare*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/tn)|CFD Team
 &nbsp; | [*Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b)<sup>[1](#1)</sup>|John Romero
+&nbsp; | [*Tetanus*](https://www.doomworld.com/forum/topic/133798/)|Egg Boy and others
 &nbsp; | [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen and others
 &nbsp; | [*TNT Revilution*](https://www.doomworld.com/idgames/levels/doom2/megawads/tntr)|Jaws in Space and others
 &nbsp; | [*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|The_trigger
