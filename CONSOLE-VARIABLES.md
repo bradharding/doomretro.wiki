@@ -68,7 +68,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of the controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the controller’s left and right thumbsticks.
-<code><b>joy_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks to use on the controller (<code><b>1</b></code> or <code><b>2</b></code>).
+<code><b>joy_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks on the controller (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button to perform a <code><b>+use</b></code> action.
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
