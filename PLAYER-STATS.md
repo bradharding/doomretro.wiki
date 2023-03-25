@@ -66,4 +66,4 @@ Comprehensive stats about the player and their performance in the current map ma
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#distancetraveled)</sup>These units may be changed to <code><b>meters</b>/<b>kilometers</b></code> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
+<a name="1"></a><sup>[1](#distancetraveled)</sup>These units may be changed to <code><b>meters</b>/<b>kilometers</b></code> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) from <code><b>imperial</b></code> to <code><b>metric</b></code>.
