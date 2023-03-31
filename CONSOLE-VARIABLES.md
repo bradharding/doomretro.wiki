@@ -34,6 +34,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>am_wallcolor</b></code> | <code><b>180</b></code> | The color of solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_yellowdoorcolor</b></code> | <code><b>162</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) unlocked with a yellow keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_yellowkeycolor</b></code> | <code><b>112</b></code> | The color of yellow keycards and skull keys in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>animatedstats</b></code> | <code><b>on</b></code> | Toggles animating the player’s health, armor and ammo in the status bar and widescreen HUD when they change.
 <code><b>ammo</b></code> | <code><b>50</b></code> | The amount of ammo the player has for their currently equipped weapon.
 <code><b>armor</b></code> | <code><b>0%</b></code> | The player’s armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | The player’s armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
