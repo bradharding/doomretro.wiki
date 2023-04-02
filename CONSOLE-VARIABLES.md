@@ -152,7 +152,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed the player moves (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>4.8.1</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<code><b>vid_borderlesswindow</b></code> | <code><b>off</b></code> | Toggles using a borderless window when fullscreen.
+<code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
@@ -162,7 +162,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
-<code><b>vid_vsync</b></code> | <code><b>on</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
+<code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
