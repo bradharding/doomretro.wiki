@@ -63,4 +63,4 @@ Double-clicking on the shortcut’s icon will then load the WAD(s) with *DOOM Re
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
 <a name="1"></a><sup>[1](#WAD)</sup>“WAD” is an acronym for “Where’s All the Data”.<br>
-<a name="2"></a><sup>[2](#shareware)</sup>PWADs may not be loaded with *DOOM (Shareware)’s* IWAD.
+<a name="2"></a><sup>[2](#shareware)</sup>PWADs may not be loaded with <code><b>DOOM1.WAD</b></code>.
