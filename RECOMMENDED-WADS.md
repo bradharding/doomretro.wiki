@@ -133,4 +133,4 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#phobosmissioncontrol)</sup>The maps *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero are included with *DOOM Retro*. They can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.
+<a name="1"></a><sup>[1](#phobosmissioncontrol)</sup>The maps *E1M4B: Phobos Mission Control* and *E1M8B: Tech Gone Bad* by John Romero are included with *DOOM Retro*. They can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when <code><b>DOOM.WAD</b></code> has been loaded.
