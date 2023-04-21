@@ -38,7 +38,7 @@ Alternatively, you may want to create a shortcut for every WAD in your collectio
 <b>
 
 ```
-doomretro.exe -iwad C:\DOOM\doom.wad
+doomretro.exe -iwad C:\DOOM\DOOM.WAD
 ```
 
 </b>
