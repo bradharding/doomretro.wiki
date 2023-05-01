@@ -40,7 +40,7 @@ Comprehensive stats about the player and their performance in the current map ma
 | <code><b>Armor picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Health picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Secrets found</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| <code><b>Time played</b></code> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>SUCKS!</b></code> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>Over </b><i>total</i><b> hours!</b></code> |
+| <code><b>Time played</b></code><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>SUCKS!</b></code> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>Over </b><i>total</i><b> hours!</b></code> |
 | <code><b>Damage inflicted</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Damage received</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Deaths</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
