@@ -94,11 +94,11 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
 <code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of the colors on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
-<code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing when nearby barrels or rockets explode.
+<code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing when barrels or rockets explode nearby.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
 <code><b>r_corpses_moreblood</b></code> | <code><b>on</b></code> | Toggles blood splats spawned around corpses at the start of each map.
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they drop being nudged when walked over.
-<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when nearby barrels or rockets explode.
+<code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when barrels or rockets explode nearby.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
 <code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when the player is injured.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
