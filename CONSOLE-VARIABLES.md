@@ -92,7 +92,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
-<code><b>r_color</b></code> | <code><b>100%</b></code> | The intensity of the colors on the screen (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing when barrels or rockets explode nearby.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
@@ -125,6 +124,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To see the value o
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while the player wears a radiation shielding suit power-up.
 <code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by the player and cyberdemons.
+<code><b>r_saturation</b></code> | <code><b>100%</b></code> | The saturation of the colors on the screen (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
