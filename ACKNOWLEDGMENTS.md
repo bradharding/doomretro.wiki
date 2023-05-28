@@ -51,7 +51,7 @@ Here’s a list of the many people who have contributed in some way to the devel
 
 [*DOOM* widescreen modding assets](https://bethesda.net/en/game/doom-widescreen-mods). Available under license by Bethesda.
 
-[*Classic Doomguy*](https://www.newgrounds.com/art/view/buster98/classic-doomguy) used on [www.doomretro.com](https://www.doomretro.com/) by Sean Brennan.  Released under the [*Creative Commons (BY-NC 3.0)*](https://creativecommons.org/licenses/by-nc/3.0/) license.
+[*Classic Doomguy*](https://www.newgrounds.com/art/view/buster98/classic-doomguy) by [Sean Brennan](https://twitter.com/BusterToon). Released under the [*Creative Commons (BY-NC 3.0)*](https://creativecommons.org/licenses/by-nc/3.0/) license.
 
 <br>
 <br>
