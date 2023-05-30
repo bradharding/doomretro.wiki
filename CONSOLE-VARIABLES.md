@@ -1,4 +1,4 @@
-Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd><b>ENTER</b></kbd>. To change the value of a CVAR, type its name followed by its new value, and then press <kbd><b>ENTER</b></kbd>. Changes to CVARs are saved in <code><b>doomretro.cfg</b></code>.
+Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value of a CVAR, type its name in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) and press <kbd><b>ENTER</b></kbd>. To change the value of a CVAR, type its name followed by its new value and then press <kbd><b>ENTER</b></kbd>. Changes to CVARs are saved in <code><b>doomretro.cfg</b></code>.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/cvar.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/default.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :--- | :--- | 
