@@ -32,6 +32,8 @@ Here’s a list of the many people who have contributed in some way to the devel
 
 *Crispy DOOM* by Fabian Greffrath.
 
+*Woof!* by Fabian Greffrath and Roman Fomin.
+
 *International DOOM* by Julia Nechaevsky.
 
 <br>
