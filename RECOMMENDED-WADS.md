@@ -72,7 +72,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Literalism*](https://www.doomworld.com/forum/topic/124896/)|Various
 &nbsp; | [*Lost Civilization*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/joi_lstcv15)|Jaakko “Jaska” Impola
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/m.png) | [*Machete*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/machetefinal)|A2Rob
-&nbsp; | [*Maskim Xul*](https://www.doomworld.com/files/file/19071-maskim-xul/)|Obsidian
+&nbsp; | [*Maskim Xul*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/maskimxul)|Obsidian
 &nbsp; | [*Mausoleum Nefarium*](https://www.doomworld.com/forum/topic/130049/)|Doomer Boards
 &nbsp; | [*Mayan Reynolds*](https://www.doomworld.com/idgames/levels/doom2/m-o/mynrnlds)|Egg Boy
 &nbsp; | [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
