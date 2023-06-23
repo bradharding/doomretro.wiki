@@ -1,4 +1,4 @@
-Comprehensive stats about the current map may be displayed by entering the <code><b>mapstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
+Comprehensive stats about the current map may be displayed by entering the <code><b>mapstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console). These stats are as follows:
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) |
 | :--- | :--- | 
@@ -47,4 +47,4 @@ Comprehensive stats about the current map may be displayed by entering the <code
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#dimensions)</sup>These units may be displayed in <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) to <code><b>metric</b></code>.
+<a name="1"></a><sup>[1](#dimensions)</sup>These units may be displayed in <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) to <code><b>metric</b></code>.
