@@ -5,7 +5,7 @@
 <br>
 <br>
 
-<a name="USING-THE-WAD-LAUNCHER"></a>
+<a name="Using-the-WAD-Launcher"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-wad-launcher.png)
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/wadlauncher.png)
@@ -30,10 +30,10 @@ The next time *DOOM Retro* is run, the folder that you last navigated to will be
 <br>
 <br>
 
-<a name="USING-THE-COMMAND-LINE"></a>
+<a name="Using-the-Command-Line"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-command-line.png)
 
-Alternatively, you may want to create a shortcut for every WAD in your collection. To do this, right-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe</b></code> and then click “Create shortcut”. A new file called <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS) followed by the full path of your chosen IWAD file. For example:
+Alternatively, you may want to create a shortcut for every WAD in your collection. To do this, right-click on <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe</b></code> and then click “Create shortcut”. A new file called <code><b>![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/icon.png) doomretro.exe - Shortcut.lnk</b></code> will be created. Right-click on its icon and then click “Properties”. At the end of the text in the “Target” field, add the <code><b>-iwad</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/Command-Line-Parameters) followed by the full path of your chosen IWAD file. For example:
 
 <b>
 
@@ -43,7 +43,7 @@ doomretro.exe -iwad C:\DOOM\DOOM.WAD
 
 </b>
 
-To load a PWAD as well, use the <code><b>–file</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/COMMAND-LINE-PARAMETERS), like in the following example:
+To load a PWAD as well, use the <code><b>–file</b></code> [command-line parameter](https://github.com/bradharding/doomretro/wiki/Command-Line-Parameters), like in the following example:
 
 <b>
 
