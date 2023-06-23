@@ -25,7 +25,7 @@
 <code><b>Fullbright</b></code> | -
 <code><b>Blood&nbsp;color</b></code> | -
 <code><b>Shadow&nbsp;offset</b></code> | -
-<code><b>Name</b></code> | The name used in obituaries in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE), and as a parameter for the <code><b>spawn</b></code> and <code><b>kill</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
+<code><b>Name</b></code> | The name used in obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console), and as a parameter for the <code><b>spawn</b></code> and <code><b>kill</b></code> [CCMDs](https://github.com/bradharding/doomretro/wiki/Console-Commands).
 
 <br>
 <br>
