@@ -8,7 +8,7 @@
 
 *DOOM Retro* is and always will be intentionally minimalistic in its approach, and does a few things differently. It supports all [vanilla](https://doomwiki.org/wiki/Doom_engine#Vanilla_Doom), [limit removing](https://doomwiki.org/wiki/Limit_removing), [*BOOM*](https://doomwiki.org/wiki/Boom), [*MBF*](https://doomwiki.org/wiki/MBF) and [*MBF21*](https://doomwiki.org/wiki/MBF21)-compatible maps and mods. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support their recording or playback.
 
-*DOOM Retro* is singleplayer only. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as free, [open source](https://en.wikipedia.org/wiki/Open_source) software under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/LICENSE), *DOOM Retro’s* 100,000 or so lines of code are diligently maintained in this public [*Git*](https://git-scm.com/) repository and regularly compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community 2022*](https://visualstudio.microsoft.com/vs/community/). Although next to no support is provided, *DOOM Retro’s* source code may also be compiled and run under both [*Linux*](https://www.linux.org/) and [*macOS*](https://www.apple.com/macos/).
+*DOOM Retro* is singleplayer only. Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as free, [open source](https://en.wikipedia.org/wiki/Open_source) software under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/License), *DOOM Retro’s* 100,000 or so lines of code are diligently maintained in this public [*Git*](https://git-scm.com/) repository and regularly compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community 2022*](https://visualstudio.microsoft.com/vs/community/). Although next to no support is provided, *DOOM Retro’s* source code may also be compiled and run under both [*Linux*](https://www.linux.org/) and [*macOS*](https://www.apple.com/macos/).
 
 The very latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
@@ -16,14 +16,14 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 <a name="FEATURES"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/features.png)
 
-- [x] A smart, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/STARTING-A-GAME#USING-THE-WAD-LAUNCHER) is built in.
+- [x] A smart, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#Using-the-WAD-Launcher) is built in.
 - [x] Version 2.28.0 of the [*SDL (Simple DirectMedia Layer)*](https://www.libsdl.org/) library is used.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*) is used, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer is used.
 - [x] Every frame is scaled up onto the screen using hardware acceleration with either the [*OpenGL*](https://www.opengl.org/) or [*Direct3D*](https://docs.microsoft.com/windows/win32/direct3d) APIs.
 - [x] A widescreen mode is available, easily accessible at any time by pressing the <kbd><b>+</b></kbd> key, and with a choice of two different heads-up displays.
 - [x] Windowed and fullscreen modes are switchable at any time by pressing <kbd><b>ALT</b></kbd> + <kbd><b>ENTER</b></kbd>.
-- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) is always available by pressing the <kbd><b>~</b></kbd> key, where all messages are displayed and all settings may be changed.
+- [x] A powerful and unobtrusive [console](https://github.com/bradharding/doomretro/wiki/The-Console) is always available by pressing the <kbd><b>~</b></kbd> key, where all messages are displayed and all settings may be changed.
 - [x] The framerate is uncapped.
 - [x] Motion blur can be applied when the player turns around quickly.
 - [x] MUS, MIDI, MP3, Ogg Vorbis, WAV, FLAC and MOD music lumps are supported.
@@ -32,7 +32,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] All blood spilled leaves permanent splats on the floor.
 - [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, and lost souls have none.
 - [x] Blood is spilled during a melee attack from a monster.
-- [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map using the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS).
+- [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map using the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands).
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
 - [x] Objects are partially submerged and bob up and down, and the player’s view is lowered, when in liquid.
@@ -49,7 +49,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is partial support for [<code><b>UMAPINFO</b></code>](https://doomwiki.org/wiki/UMAPINFO) lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (that is automatically loaded if found).
-- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
+- [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, which include Nerve Software’s *No Rest For The Living* expansion (that is automatically loaded if found).
 - [x] There is also specific support for:
   - [x] [*Freedoom: Phase 1*](https://freedoom.github.io/) and [*Freedoom: Phase 2*](https://freedoom.github.io/),
@@ -85,14 +85,14 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
   - [x] Incorrect textures,
   - [x] Misaligned textures,
   - [x] Monsters that are stuck in walls or each other.
-- [x] Comprehensive [player](https://github.com/bradharding/doomretro/wiki/PLAYER-STATS) and [map stats](https://github.com/bradharding/doomretro/wiki/MAP-STATS) are available.
-- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP):
+- [x] Comprehensive [player](https://github.com/bradharding/doomretro/wiki/Player-Stats) and [map stats](https://github.com/bradharding/doomretro/wiki/Map-Stats) are available.
+- [x] Significant changes have been made to the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap):
   - [x] The automap updates dynamically as the player moves around the map,
-  - [x] The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-EXTERNAL-AUTOMAP),
+  - [x] The automap may be shown on an [external display](https://github.com/bradharding/doomretro/wiki/The-Automap#External-Automap),
   - [x] A rotate mode can be toggled on or off using the <kbd><b>R</b></kbd> key, 
   - [x] Solid walls are twice as wide and are drawn over other lines,
   - [x] Secrets are drawn correctly as they are discovered by the player,
-  - [x] The [path](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP#THE-PLAYERS-PATH) the player takes around a map can be displayed.
+  - [x] The [path](https://github.com/bradharding/doomretro/wiki/The-Automap#Player-Path) the player takes around a map can be displayed.
 - [x] Several improvements have been made to the menu and player messages.
 - [x] Screenshots have been enhanced:
   - [x] Screenshots can be taken at any time using the <kbd><b>PRINTSCREEN</b></kbd> key,
