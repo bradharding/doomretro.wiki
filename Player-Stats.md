@@ -1,4 +1,4 @@
-Comprehensive stats about the player and their performance in the current map may be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/CONSOLE-COMMANDS) in the [console](https://github.com/bradharding/doomretro/wiki/THE-CONSOLE). These stats are as follows:
+Comprehensive stats about the player and their performance in the current map may be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console). These stats are as follows:
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/total.png) |
 | :--- | :--- | :--- | 
@@ -58,7 +58,7 @@ Comprehensive stats about the player and their performance in the current map ma
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>BFG-9000</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> |
 | <code><b>Favorite weapon</b></code><br><br><br><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Fists</i></b></code><br> or <code><b><i>Chainsaw</i></b></code><br> or <code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>Fists</i></b></code><br> or <code><b><i>Chainsaw</i></b></code><br> or <code><b><i>Pistol</i></b></code><br> or <code><b><i>Shotgun</i></b></code><br> or <code><b><i>Super shotgun</i></b></code><br> or <code><b><i>Chaingun</i></b></code><br> or <code><b><i>Rocket launcher</i></b></code><br> or <code><b><i>Plasma rifle</i></b></code><br> or <code><b><i>BFG-9000</i></b></code> |
 | <a name="distancetraveled"></a><code><b>Distance traveled</b></code> | <code><i>current</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> | <code><i>total</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
-| <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/The-Automap) opened</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 <br>
 <br>
 <br>
@@ -66,4 +66,4 @@ Comprehensive stats about the player and their performance in the current map ma
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#distancetraveled)</sup>These units may be changed to <code><b>meters</b>/<b>kilometers</b></code> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/CONSOLE-VARIABLES) from <code><b>imperial</b></code> to <code><b>metric</b></code>.
+<a name="1"></a><sup>[1](#distancetraveled)</sup>These units may be changed to <code><b>meters</b>/<b>kilometers</b></code> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) from <code><b>imperial</b></code> to <code><b>metric</b></code>.
