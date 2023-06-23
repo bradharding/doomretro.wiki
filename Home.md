@@ -13,7 +13,7 @@
 The very latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 <br>
 <br>
-<a name="FEATURES"></a> 
+<a name="Features"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/features.png)
 
 - [x] A smart, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#Using-the-WAD-Launcher) is built in.
@@ -103,7 +103,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 
 <br>
 
-<a name="SCREENSHOTS"></a> 
+<a name="Screenshots"></a> 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/screenshots.png)
 <br>
 
