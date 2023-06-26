@@ -32,6 +32,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/c.png) | [*Candlemass*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/candlemass)|Obsidian
 &nbsp; | [*Carnage Oasis*](https://www.doomworld.com/forum/topic/124319/)|Doomer Boards
 &nbsp; | [*Cipher*](https://www.doomworld.com/forum/topic/102961/)|Scotty
+&nbsp; | [*The Cognition Engine*](https://www.doomworld.com/forum/topic/133796/)|Snowy44
 &nbsp; | [*Crossbearer*](https://www.doomworld.com/forum/topic/97114/)|Henry “HAK3180” Korver
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
