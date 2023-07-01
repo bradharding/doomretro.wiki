@@ -20,7 +20,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>help</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | Executes a string of <i>commands</i> if a [<i>CVAR</i>](https://github.com/bradharding/doomretro/wiki/Console-Variables) equals a <i>value</i>.
 <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#monsters)</i>.
-<code><b>license</b></code> | Displays the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/License).
+<code><b>license</b></code> | Shows the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/License).
 <code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a savegame from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>[title](#titles)</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;</code><br><code><b>last</b>&#124;<b>random</b></code> | Warps the player to another map.
 <code><b>maplist</b></code> | Lists all the maps in the currently loaded WADs.
@@ -35,7 +35,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, 
 <code><b>playerstats</b></code> | Shows [stats about the player](https://github.com/bradharding/doomretro/wiki/Player-Stats).
 <code><b>print</b> [<b>“</b>]<i>message</i>[<b>”</b>]</code> | Prints a player “<i>message</i>”.
 <code><b>quit</b></code> | Quits to the desktop.
-<code><b>readme</b></code> | Displays the accompanying readme file for the currently loaded PWAD.
+<code><b>readme</b></code> | Shows the accompanying readme file for the currently loaded PWAD.
 <code><b>regenhealth</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles regenerating the player’s health by 1% every second when it’s below 100%.
 <code><b>remove</b>&nbsp;<b>items</b>&#124;<b>decorations</b>&#124;<b>corpses</b>&#124;<b>bloodsplats</b>&#124; <b>items</b>&#124;<i>[item](#items)</i>&#124;<b>everything</b></code> | Removes all <code><b>decorations</b></code>, <code><b>corpses</b></code>, <code><b>bloodsplats</b></code>, <code><b>items</b></code>, a type of <i>[item](#items)</i>, or <code><b>everything</b></code>.
 <code><b>reset</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Resets a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i> to its default.
