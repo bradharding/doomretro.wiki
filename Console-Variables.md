@@ -58,7 +58,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>health</b></code> | <code><b>100%</b></code> | The player’s health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
-<code><b>iwadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the current IWAD is in.
 <code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the controller’s thumbsticks is analog or digital.
 <code><b>joy_deadzone_left</b></code> | <code><b>25%</b></code> | The dead zone of the controller’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>joy_deadzone_right</b></code> | <code><b>25%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -168,6 +167,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened using the WAD launcher.<sup>[3](#3)</sup>
+<code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | The player’s currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount the player’s weapon bobs as they move (<code><b>0%</b></code> to <code><b>100%</b></code>).
