@@ -99,7 +99,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they drop being nudged when walked over.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when barrels or rockets explode nearby.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
-<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when the player is injured.
+<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when the player receives damage.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
