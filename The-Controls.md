@@ -80,4 +80,4 @@ Here are the default controls on a controller:
 
 <a name="1"></a><sup>[1](#fists)</sup>The chainsaw replaces the player’s fists once they pick one up. Only once the player has also picked up a berserk power-up, and only until the end of the map, are they able to switch between their fists and chainsaw.<br>
 <a name="2"></a><sup>[2](#shotgun)</sup>The player can only equip a super shotgun in *DOOM II*.<br>
-<a name="3"></a><sup>[3](#plasmarifle)</sup>The player can’t equip a plasma rifle or BFG-9000 in *DOOM (Shareware)*.
+<a name="3"></a><sup>[3](#plasmarifle)</sup>The player can’t equip a plasma rifle or BFG-9000 in the shareware version of *DOOM*.
