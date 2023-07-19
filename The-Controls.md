@@ -68,6 +68,8 @@ The mouse may also be used to look up and down by enabling the <code><b>mouseloo
 
 *DOOM Retro* supports all modern controllers such as the [*Xbox Elite Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense*](https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/). Controllers can be connected at any time, even once a game has started, and will rumble when the player is injured, fires their weapon, picks up something, or a nearby barrel explodes.
 
+Here are the default controls on a controller:
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/controller.png)
 
 <br>
