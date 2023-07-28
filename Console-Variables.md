@@ -59,8 +59,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once the player dies.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving the player and monsters infinite height.
 <code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the controller’s thumbsticks is analog or digital.
-<code><b>joy_deadzone_left</b></code> | <code><b>25%</b></code> | The dead zone of the controller’s left thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>joy_deadzone_right</b></code> | <code><b>25%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>joy_deadzone_left</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s left thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
+<code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the controller’s right thumbstick when the player looks up or down.
 <code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when the player is near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when the player receives damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
