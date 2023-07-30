@@ -166,7 +166,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen mode.
 <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
-<code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened using the WAD launcher.<sup>[3](#3)</sup>
+<code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | The player’s currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
