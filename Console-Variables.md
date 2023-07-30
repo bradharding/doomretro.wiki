@@ -18,7 +18,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height (<code><b>0</b></code> to <code><b>255</b></code>).
 <a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[1](#1)</sup>
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-<code><b>am_gridcolor</b></code> | <code><b>5</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>am_gridcolor</b></code> | <code><b>6</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_gridsize</b></code> | <code><b>128×128</b></code> | The size of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>am_markcolor</b></code> | <code><b>89</b></code> | The color of marks in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_path</b></code> | <code><b>off</b></code> | Toggles the player’s path in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
