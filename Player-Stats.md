@@ -2,7 +2,7 @@ Comprehensive stats about the player and their performance in the current map ma
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/total.png) |
 | :--- | :--- | :--- | 
-| [<code><b>Map explored</b></code> | <code><i>current</i><b>%</b></code> | <code><b>&ndash;</b></code>] |
+| [<code><b>Map explored</b></code> | <code><i>current</i><b>%</b></code> | <code><b>&ndash;</b></code> |
 | <code><b>Maps started</b></code> | <code><b>&ndash;</b></code> | <code><i>total</i></code> |
 | <code><b>Maps completed</b></code> | <code><b>&ndash;</b></code> | <code><i>total</i></code> |
 | <code><b>Games saved</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
