@@ -31,7 +31,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] More blood is spilled when shooting monsters.
 - [x] All blood spilled leaves permanent splats on the floor.
 - [x] Cacodemons have blue blood, hell knights and barons of hell have green blood, and lost souls have none.
-- [x] Blood is spilled during a melee attack from a monster.
+- [x] Blood is spilled during melee attacks from monsters.
 - [x] Friendly monsters, including *MBF*-compatible “helper dogs”, may be spawned in a map using the <code><b>spawn</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands).
 - [x] Dynamic shadows are cast by monsters.
 - [x] Liquid sectors bob up and down.
