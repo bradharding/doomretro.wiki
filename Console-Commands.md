@@ -1,4 +1,4 @@
-Here is a list of *DOOM Retro’s* console commands (CCMDs). To execute a CCMD, type its name in the [console](https://github.com/bradharding/doomretro/wiki/The-Console), followed by any parameters, and press <kbd><b>ENTER</b></kbd>.
+Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type its name in the [console](https://github.com/bradharding/doomretro/wiki/The-Console), followed by any parameters, and press <kbd><b>ENTER</b></kbd>.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/ccmd.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
