@@ -30,7 +30,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 <a name="nomonsters"></a><code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not targeting the player.
-<code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with 100% health, no armor, and only a pistol with 50 bullets.<sup>[2](#2)</sup>
+<code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the player starting each map with 100% health, no armor, and only their pistol with 50 bullets.<sup>[2](#2)</sup>
 <code><b>play</b>&nbsp;<i>[soundeffect](#sfx)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound effect](#sfx)</i> or <i>[music](#music)</i> lump.
 <code><b>playerstats</b></code> | Shows [stats about the player](https://github.com/bradharding/doomretro/wiki/Player-Stats).
 <code><b>print</b> [<b>“</b>]<i>message</i>[<b>”</b>]</code> | Prints a player “<i>message</i>”.
