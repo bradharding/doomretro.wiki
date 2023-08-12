@@ -112,7 +112,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display in widescreen mode.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display in widescreen mode.
-<code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bob of liquid sectors and the sprites in them.
+<code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors and the sprites in them.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
 <code><b>r_liquid_current</b></code> | <code><b>on</b></code> | Toggles a slight current being applied to liquid sectors.
 <code><b>r_liquid_lowerview</b></code> | <code><b>on</b></code> | Toggles lowering your view when you are in a liquid sector.
@@ -170,7 +170,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | Your currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
-<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount your weapon bobs as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount your weapon bobs up and down as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bounce of your weapon when you land after a fall.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoil of your weapon when you fire it.
 
