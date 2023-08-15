@@ -6,6 +6,8 @@
 
 *BOOM* by Lee Killough, Jim Flynn, Rand Phares, Ty Halderman and Stan Gula.
 
+*Marine’s Best Friend (MBF)* by Lee Killough.
+
 <br>
 <br>
 
@@ -21,8 +23,6 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 <br>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/code-also-utilized-from.png)
-
-*Marine’s Best Friend (MBF)* by Lee Killough.
 
 *Smack My Marine Up (SMMU)* by Simon Howard.
 
