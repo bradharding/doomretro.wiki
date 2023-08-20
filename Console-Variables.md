@@ -170,7 +170,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
 <code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
-<code><b>weapon</b></code> | <code><b>pistol</b></code> | Your currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>bfg9000</b></code>).
+<code><b>weapon</b></code> | <code><b>pistol</b></code> | Your currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, <code><b>supershotgun</b></code>, <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, <code><b>plasmarifle</b></code> or <code><b>BFG9000</b></code>).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount your weapon bobs up and down as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bounce of your weapon when you land after a fall.
 <code><b>weaponrecoil</b></code> | <code><b>off</b></code> | Toggles the recoil of your weapon when you fire it.
