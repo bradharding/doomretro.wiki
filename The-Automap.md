@@ -1,4 +1,4 @@
-The automap is a top-down representation of the current map and the player’s position within it. It may be opened at any time during a game by pressing the <kbd><b>TAB</b></kbd> key.
+The automap is a top-down representation of the current map and your position within it. It may be opened at any time during a game by pressing the <kbd><b>TAB</b></kbd> key.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap1.png)
 
@@ -36,7 +36,7 @@ The automap may be shown on an external display by enabling the <code><b>am_exte
 <a name="Player-Path"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-path.png)
 
-The path the player takes and the distance they have traveled may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The path you take and the distance you have traveled may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
@@ -47,7 +47,7 @@ The path the player takes and the distance they have traveled may be displayed i
 <a name="Player-Stats"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
-The amount of time the player has been in the current map, the monsters they have killed, the items they have picked up and the secrets they have found, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The amount of time you have been in the current map, the monsters you have killed, the items you have picked up and the secrets you have found, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap4.png)
 
