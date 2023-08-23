@@ -58,5 +58,5 @@ The amount of time you have been in the current map, the monsters you have kille
  
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#clearsmarks)</sup>Press the <kbd><b>C</b></kbd> key to clear the last mark added. Hold the key down to clear all of them.<br>
+<a name="1"></a><sup>[1](#clearsmarks)</sup>Press the <kbd><b>C</b></kbd> key to clear the last mark you added. Hold the key down to clear all of them.<br>
 <a name="2"></a><sup>[2](#pans)</sup>You may only pan around the automap while follow mode is off.
