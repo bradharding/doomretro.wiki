@@ -6,7 +6,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_allmapcdwallcolor</b></code> | <code><b>109</b></code> | The color of unmapped lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a ceiling’s height once you have a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of unmapped lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height once you have a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of unmapped solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) once you have a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>am_antialiasing</b></code> | <code><b>on</b></code> | Toggles anti-aliasing in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the [automap’s](https://github.com/bradharding/doomretro/wiki/The-Automap) background (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_bloodsplatcolor</b></code> | <code><b>124</b></code> | The color of blood splats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_bluedoorcolor</b></code> | <code><b>162</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) unlocked with a blue keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
@@ -86,7 +86,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | Your name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
-<code><b>r_antialiasing</b></code> | <code><b>on</b></code> | Toggles anti-aliasing when the graphic detail is low.
+<code><b>r_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing when the graphic detail is low.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by you and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
 <code><b>r_blood_melee</b></code> | <code><b>on</b></code> | Toggles spawning blood during melee attacks from monsters.
