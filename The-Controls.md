@@ -2,10 +2,11 @@
 
 The best way to play *DOOM Retro* is to use mouse and keyboard together. You can also play using just the keyboard, or a controller. Most controls may be changed using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
-<a name="Using-the-Keyboard"></a>
+<br>
+<br>
+<br>
 
-<br>
-<br>
+<a name="Using-the-Keyboard"></a>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-keyboard.png)
 
@@ -49,11 +50,11 @@ Here’s a list of the default keyboard controls:
 <kbd><b>CTRL</b></kbd> | Fires the player’s currently equipped weapon.
 <kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Makes the player use a switch or door.
 
-<a name="Using-the-Mouse"></a>
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
+<a name="Using-the-Mouse"></a>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-mouse.png)
 
@@ -61,11 +62,11 @@ Moving the mouse left or right will turn the player, and while also holding down
 
 The mouse may also be used to look up and down by enabling the <code><b>mouselook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
-<a name="Using-a-Controller"></a>
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
+<a name="Using-a-Controller"></a>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-a-controller.png)
 
