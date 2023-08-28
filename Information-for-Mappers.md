@@ -7,6 +7,7 @@
 <br>
 
 <a name="DEHACKED-LUMPS"></a>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/dehacked-lumps.png)
 
 *DOOM Retro* fully supports both [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) and [*DeHackEd with BOOM extensions*](http://doomwiki.org/wiki/BEX) files, with either a <code><b>.deh</b></code> or <code><b>.bex</b></code> extension, but more commonly as a <code><b>DEHACKED</b></code> lump in a PWAD file.
@@ -32,6 +33,7 @@
 <br>
 
 <a name="MAPINFO-LUMPS"></a>
+
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/mapinfo-lumps.png)
 
 *DOOM Retro* partially supports <code><b>MAPINFO</b></code> lumps. They need to be in the older format first introduced in *Hexen*, rather than the newer format used by the *ZDoom* family of source ports. These lumps can also be named <code><b>RMAPINFO</b></code> and can contain some entries specific to *DOOM Retro’s* features.
