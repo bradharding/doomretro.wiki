@@ -31,11 +31,10 @@ The automap may be shown on an external display by enabling the <code><b>am_exte
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap2.png)
 
 <br>
+<br>
+<br>
 
 <a name="Player-Path"></a>
-
-<br>
-<br>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-path.png)
 
