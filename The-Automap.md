@@ -18,33 +18,36 @@ While the automap is open, there are a few additional controls:
 <kbd><b>0</b></kbd>                                         | Toggles full zoom.
 <kbd><b>&uarr;</b></kbd> / <kbd><b>&darr;</b></kbd> / <kbd><b>&larr;</b></kbd> / <kbd><b>&rarr;</b></kbd> | <a name="pans"></a>Pans around the automap.<sup>[2](#2)</sup>
 
+<a name="External-Automap"></a>
+
 <br>
 <br>
 <br>
 
-<a name="External-Automap"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/external-automap.png)
 
 The automap may be shown on an external display by enabling the <code><b>am_external</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap2.png)
 
+<a name="Player-Path"></a>
+
 <br>
 <br>
 <br>
 
-<a name="Player-Path"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-path.png)
 
 The path you take and the distance you have traveled may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
+<a name="Player-Stats"></a>
+
 <br>
 <br>
 <br>
 
-<a name="Player-Stats"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
 The amount of time you have been in the current map, the monsters you have killed, the items you have picked up and the secrets you have found, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
