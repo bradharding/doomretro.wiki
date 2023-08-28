@@ -2,10 +2,11 @@
 
 The best way to play *DOOM Retro* is to use mouse and keyboard together. You can also play using just the keyboard, or a controller. Most controls may be changed using the <code><b>bind</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in *DOOM Retro’s* [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
+<a name="Using-the-Keyboard"></a>
+
 <br>
 <br>
 
-<a name="Using-the-Keyboard"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-keyboard.png)
 
 Here’s a list of the default keyboard controls:
@@ -48,22 +49,24 @@ Here’s a list of the default keyboard controls:
 <kbd><b>CTRL</b></kbd> | Fires the player’s currently equipped weapon.
 <kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Makes the player use a switch or door.
 
+<a name="Using-the-Mouse"></a>
+
 <br>
 <br>
 <br>
 
-<a name="Using-the-Mouse"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-mouse.png)
 
 Moving the mouse left or right will turn the player, and while also holding down the <kbd><b>ALT</b></kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
 The mouse may also be used to look up and down by enabling the <code><b>mouselook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
+<a name="Using-a-Controller"></a>
+
 <br>
 <br>
 <br>
 
-<a name="Using-a-Controller"></a>
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-a-controller.png)
 
 *DOOM Retro* supports all modern controllers such as the [*Xbox Elite Wireless Controller Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense Wireless Controller*](https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/). They can be connected at any time, even once a game has started, and will rumble when the player is injured, fires their weapon, picks something up, or a nearby barrel explodes.
