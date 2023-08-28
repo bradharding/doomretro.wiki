@@ -13,7 +13,6 @@
 The very latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 
 <br>
-<br>
 
 <a name="Features"></a> 
 
