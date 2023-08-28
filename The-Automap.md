@@ -18,11 +18,11 @@ While the automap is open, there are a few additional controls:
 <kbd><b>0</b></kbd>                                         | Toggles full zoom.
 <kbd><b>&uarr;</b></kbd> / <kbd><b>&darr;</b></kbd> / <kbd><b>&larr;</b></kbd> / <kbd><b>&rarr;</b></kbd> | <a name="pans"></a>Pans around the automap.<sup>[2](#2)</sup>
 
-<a name="External-Automap"></a>
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
+<a name="External-Automap"></a>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/external-automap.png)
 
@@ -42,11 +42,11 @@ The path you take and the distance you have traveled may be displayed in the aut
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
-<a name="Player-Stats"></a>
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
+<a name="Player-Stats"></a>
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
