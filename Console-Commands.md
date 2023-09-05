@@ -15,7 +15,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>explode</b>&nbsp;<b>barrels</b>&#124;<b>missiles</b></code> | Explodes all <code><b>barrels</b></code> or <code><b>missiles</b></code>.
 <code><b>fastmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles fast monsters.
 <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
-<code><b>give</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>all</b>&#124;<i>[item](#items)</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, or <code><b>all</b></code> or certain <i>[items](#items)</i> to you.
+<code><b>give</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>powerups</b>&#124;<b>all</b>&#124;<i>[item](#items)</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>powerups</b></code>, or <code><b>all</b></code> or certain <i>[items](#items)</i> to you.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
 <code><b>help</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 <code><b>if</b> <i>CVAR</i> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | Executes a string of <i>commands</i> if a [<i>CVAR</i>](https://github.com/bradharding/doomretro/wiki/Console-Variables) equals a <i>value</i>.
@@ -29,7 +29,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>newgame</b></code> | Starts a new game.
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 <a name="nomonsters"></a><code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
-<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not targeting tyou.
+<code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not targeting you.
 <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles you starting each map with 100% health, no armor, and only their pistol with 50 bullets.<sup>[2](#2)</sup>
 <code><b>play</b>&nbsp;<i>[soundeffect](#sfx)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound effect](#sfx)</i> or <i>[music](#music)</i> lump.
 <code><b>playerstats</b></code> | Shows [stats about you](https://github.com/bradharding/doomretro/wiki/Player-Stats).
