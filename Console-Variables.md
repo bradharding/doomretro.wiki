@@ -58,7 +58,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>100%</b></code> | Your health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once you die.
-<code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving you and monsters infinite height.
+<code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving you and everything else in the current map infinite height.
 <code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the controller’s thumbsticks is analog or digital.
 <code><b>joy_deadzone_left</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s left thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
 <code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
