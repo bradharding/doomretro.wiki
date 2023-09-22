@@ -48,6 +48,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] The various limitations of the original *DOOM* are either raised or removed completely.
 - [x] There is support for [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) files and lumps, including those with [*BOOM* extensions](https://doomwiki.org/wiki/BEX).
 - [x] *DeHackEd* support has been extended to allow for 2,910 additional states (numbered 1,089 to 3,999), 100 additional map objects (numbered 150 to 249), 100 additional sprites (numbered 145 to 244) and 200 additional sound effects (numbered 500 to 699). These extensions have since been adopted by a number of other *DOOM* source ports under the moniker “DEHEXTRA”.
+- [x] [*DSDHacked*](https://doomwiki.org/wiki/DSDHacked) is also supported, allowing an unlimited number of things, states, sprites and sound effects.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is partial support for [<code><b>UMAPINFO</b></code>](https://doomwiki.org/wiki/UMAPINFO) lumps.
 - [x] There is specific support for [*SIGIL*](https://www.romerogames.ie/si6il) by John Romero (that is automatically loaded if found).
