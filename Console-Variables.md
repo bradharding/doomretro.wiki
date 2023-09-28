@@ -90,7 +90,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by you and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
 <code><b>r_blood_melee</b></code> | <code><b>on</b></code> | Toggles spawning blood during melee attacks from monsters.
-<code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in the current map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
+<code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in each map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
