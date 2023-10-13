@@ -55,7 +55,7 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 [*DOOM* widescreen modding assets](https://bethesda.net/en/game/doom-widescreen-mods). Released under license by Bethesda.
 
-[*Classic Doomguy*](https://www.newgrounds.com/art/view/buster98/classic-doomguy) by [Sean Brennan](https://twitter.com/BusterToon). Released under the [*Creative Commons (BY-NC 3.0)*](https://creativecommons.org/licenses/by-nc/3.0/) license.
+[*Classic Doomguy*](https://www.newgrounds.com/art/view/buster98/classic-doomguy) by [BustorToon (Sean Brennan)](https://twitter.com/BusterToon). Released under the [*Creative Commons (BY-NC 3.0)*](https://creativecommons.org/licenses/by-nc/3.0/) license.
 
 <br>
 <br>
