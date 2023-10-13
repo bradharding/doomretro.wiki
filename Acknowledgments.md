@@ -38,6 +38,8 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 *International DOOM* by Julia Nechaevsky.
 
+*DSDA DOOM* by Ryan Krafnick.
+
 <br>
 <br>
 
