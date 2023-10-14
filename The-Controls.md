@@ -32,23 +32,23 @@ Here’s a list of the default keyboard controls:
 <kbd><b>PRINTSCREEN</b></kbd> | Takes a screenshot.
 <kbd><b>ALT</kbd> + <kbd><b>ENTER</b></kbd> | Toggles between fullscreen and a window.
 <kbd><b>&ndash;</b></kbd>&nbsp;/&nbsp;<kbd><b>+</b></kbd> | Decreases/increases the screen size.<br>Toggles widescreen mode with/without a status bar/heads up display.
-<kbd><b>1</b></kbd> | Equips the player’s <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
-<kbd><b>2</b></kbd> | Equips the player’s pistol.
-<kbd><b>3</b></kbd> | Equips the player’s <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
-<kbd><b>4</b></kbd> | Equips the player’s chaingun.
-<kbd><b>5</b></kbd> | Equips the player’s rocket launcher.
-<kbd><b>6</b></kbd> | Equips the player’s <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
-<kbd><b>7</b></kbd> | Equips the player’s BFG-9000.<sup>[3](#3)</sup>
-<kbd><b>&uarr;</b></kbd>&nbsp;or&nbsp;<kbd><b>W</b></kbd> | Moves the player forward.
-<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Moves the player backward.
-<kbd><b>&larr;</b></kbd> | Turns the player to their left.
-<kbd><b>&rarr;</b></kbd> | Turns the player to their right.
-<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Makes the player run instead of walk.
-<kbd><b>CAPSLOCK</b></kbd> | Toggles the player to always run instead of walk.
-<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Makes the player strafe to their left.
-<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Makes the player strafe to their right.
-<kbd><b>CTRL</b></kbd> | Fires the player’s currently equipped weapon.
-<kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Makes the player use a switch or door.
+<kbd><b>1</b></kbd> | Equips your <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
+<kbd><b>2</b></kbd> | Equips your pistol.
+<kbd><b>3</b></kbd> | Equips your <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
+<kbd><b>4</b></kbd> | Equips your chaingun.
+<kbd><b>5</b></kbd> | Equips your rocket launcher.
+<kbd><b>6</b></kbd> | Equips your <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
+<kbd><b>7</b></kbd> | Equips your BFG-9000.<sup>[3](#3)</sup>
+<kbd><b>&uarr;</b></kbd>&nbsp;or&nbsp;<kbd><b>W</b></kbd> | Moves you forward.
+<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Moves you backward.
+<kbd><b>&larr;</b></kbd> | Turns you to your left.
+<kbd><b>&rarr;</b></kbd> | Turns you to your right.
+<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Makes you run instead of walk.
+<kbd><b>CAPSLOCK</b></kbd> | Toggles you to always run instead of walk.
+<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Makes you strafe to your left.
+<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Makes you strafe to your right.
+<kbd><b>CTRL</b></kbd> | Fires your currently equipped weapon.
+<kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Makes you use a switch or door.
 
 <br>
 <br>
