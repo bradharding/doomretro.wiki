@@ -1,4 +1,4 @@
-Comprehensive stats about you and your performance in the current map may be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console). These stats are as follows:
+Comprehensive stats about your performance in the current map may be displayed by entering the <code><b>playerstats</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console). These stats are as follows:
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/total.png) |
 | :--- | :--- | :--- | 
