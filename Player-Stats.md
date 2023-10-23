@@ -33,10 +33,11 @@ Comprehensive stats about you and your performance in the current map may be dis
 | <code><b>Monsters telefragged</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Barrels exploded</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Items picked up</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| <code><b>Ammo picked up</b></code> | <code><i>current</i> <b>bullets</b></code> | <code><i>total</i> <b>bullets</b></code> |
-| | <code><i>current</i> <b>shells</b></code> | <code><i>total</i> <b>shells</b></code> |
-| | <code><i>current</i> <b>rockets</b></code> | <code><i>total</i> <b>rockets</b></code> |
-| | <code><i>current</i> <b>cells</b></code> | <code><i>total</i> <b>cells</b></code> |
+| <code><b>Ammo picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Bullets</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shells</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Rockets</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cells</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Armor picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Health picked up</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Secrets found</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
