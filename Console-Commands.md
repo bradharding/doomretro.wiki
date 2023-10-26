@@ -23,7 +23,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>license</b></code> | Shows the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/License).
 <code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a savegame from a file.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>[title](#titles)</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;</code><br><code><b>last</b>&#124;<b>random</b></code> | Warps you to another map.
-<code><b>maplist</b></code> | Lists all of the available maps.
+<code><b>maplist</b></code> | Lists all of the available maps to play.
 <code><b>mapstats</b></code> | Shows [stats about the current map](https://github.com/bradharding/doomretro/wiki/Map-Stats).
 <code><b>name</b>&nbsp;[<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i>&nbsp;<i>name</i></code> | Gives a <i>name</i> to the <i>[monster](#monsters)</i> nearest to you.
 <code><b>newgame</b></code> | Starts a new game.
