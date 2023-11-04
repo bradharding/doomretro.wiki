@@ -6,8 +6,8 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–blockmap</b></code>       |Rebuilds the blockmap of every map.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
 <code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
-<code><b>–dog</b></code>     |Spawns an [*MBF* helper dog](https://doomwiki.org/wiki/Helper_dog) at the start of the game.
-<code><b>–dogs</b> <i>dogs</i></code>     |Spawns up to 8 [*MBF* helper dogs](https://doomwiki.org/wiki/Helper_dog) at the start of the game.
+<code><b>–dog</b></code>     |Spawns an [*MBF*-compatible helper dog](https://doomwiki.org/wiki/Helper_dog) at the start of the game.
+<code><b>–dogs</b> <i>dogs</i></code>     |Spawns up to 8 [*MBF*-compatible helper dogs](https://doomwiki.org/wiki/Helper_dog) at the start of the game.
 <code><b>–episode</b> <i>episode</i></code>     |Autostarts a game in a specific *DOOM* episode.
 <code><b>–expansion</b> <i>expansion</i></code> |Autostarts a game in a specific *DOOM II* expansion.
 <code><b>–fast</b>[<b>monsters</b>]</code>                |Enables fast monsters.
