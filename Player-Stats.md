@@ -37,7 +37,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Bullets</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shells</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Rockets</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cells</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Cells</b></code>] | [<code><i>current</i></code>] | [<code><i>total</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Armor</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Health</b></code> | <code><i>current</i></code> | <code><i>total</i></code> |
 | <code><b>Secrets found</b></code> | <code><i>current</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
