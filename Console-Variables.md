@@ -49,7 +49,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
 <code><b>crosshaircolor</b></code> | <code><b>112</b></code> | The color of your crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
-<code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
+<code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The background color of your face in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
