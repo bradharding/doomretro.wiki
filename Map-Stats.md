@@ -19,6 +19,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pickups</b></code> | <code><i>pickups</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Voodoo dolls</b></code>] | [<code><i>voodoodolls</i></code>] |
 | <code><b>Lines</b></code> | <code><i>lines</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Special</b></code> | <code><i>special</i></code> |
 | <code><b>Sides</b></code> | <code><i>sides</i></code> |
