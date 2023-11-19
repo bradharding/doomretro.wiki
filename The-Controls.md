@@ -82,6 +82,6 @@ Here are the default controls on a controller:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#fists)</sup>The chainsaw replaces the player’s fists once they pick one up. Only once the player has also picked up a berserk power-up, and only until the end of the map, are they able to switch between their fists and chainsaw.<br>
-<a name="2"></a><sup>[2](#shotgun)</sup>The player can only equip a super shotgun in *DOOM II*.<br>
-<a name="3"></a><sup>[3](#plasmarifle)</sup>The player can’t equip a plasma rifle or BFG-9000 in the shareware version of *DOOM*.
+<a name="1"></a><sup>[1](#fists)</sup>The chainsaw replaces your fists once you pick one up. Only once you have also picked up a berserk power-up, and only until the end of the map, are you able to switch between your fists and the chainsaw.<br>
+<a name="2"></a><sup>[2](#shotgun)</sup>You can only equip a super shotgun in *DOOM II*.<br>
+<a name="3"></a><sup>[3](#plasmarifle)</sup>You can’t equip a plasma rifle or BFG-9000 in the shareware version of *DOOM*.
