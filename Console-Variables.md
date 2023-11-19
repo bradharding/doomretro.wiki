@@ -156,7 +156,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>5.0.7</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
-<code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames per second at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
+<code><b>vid_capfps</b></code> | <code><b>200</b></code> | The maximum number of frames per second (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
