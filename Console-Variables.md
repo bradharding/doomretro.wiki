@@ -162,7 +162,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen mode.
 <code><b>vid_scaleapi</b></code> | <code><b>“direct3d”</b></code> | The API used to scale each frame (<code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
-<code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter used to scale each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
+<code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling each frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
 <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
