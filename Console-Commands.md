@@ -103,4 +103,4 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 
 <a name="1"></a><sup>[1](#bind)</sup>Not all [<i>actions</i>](#actions) can be bound to all [<i>controls</i>](#controls).<br>
 <a name="2"></a><sup>[2](#nomonsters)</sup>Using this CCMD won’t be effective until the player warps to the next map.<br>
-<a name="3"></a><sup>[3](#vanilla)</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/Console-Variables) won’t be saved in <code><b>doomretro.cfg</b></code> while vanilla mode is on.
+<a name="3"></a><sup>[3](#vanilla)</sup>Changes to any [CVARs](https://github.com/bradharding/doomretro/wiki/Console-Variables) won’t be saved in <code><b>doomretro.cfg</b></code> while vanilla mode is enabled.
