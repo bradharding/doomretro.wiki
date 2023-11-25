@@ -79,6 +79,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>maptime</b></code> | <code><b>00:00</b></code> | The amount of time you have been in the current map.
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
+<code><b>menuspin</b></code> | <code><b>on</b></code> | Toggles spinning the player’s view in the menu’s background.
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles displaying player messages at the top of the screen.
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount your view bobs as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
