@@ -22,7 +22,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 <code><b>–nosfx</b></code>               |Disables sound effects.
 <code><b>–nosound</b></code>             |Disables music and sound effects.
 <code><b>–pistolstart</b></code>             |Forces the player to start each map with 100% health, no armor, and only a pistol with 50 bullets.
-<code><b>–respawn</b></code>          |Enables respawning monsters.
+<code><b>–respawn</b>[<b>monsters</b>]</code>          |Enables respawning monsters.
 <code><b>–save</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where savegames are saved and loaded.
 <code><b>–shot</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where screenshots are saved.
 <code><b>–skill</b>[<b>level</b>] <i>skilllevel</i></code>    |Autostarts a game on a specific skill level.
