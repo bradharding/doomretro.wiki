@@ -48,4 +48,4 @@ Comprehensive stats about the current map may be displayed by entering the <code
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/bigdivider.png)
 
-<a name="1"></a><sup>[1](#dimensions)</sup>These units may be displayed in <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) to <code><b>metric</b></code>.
+<a name="1"></a><sup>[1](#dimensions)</sup>This may be displayed in <b>meters</b>/<b>kilometers</b> by changing the <code><b>units</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) to <code><b>metric</b></code>.
