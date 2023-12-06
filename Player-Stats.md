@@ -45,7 +45,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | <code><b>Damage received</b></code> | <code><i>damage</i></code> | <code><i>total</i></code> |
 | <code><b>Deaths</b></code> | <code><i>deaths</i></code> | <code><i>total</i></code> |
 | <code><b>Suicides</b></code> | <code><i>suicides</i></code> | <code><i>total</i></code> |
-| <code><b>Cheats</b></code> | <code><i>cheats</i></code> | <code><i>total</i></code> |
+| <code><b>Cheats entered</b></code> | <code><i>cheats</i></code> | <code><i>total</i></code> |
 | <code><b>Shots successful/fired</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Fists</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Chainsaw</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code> |
