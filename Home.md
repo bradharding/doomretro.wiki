@@ -51,7 +51,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 - [x] [*DSDHacked*](https://doomwiki.org/wiki/DSDHacked) is also supported, allowing an unlimited number of things, states, sprites and sound effects.
 - [x] There is partial support for *Hexen*-style [<code><b>MAPINFO</b></code>](https://doomwiki.org/wiki/MAPINFO) lumps.
 - [x] There is partial support for [<code><b>UMAPINFO</b></code>](https://doomwiki.org/wiki/UMAPINFO) lumps.
-- [x] There is specific support for [*SIGIL* and *SIGIL II*](https://romero.com/sigil) by John Romero (that is automatically loaded if found).
+- [x] There is specific support for [*SIGIL* and *SIGIL II*](https://romero.com/sigil) by John Romero (that are automatically loaded if found).
 - [x] The maps [*E1M4B: Phobos Mission Control*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b) and [*E1M8B: Tech Gone Bad*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b) by John Romero are included. (These can be played by entering <code><b>map E1M4B</b></code> or <code><b>map E1M8B</b></code> in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when a *DOOM* or *The Ultimate DOOM* IWAD is loaded.)
 - [x] There is specific support for the *BFG Editions* of *DOOM* and *DOOM II: Hell On Earth*, which include Nerve Software’s *No Rest For The Living* expansion (that is automatically loaded if found).
 - [x] There is also specific support for:
