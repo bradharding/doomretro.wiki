@@ -2,8 +2,8 @@ Comprehensive stats about the current map may be displayed by entering the <code
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) |
 | :--- | :--- | 
-| [<code><b>Episode</b></code>]<br>&nbsp; | [<code><b><i>Knee-Deep In The Dead</i></b></code>, <code><b><i>The Shores Of Hell</i></b></code>, <code><b><i>Inferno</i></b></code>,<br><code><b><i>Thy Flesh Consumed</i></b></code>, <code><b><i>SIGIL</i></b></code> or <code><b><i>SIGIL II</i></b></code> <code><b>(</b><i>episode</i> <b>of</b> <i>total</i><b>)</b></code>] |
-| [<code><b>Expansion</b></code>] | [<code><b><i>Hell On Earth</i></b></code> or <code><b><i>No Rest For The Living</i></b></code>[ <code><b>(</b><i>expansion</i> <b>of</b> <i>total</i><b>)</b></code>]] |
+| [<code><b>Episode</b></code>]<br>&nbsp; | [<code><b><i>Knee-Deep In The Dead</i></b></code>, <code><b><i>The Shores Of Hell</i></b></code>, <code><b><i>Inferno</i></b></code>,<br><code><b><i>Thy Flesh Consumed</i></b></code>, <code><b><i>SIGIL</i></b></code> or <code><b><i>SIGIL II</i></b></code> <code><b>(</b><i>episode</i> <b>of 6)</b></code>] |
+| [<code><b>Expansion</b></code>] | [<code><b><i>Hell On Earth</i></b></code> or <code><b><i>No Rest For The Living</i></b></code>[ <code><b>(</b><i>expansion</i> <b>of 2)</b></code>]] |
 | <code><b>Map</b></code> | <code><i>map</i> <b>of</b> <i>total</i></code> |
 | [<code><b>Title</b></code>] | [<code><i>title</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Alternative</b></code>] | [<code><i>title</i></code>] |
@@ -40,7 +40,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | <code><b>Music lump</b></code> | <code><i>lump</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Title</b></code>] | [<code><i>title</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Artist</b></code>] | [<code><i>artist</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>MUS</b></code>, <code><b>MIDI</b></code>, <code><b>MP3</b></code>, <code><b>Ogg Vorbis</b></code>, <code><b>WAV</b></code>, <code><b>FLAC</b></code> or <code><b>MOD</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>MUS</b></code>, <code><b>MIDI</b></code>, <code><b>MP3</b></code>, <code><b>Ogg Vorbis</b></code>, <code><b>WAV</b></code>, <code><b>FLAC</b></code>, <code><b>MOD</b></code> or <code><b>Opus</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
 
 <br>
