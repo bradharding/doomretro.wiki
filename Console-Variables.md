@@ -45,7 +45,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting your view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of you.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering your weapon when fired.
-<code><b>con_obituaries</b></code> | <code><b>on</b></code>  | Toggles obituaries in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) when you or monsters are killed.
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
 <code><b>crosshaircolor</b></code> | <code><b>112</b></code> | The color of your crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
@@ -84,6 +83,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>mouselook</b></code> | <code><b>off</b></code> | Toggles mouselook.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount your view bobs as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing your health as less than <code><b>0%</b></code> when you die.
+<code><b>obituaries</b></code> | <code><b>on</b></code>  | Toggles displaying obituaries when you or monsters are killed.
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“you”</b></code> | Your name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
