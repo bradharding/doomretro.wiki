@@ -3,7 +3,7 @@ If you encounter any problems while using *DOOM Retro* and have been unable to f
 - [x] [Raise an issue here on *GitHub*.](https://github.com/bradharding/doomretro/issues/new)
 - [x] [Direct message or mention <code><b>@doomretro</b></code> in a post on *X*.](https://twitter.com/doomretro)
 - [x] [Leave a comment on the most recent post on <code><b>www.doomretro.com</b></code>.](https://www.doomretro.com/)
-- [x] [Leave a message on *DOOM Retro’s* *Discord* server.](https://discord.gg/jAfAyWG)
+- [x] [Leave a message on *Discord*.](https://discord.gg/jAfAyWG)
 - [x] [Email <code><b>brad@doomretro.com</b></code>.](mailto:brad@doomretro.com)
 
 <br>
