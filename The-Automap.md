@@ -51,7 +51,7 @@ The path you take and the distance you’ve traveled may be displayed in the aut
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-stats.png)
 
-The time you’ve spent in the current map, the monsters you’ve killed, the items you’ve picked up, the secrets you’ve found and the marks you’ve added, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The time you’ve spent in the current map, the monsters you’ve killed, the items you’ve picked up, the secrets you’ve found, as well as the marks you’ve added, may all be displayed in the automap by enabling the <code><b>am_playerstats</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap4.png)
 
