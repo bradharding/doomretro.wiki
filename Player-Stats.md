@@ -39,6 +39,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Cells</b></code>] | [<code><i>cells</i></code>] | [<code><i>total</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Armor</b></code> | <code><i>armor</i></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Health</b></code> | <code><i>health</i></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Power-ups</b></code> | <code><i>powerups</i></code> | <code><i>total</i></code> |
 | <code><b>Secrets found</b></code> | <code><i>secrets</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Time played</b></code><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>SUCKS!</b></code> | &nbsp;&nbsp;&nbsp;&nbsp;[<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code><br> or <code><b>Over </b><i>total</i><b> hours!</b></code> |
 | <code><b>Damage inflicted</b></code> | <code><i>damage</i></code> | <code><i>total</i></code> |
