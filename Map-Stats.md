@@ -10,6 +10,8 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | [<code><b>Author</b></code>] | [<code><i>author</i></code>] |
 | [<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Release date</b></code>] | [<code><i>month day</i><b>,</b> <i>year</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>DEHACKED</b></code>] | [<code><b>Yes</b></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>MAPINFO</b></code>] | [<code><b>Yes</b></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>MD5</b></code>] | [<code><i>md5</i></code>] |
 | <code><b>IWAD</b></code> | <code><i>filename</i><b>.wad</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Release date</b></code>] | [<code><i>month day</i><b>,</b> <i>year</i></code>] |
@@ -29,7 +31,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>Vanilla</b></code>, <code><b>DeeP</b></code> or <code><b><i>ZDOOM</i> extended (uncompressed)</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>Vanilla</b></code>, <code><b>DeeP</b></code>, <code><b><i>ZDOOM</i> extended (uncompressed)</b></code> or <code><b><i>ZDOOM</i> extended (compressed)</b></code> |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Inside/outside</b></code> | <code><i>inside</i><b>%/</b><i>outside</i><b>%</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Secret</b></code> | <code><i>secret</i></code> |
