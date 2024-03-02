@@ -30,7 +30,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Increases/decreases the gamma correction level.
 <kbd><b>PAUSE</b></kbd> | Pauses the game.
 <kbd><b>PRINTSCREEN</b></kbd> | Takes a screenshot.
-<kbd><b>ENTER</b></kbd> | Displays the previous message.
+<kbd><b>ENTER</b></kbd> | Displays the previous player message.
 <kbd><b>ALT</kbd> + <kbd><b>ENTER</b></kbd> | Toggles between fullscreen and a window.
 <kbd><b>&ndash;</b></kbd>&nbsp;/&nbsp;<kbd><b>+</b></kbd> | Decreases/increases the screen size.<br>Toggles widescreen mode with/without a status bar/heads up display.
 <kbd><b>1</b></kbd> | Equips your <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
