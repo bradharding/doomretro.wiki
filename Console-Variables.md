@@ -155,14 +155,14 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.2.1</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.3</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen mode.
-<code><b>vid_scaleapi</b></code> | <code><b>“direct3d11”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct311d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
+<code><b>vid_scaleapi</b></code> | <code><b>“direct3d9”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct311d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling every frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
