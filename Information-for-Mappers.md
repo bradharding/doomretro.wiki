@@ -1,9 +1,8 @@
 <br>
 
-🚧 This page is under construction. If you'd like to contribute, please [let me know](mailto:brad@doomretro.com).
+> [!NOTE]
+> 🚧 This page is under construction. If you'd like to contribute, please [let me know](mailto:brad@doomretro.com).
 
-<br>
-<br>
 <br>
 
 <a name="DEHACKED-LUMPS"></a>
