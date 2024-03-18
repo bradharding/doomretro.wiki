@@ -31,7 +31,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | <code><b>Segments</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>Vanilla</b></code>, <code><b>DeeP</b></code> or <code><b><i>ZDoom</i> extended/b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>Vanilla</b></code>, <code><b>DeeP</b></code> or <code><b><i>ZDoom</i> extended</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Compressed</b></code>] | [<code><b>Yes</b></code> or <code><b>No</b></code>] |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Inside/outside</b></code> | <code><i>inside</i><b>%/</b><i>outside</i><b>%</b></code> |
