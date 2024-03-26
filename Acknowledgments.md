@@ -49,9 +49,9 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 <b><code>DOGSA1</code></b> to <b><code>DOGSN0</code></b> lumps by [Nash Muhandes](https://forum.zdoom.org/viewtopic.php?f=59&t=58035). Released under the [*Creative Commons (BY 3.0)*](https://creativecommons.org/licenses/by/3.0/) license.
 
-<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on [Mr Dog_01.wav](http://freesound.org/people/apolloaiello/sounds/276267/) by apolloaiello. Released under the [*Creative Commons (CC0 1.0 Universal)*](http://creativecommons.org/publicdomain/zero/1.0/) license.
+<b><code>DSDGACT</code></b> and <b><code>DSDGATK</code></b> lumps based on [Mr Dog_01.wav](https://freesound.org/people/ScouseMouseJB/sounds/276267/) by ScouseMouseJB. Released under the [*Creative Commons (CC0 1.0 Universal)*](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
-<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on [DogYelp.wav](http://freesound.org/people/TobiasKosmos/sounds/163280/) by TobiasKosmos. Released under the [*Creative Commons (BY 3.0)*](https://creativecommons.org/licenses/by/3.0/) license.
+<b><code>DSDGDTH</code></b>, <b><code>DSDGPAIN</code></b> to <b><code>DSDGSIT</code></b> lumps based on [DogYelp.wav](https://freesound.org/people/TobiasKosmos/sounds/163280/) by TobiasKosmos. Released under the [*Creative Commons (BY 3.0)*](https://creativecommons.org/licenses/by/3.0/) license.
 
 <b><code>RSMKA0</code></b> to <b><code>RSMKD0</code></b> lumps by [Talon1024](https://forum.zdoom.org/viewtopic.php?f=15&t=59245). Released in the public domain.
 
