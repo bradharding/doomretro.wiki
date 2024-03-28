@@ -53,7 +53,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>facebackcolor</b></code> | <code><b>5</b></code> | The color of your face’s background in the status bar (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
 <code><b>flashkeys</b></code> | <code><b>on</b></code> | Toggles flashing the required keycard or skull key when you try to open a locked door.
-<code><b>freelook</b></code> | <code><b>off</b></code> | Toggles freelook.
+<code><b>freelook</b></code> | <code><b>off</b></code> | Toggles freely looking up and down using the mouse or a controller.
 <a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>100%</b></code> | Your health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
