@@ -61,7 +61,7 @@ Here’s a list of the default keyboard controls:
 
 Moving the mouse left or right will turn the player, and while also holding down the <kbd><b>ALT</b></kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
-The mouse may also be used to look up and down by enabling the <code><b>mouselook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The mouse may also be used to look up and down by enabling the <code><b>freelook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 <br>
 <br>
@@ -72,6 +72,8 @@ The mouse may also be used to look up and down by enabling the <code><b>mouseloo
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-a-controller.png)
 
 *DOOM Retro* supports all modern controllers such as the [*Xbox Elite Wireless Controller Series 2*](https://www.microsoft.com/en-us/p/xbox-elite-wireless-controller-series-2/8rsn7j6375gg) and [*Sony PlayStation DualSense Edge Wireless Controller*](https://www.playstation.com/en-us/accessories/dualsense-edge-wireless-controller/). They can be connected at any time, even once a game has started, and will rumble whenever the player is injured, they fire their weapon, they pick something up, or a nearby barrel explodes.
+
+A controller may also be used to look up and down by enabling the <code><b>freelook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 Here are the default controls on a controller:
 
