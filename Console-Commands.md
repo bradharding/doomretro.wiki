@@ -3,8 +3,8 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/ccmd.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/description.png)
 :--- | :---
 <code><b>alias</b>&nbsp;<i>alias</i>&nbsp;[[<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]]</code> | Creates an <i>alias</i> that executes a string of <i>commands</i>.
-<a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#controls)</i>&nbsp;[[<b>+</b><i>action](#actions)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b><i>command</i> …<b>”</b>]]</code> | Binds an [<b>+</b><i>action</i>](#actions) or string of <i>commands</i> to a [<i>control</i>](#controls).<sup>[1](#1)</sup>
-<code><b>bindlist</b></code> | Lists all controls bound to an [<b>+</b><i>action</i>](#actions) or string of commands.
+<a name="bind"></a><code><b>bind</b>&nbsp;<i>[control](#controls)</i>&nbsp;[[<b>+</b><i>action](#actions)</i>&#124;[<b>“</b>]<i>command</i>[<b>;&nbsp;</b><i>command</i> …<b>”</b>]]</code> | Binds an [<b>+</b><i>action</i>](#actions) or a string of <i>commands</i> to a [<i>control</i>](#controls).<sup>[1](#1)</sup>
+<code><b>bindlist</b></code> | Lists all controls bound to an [<b>+</b><i>action</i>](#actions) or a string of commands.
 <code><b>clear</b></code> | Clears the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>cmdlist</b> [<i>searchstring</i>]</code> | Lists all console commands.
 <code><b>condump</b> [<i>filename</i>[<b>.txt</b>]]</code> | Dumps the contents of the [console](https://github.com/bradharding/doomretro/wiki/The-Console) to a file.
