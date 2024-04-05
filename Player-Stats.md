@@ -60,7 +60,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>BFG-9000</b></code>] | [<code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>successful</i> <b>of</b> <i>fired</i> <b>(</b><i>percent</i><b>%)</b></code>] |
 | <code><b>Favorite weapon</b></code><br><br><br><br><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Fists</b></code><br> or <code><b>Chainsaw</b></code><br> or <code><b>Pistol</b></code><br> or <code><b>Shotgun</b></code><br> or <code><b>Super shotgun</b></code><br> or <code><b>Chaingun</b></code><br> or <code><b>Rocket launcher</b></code><br> or <code><b>Plasma rifle</b></code><br> or <code><b>BFG-9000</b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Fists</b></code><br> or <code><b>Chainsaw</b></code><br> or <code><b>Pistol</b></code><br> or <code><b>Shotgun</i></b></code><br> or <code><b>Super shotgun</b></code><br> or <code><b>Chaingun</b></code><br> or <code><b>Rocket launcher</b></code><br> or <code><b>Plasma rifle</b></code><br> or <code><b>BFG-9000</b></code> |
 | <a name="distancetraveled"></a><code><b>Distance traveled</b></code> | <code><i>distance</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> | <code><i>total</i> <b>feet</b>/<b>miles</b></code><sup>[1](#1)</sup> |
-| <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/The-Automap) opened</b></code> | <code><i>amount</i></code> | <code><i>total</i></code> |
+| <code><b>[Automap](https://github.com/bradharding/doomretro/wiki/The-Automap) opened</b></code> | <code><i>opened</i></code> | <code><i>total</i></code> |
 <br>
 <br>
 <br>
