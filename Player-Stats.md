@@ -30,7 +30,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | <code><b>Monsters respawned</b></code> | <code><i>respawned</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters resurrected</b></code> | <code><i>resurrected</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters telefragged</b></code> | <code><i>telefragged</i></code> | <code><i>total</i></code> |
-| <code><b>Barrels exploded</b></code> | <code><i>exploded</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Barrels exploded</b></code> | <code><i>barrels</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Items picked up</b></code> | <code><i>items</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Ammo</b></code> | <code><i>ammo</i></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Bullets</b></code> | <code><i>bullets</i></code> | <code><i>total</i></code> |
