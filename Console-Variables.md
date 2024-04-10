@@ -129,6 +129,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
 <code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by you and cyberdemons.
+<code><b>r_rockettrails_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the trail of smoke behind rockets fired by you and cyberdemons.
 <code><b>r_saturation</b></code> | <code><b>100%</b></code> | The saturation of the colors on the screen (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
