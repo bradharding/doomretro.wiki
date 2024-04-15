@@ -26,6 +26,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_pathcolor</b></code> | <code><b>89</b></code> | The color of your path in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_playercolor</b></code> | <code><b>4</b></code> | The color of your arrow in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_playerstats</b></code> | <code><b>off</b></code> | Toggles your stats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_playerstatscolor</b></code> | <code><b>4</b></code> | The color of your stats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_reddoorcolor</b></code> | <code><b>162</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) unlocked with a red keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_redkeycolor</b></code> | <code><b>112</b></code> | The color of red keycards and skull keys in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
