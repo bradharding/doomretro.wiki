@@ -9,7 +9,7 @@ Cheats may be entered while playing a game or in the [console](https://github.co
 <code><b>•••••••••</b></code>  | Toggles the berserk power-up.
 <code><b>•••••••••</b></code>  | Toggles the invulnerability power-up.
 <code><b>••••••••••</b></code> | Gives the player a chainsaw and toggles the invulnerability power-up.
-<code><b>••••••••</b></code>   | Warps the player to E<i>x</i>M<i>y</i>/MAP<i>xy</i>.
+<code><b>••••••••</b></code>   | Warps the player to E<i>x</i>M<i>y</i>/MAP<i>xx</i>.
 <a name="IDCLIP"></a><code><b>••••••</b></code>     | Toggles no clipping mode.<sup>[1](#1)</sup>
 <code><b>•••••</b></code>      | Toggles god mode. If entered while the player is dead, they are resurrected.
 <a name="IDDT"></a><code><b>••••</b></code>       | Toggles between a full [automap](https://github.com/bradharding/doomretro/wiki/The-Automap), a full [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) with all things displayed, and the default [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[2](#2)</sup>
