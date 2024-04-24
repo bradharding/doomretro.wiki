@@ -17,7 +17,6 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>freeze</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles freeze mode.
 <code><b>give</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>powerups</b>&#124;<b>all</b>&#124;<i>[item](#items)</i></code> | Gives <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>powerups</b></code>, or <code><b>all</b></code> or certain <i>[items](#items)</i> to you.
 <code><b>god</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles god mode.
-<code><b>help</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 <code><b>if</b> <i>CVAR</i> <b>is</b> <i>value</i> <b>then</b> [<b>“</b>]<i>command</i>[<b>;</b> <i>command</i> …<b>”</b>]</code> | Executes a string of <i>commands</i> if a [<i>CVAR</i>](https://github.com/bradharding/doomretro/wiki/Console-Variables) equals a <i>value</i>.
 <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[[<b>un</b>]<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#monsters)</i>.
 <code><b>license</b></code> | Shows the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/License).
@@ -53,6 +52,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>toggle</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Toggles a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i> between <code><b>on</b></code> and <code><b>off</b></code>.
 <code><b>unbind</b> <i>[control](#controls)</i>&#124;[<b>+</b><i>action</i>](#actions)</code> | Unbinds the [<b>+</b><i>action](#actions)</i> from a <i>[control](#controls)</i>.
 <a name="vanilla"></a><code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
+<code><b>wiki</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
 
 <br>
 
