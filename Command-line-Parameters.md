@@ -4,6 +4,7 @@ Here is a list of parameters that may be entered on the command-line when loadin
 :--- | :---
 <code><b>–autoload</b>[<b>dir</b>] <i>folder</i></code>      |Specifies where files are automatically loaded from.
 <code><b>–blockmap</b></code>       |Rebuilds the blockmap of every map.
+<code><b>–cdrom</b></code>       |Shows a CD-ROM rather than a floppy disk when the <code><b>r_diskicon</b></code> CVAR is <code><b>on</b></code>.
 <code><b>–config</b> <i>filename</i><b>.cfg</b></code>       |Loads a configuration file.
 <code><b>–deh</b>&#124;<b>bex</b> <i>filename</i><b>.deh</b>&#124;<b>bex</b></code>        |Loads a [*DeHackEd*](https://doomwiki.org/wiki/DeHackEd) or [*DeHackEd with BOOM extensions*](https://doomwiki.org/wiki/BEX) file.
 <code><b>–dog</b></code>     |Spawns an [*MBF*-compatible helper dog](https://doomwiki.org/wiki/Helper_dog) at the start of the game.
