@@ -8,7 +8,7 @@
 
 *DOOM Retro* is and always will be intentionally minimalist in its approach, and so it does a few things differently. It supports all [vanilla](https://doomwiki.org/wiki/Doom_engine#Vanilla_Doom), [limit removing](https://doomwiki.org/wiki/Limit_removing), [*BOOM*](https://doomwiki.org/wiki/Boom), [*MBF*](https://doomwiki.org/wiki/MBF) and [*MBF21*](https://doomwiki.org/wiki/MBF21)-compatible maps and mods. In order to freely implement certain features, and due to the nature of *DOOM* demos, *DOOM Retro* does not support their recording or playback. There is also no multiplayer.
 
-Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as free, [open source](https://en.wikipedia.org/wiki/Open_source) software under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/License), *DOOM Retro’s* 170,000 or so lines of code are diligently maintained in this public [*Git*](https://git-scm.com/) repository and regularly compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community*](https://visualstudio.microsoft.com/vs/community/). Although next to no support is provided, *DOOM Retro’s* source code may also be compiled to run under both [*Linux*](https://www.linux.org/) and [*macOS*](https://www.apple.com/macos/).
+Written in [*C*](https://en.wikipedia.org/wiki/C_(programming_language)) and released as free, [open source](https://en.wikipedia.org/wiki/Open_source) software under version 3 of the [*GNU General Public License*](https://github.com/bradharding/doomretro/wiki/License), *DOOM Retro’s* 175,000 or so lines of code are diligently maintained in this public [*Git*](https://git-scm.com/) repository and regularly compiled into both 32 and 64-bit *Windows* apps using [*Microsoft Visual Studio Community*](https://visualstudio.microsoft.com/vs/community/). Although next to no support is provided, *DOOM Retro’s* source code may also be compiled to run under both [*Linux*](https://www.linux.org/) and [*macOS*](https://www.apple.com/macos/).
 
 The very latest version of *DOOM Retro* may be downloaded [here](https://github.com/bradharding/doomretro/releases/latest).
 
@@ -19,7 +19,7 @@ The very latest version of *DOOM Retro* may be downloaded [here](https://github.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/features.png)
 
 - [x] A smart, convenient [WAD launcher](https://github.com/bradharding/doomretro/wiki/Starting-a-Game#Using-the-WAD-Launcher) is built in.
-- [x] Version 2.30.1 of the [*SDL (Simple DirectMedia Layer)*](https://www.libsdl.org/) library is used.
+- [x] Version 2.30.2 of the [*SDL (Simple DirectMedia Layer)*](https://www.libsdl.org/) library is used.
 - [x] A resolution of 640×400 (twice that of the original *DOOM*) is used, accommodating for any screen size while maintaining the correct 4:3 aspect ratio.
 - [x] A highly optimized 256-color software renderer is used.
 - [x] Every frame is scaled up onto the screen using hardware acceleration with either the [*Direct3D*](https://docs.microsoft.com/windows/win32/direct3d) or [*OpenGL*](https://www.opengl.org/) APIs.
