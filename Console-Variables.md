@@ -65,7 +65,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the controller’s right thumbstick when you look up or down.
 <code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you are near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you receive damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you take damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_rumble_pickup</b></code> | <code><b>on</b></code> | Toggles rumbling the controller when you pick something up.
 <code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you fire your weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
@@ -103,7 +103,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_corpses_nudge</b></code> | <code><b>on</b></code> | Toggles corpses and the items they drop being nudged when walked over.
 <code><b>r_corpses_slide</b></code> | <code><b>on</b></code> | Toggles corpses sliding when barrels or rockets explode nearby.
 <code><b>r_corpses_smearblood</b></code> | <code><b>on</b></code> | Toggles corpses leaving blood splats behind as they slide.
-<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when you receive damage.
+<code><b>r_damageeffect</b></code> | <code><b>on</b></code> | Toggles the red effect when you take damage.
 <code><b>r_detail</b></code> | <code><b>high</b></code> | Toggles the graphic detail (<code><b>high</b></code> or <code><b>low</b></code>).
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
@@ -137,7 +137,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
 <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking your view when you are near an exploding barrel.
 <code><b>r_shake_berserk</b></code> | <code><b>on</b></code> | Toggles shaking your view when you have a berserk power-up and punch something.
-<code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount your view shakes when you receive damage (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount your view shakes when you take damage (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
