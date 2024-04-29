@@ -59,7 +59,7 @@ Here’s a list of the default keyboard controls:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/using-the-mouse.png)
 
-Moving the mouse left or right will turn the player, and while also holding down the <kbd><b>ALT</b></kbd> key, will cause the player to strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
+You will turn by moving the mouse left or right, and while also holding down the <kbd><b>ALT</b></kbd> key, you will strafe. There is no forward or back mouse movement by default. The left mouse button is used to fire, and the mouse wheel is used to equip the next/previous weapon.
 
 The mouse may also be used to look up and down by enabling the <code><b>freelook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
@@ -77,7 +77,7 @@ The mouse may also be used to look up and down by enabling the <code><b>freelook
 
 <br>
 
-Controllers will rumble whenever the player is injured, they fire their weapon, they pick something up, or a nearby barrel explodes. Controllers may also be used to look up and down by enabling the <code><b>freelook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+Controllers rumble whenever you are injured, you fire your weapon, you pick something up, or a nearby barrel explodes. Controllers may also be used to look up and down by enabling the <code><b>freelook</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 
 <br>
 <br>
