@@ -21,7 +21,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>infiniteammo</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles an infinite amount of ammo for all of your weapons.
 <code><b>kill</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[[<b>un</b>]<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i></code> | Kills the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#monsters)</i>.
 <code><b>license</b></code> | Shows the [<i>GNU General Public License v3.0</i>](https://github.com/bradharding/doomretro/wiki/License).
-<code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a savegame from a file.
+<code><b>load</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Loads a savegame.
 <code><b>map</b>&nbsp;<b>E</b><i>x</i><b>M</b><i>y</i>[<b>B</b>]&#124;<b>MAP</b><i>xy</i>&#124;<i>[title](#titles)</i>&#124;<b>first</b>&#124;<b>previous</b>&#124;<b>next</b>&#124;</code><br><code><b>last</b>&#124;<b>random</b></code> | Warps you to another map.
 <code><b>maplist</b></code> | Lists all of the maps available to play.
 <code><b>mapstats</b></code> | Shows [stats about the current map](https://github.com/bradharding/doomretro/wiki/Map-Stats).
@@ -44,7 +44,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>respawnmonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles respawning monsters.
 <code><b>restartmap</b></code> | Restarts the current map.
 <code><b>resurrect</b>&nbsp;<b>player</b>&#124;<b>all</b>&#124;[[<b>un</b>]<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i></code> | Resurrects the <code><b>player</b></code>, <code><b>all</b></code> monsters, or a type of <i>[monster](#monsters)</i>.
-<code><b>save</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Saves the game to a file.
+<code><b>save</b>&nbsp;<i>filename</i>[<b>.save</b>]</code> | Saves the game.
 <code><b>spawn</b>&nbsp;<i>[item](#items)</i>&#124;[[<b>un</b>]<b>friendly</b>&nbsp;]<i>[monster](#monsters)</i></code> | Spawns an <i>[item](#items)</i> or <i>[monster](#monsters)</i> in front of you.
 <code><b>take</b>&nbsp;<b>ammo</b>&#124;<b>armor</b>&#124;<b>health</b>&#124;<b>keys</b>&#124;<b>weapons</b>&#124;<b>powerups</b>&#124;<b>all</b>&#124;<i>[item](#items)</i></code> | Takes <code><b>ammo</b></code>, <code><b>armor</b></code>, <code><b>health</b></code>, <code><b>keys</b></code>, <code><b>weapons</b></code>, <code><b>powerups</b></code>, or <code><b>all</b></code> or certain <i>[items](#items)</i> away from you.
 <code><b>teleport</b> <i>x</i> <i>y</i>[ <i>z</i>]</code> | Teleports you to (<i>x</i>, <i>y</i>, <i>z</i>) in the current map.
