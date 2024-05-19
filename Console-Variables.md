@@ -86,7 +86,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing your health as less than <code><b>0%</b></code> when you die.
 <code><b>obituaries</b></code> | <code><b>on</b></code>  | Toggles displaying obituaries when you or monsters are killed.
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
-<code><b>playername</b></code> | <code><b>“you”</b></code> | Your name.
+<code><b>playername</b></code> | <code><b>“”</b></code> | Your name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen mode.
 <code><b>r_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing when the graphic detail is low.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
