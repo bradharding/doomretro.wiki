@@ -57,6 +57,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Emerald City*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp50)|Doomer Boards
 &nbsp; | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
+&nbsp; | [*Eraser*](https://www.doomworld.com/forum/topic/144567/)|Matt Eldrydge
 &nbsp; | [*Escape From Slime City* and *HOTFIX93*](https://www.doomworld.com/forum/topic/134836/)|KWC3K
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 &nbsp; | [*Eviternity*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/eviternity)|Dragonfly and others
