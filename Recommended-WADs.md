@@ -50,6 +50,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Double Impact*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/dbimpact)|RottKing and Ralphis
 &nbsp; | [*Dreamcatcher Apparatus*](https://www.doomworld.com/forum/topic/128956/)|Doomer Boards
+&nbsp; | [*Duality*](https://www.doomworld.com/forum/topic/145127/)|AshtralFiend
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/e.png) | [*Eldritch Voyage*](https://www.doomworld.com/forum/topic/138567/)|Doomer Boards
 &nbsp; | [*Emerald Ambush*](https://www.doomworld.com/forum/topic/129304/)|Rook
