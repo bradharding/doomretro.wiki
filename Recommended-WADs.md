@@ -114,7 +114,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*Sepia*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sepia)|Petyan
 &nbsp; | [*SIGIL*](https://romero.com/sigil)|John Romero
 &nbsp; | [*SIGIL II*](https://romero.com/sigil)|John Romero
-&nbsp; | [*Simulacrum*](https://www.doomworld.com/forum/topic/145709/)|Sadistic Penguin Mapper #2
+&nbsp; | [*Simulacrum*](https://www.doomworld.com/forum/topic/145709/)|Alex “myolden” Dekker and muumi
 &nbsp; | [*Skinnyman*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/skinny)|Obsidian
 &nbsp; | [*Smooth DOOM MBF21*](https://www.doomworld.com/forum/topic/133318/)|Alaux
 &nbsp; | [*SMOOTHED*](https://www.doomworld.com/forum/topic/85991/)|VGA
