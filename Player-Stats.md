@@ -7,7 +7,7 @@ Comprehensive stats about your performance in the current map may be displayed b
 | <code><b>Games saved</b></code> | <code><i>saves</i></code> | <code><i>total</i></code> |
 | <code><b>Games loaded</b></code> | <code><i>loads</i></code> | <code><i>total</i></code> |
 | <code><b>Favorite skill level</b></code><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> |
-| <code><b>Monsters</b> <i>playername</i> <b>killed</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| <code><b>Monsters you killed</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Zombiemen</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shotgun guys</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Imps</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
