@@ -95,6 +95,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in each map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
+<code><b>r_blue</b></code> | <code><b>100%</b></code> | The intensity of blue on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
 <code><b>r_contrast</b></code> | <code><b>0%</b></code> | The contrast of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
@@ -114,6 +115,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_fov</b></code> | <code><b>90</b></code>° | Your field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
+<code><b>r_green</b></code> | <code><b>100%</b></code> | The intensity of green on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
@@ -129,6 +131,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when you pick something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing your weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
+<code><b>r_red</b></code> | <code><b>100%</b></code> | The intensity of red on the screen (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by you and cyberdemons.
 <code><b>r_rockettrails_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the trail of smoke behind rockets fired by you and cyberdemons.
