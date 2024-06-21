@@ -96,6 +96,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
+<code><b>r_contrast</b></code> | <code><b>0%</b></code> | The contrast of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing when barrels or rockets explode nearby.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
@@ -165,7 +166,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen.
-<code><b>vid_scaleapi</b></code> | <code><b>“direct3d9”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct3d11”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
+<code><b>vid_scaleapi</b></code> | <code><b>“direct3d11”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct3d11”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling every frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
 <a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
