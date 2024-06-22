@@ -109,7 +109,8 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*REKKR: Sunken Land*](https://store.steampowered.com/app/1715690/REKKR_Sunken_Land/)|Matthew “Revae” Little
 &nbsp; | [*Remnant*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/remnant)|Aurelius
 &nbsp; | [*rf1024*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/rf_1024)|’rf
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/s.png) | [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/s.png) | [*Sanguine Holy Land*](https://www.doomworld.com/forum/topic/144519/)|Doomer Boards
+&nbsp; | [*Scythe 2*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/scythe2)|Erik Alm
 &nbsp; | [*Scythe X*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/scythex)|Erik Alm
 &nbsp; | [*Sepia*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sepia)|Petyan
 &nbsp; | [*SIGIL*](https://romero.com/sigil)|John Romero
