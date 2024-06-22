@@ -95,9 +95,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_bloodsplats_max</b></code> | <code><b>131,072</b></code> | The maximum number of blood splats allowed in each map (<code><b>0</b></code> to <code><b>1,048,576</b></code>).
 <code><b>r_bloodsplats_total</b></code> | <code><b>0</b></code> | The total number of blood splats in the current map.<sup>[3](#3)</sup>
 <code><b>r_bloodsplats_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of blood splats.
-<code><b>r_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_brightmaps</b></code> | <code><b>on</b></code> | Toggles brightmaps on some wall textures.
-<code><b>r_contrast</b></code> | <code><b>0%</b></code> | The contrast of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_corpses_color</b></code> | <code><b>on</b></code> | Toggles randomly colored marine corpses.
 <code><b>r_corpses_gib</b></code> | <code><b>on</b></code> | Toggles some corpses gibbing when barrels or rockets explode nearby.
 <code><b>r_corpses_mirrored</b></code> | <code><b>on</b></code> | Toggles randomly mirrored corpses.
@@ -115,7 +113,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_fov</b></code> | <code><b>90</b></code>° | Your field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
-<code><b>r_green</b></code> | <code><b>0%</b></code> | The intensity of green on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
@@ -131,11 +128,9 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when you pick something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing your weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
-<code><b>r_red</b></code> | <code><b>0%</b></code> | The intensity of red on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by you and cyberdemons.
 <code><b>r_rockettrails_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the trail of smoke behind rockets fired by you and cyberdemons.
-<code><b>r_saturation</b></code> | <code><b>100%</b></code> | The saturation of the colors on the screen (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>r_screensize</b></code> | <code><b>7</b></code> | The screen size (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_shadows</b></code> | <code><b>on</b></code> | Toggles sprites casting shadows.
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
@@ -163,12 +158,18 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>5.4</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
+<code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
+<code><b>vid_brightness</b></code> | <code><b>0%</b></code> | The screen's brightness (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
+<code><b>vid_contrast</b></code> | <code><b>0%</b></code> | The screen's contrast (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
+<code><b>vid_green</b></code> | <code><b>0%</b></code> | The intensity of green on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen.
+<code><b>vid_red</b></code> | <code><b>0%</b></code> | The intensity of red on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
+<code><b>vid_saturation</b></code> | <code><b>0%</b></code> | The saturation of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_scaleapi</b></code> | <code><b>“direct3d11”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct3d11”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling every frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
