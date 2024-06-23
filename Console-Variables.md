@@ -116,6 +116,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
+<code><b>r_levelbrightness</b></code> | <code><b>0%</b></code> | The amount of additional brightness applied to the current map (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
