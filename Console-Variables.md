@@ -137,7 +137,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_shadows_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of shadows cast by sprites.
 <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking your view when you are near an exploding barrel.
 <code><b>r_shake_berserk</b></code> | <code><b>on</b></code> | Toggles shaking your view when you have a berserk power-up and punch something.
-<code><b>r_shake_damage</b></code> | <code><b>50%</b></code> | The amount your view shakes when you take damage (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>r_shake_damage</b></code> | <code><b>on</b></code> | Toggles shaking the screen when you take damage.
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
