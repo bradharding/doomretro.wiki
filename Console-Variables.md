@@ -83,7 +83,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>menuspin</b></code> | <code><b>on</b></code> | Toggles spinning the player’s view in the menu’s background.
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles displaying player messages at the top of the screen.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount your view bobs as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles showing your health as less than <code><b>0%</b></code> when you die.
+<code><b>negativehealth</b></code> | <code><b>on</b></code> | Toggles allowing your health to be less than <code><b>0%</b></code> when you die.
 <code><b>obituaries</b></code> | <code><b>on</b></code>  | Toggles displaying obituaries when you or monsters are killed.
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“”</b></code> | Your name.
