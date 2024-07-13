@@ -124,6 +124,7 @@ Here’s a curated list of the very best PWADs available, made by talented membe
 &nbsp; | [*SMOOTHED*](https://www.doomworld.com/forum/topic/85991/)|VGA
 &nbsp; | [*Stardate 20X6*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stardate)|Zachary “Ribbiks” Stephens
 &nbsp; | [*Stardate 20X7*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sd20x7)|Zachary “Ribbiks” Stephens
+&nbsp; | [*Stone Flower*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/stone-flower)|ivymagnapinna
 &nbsp; | [*Sucker Punch*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sckrpnch)|Rook
 &nbsp; | [*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 &nbsp; | [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
