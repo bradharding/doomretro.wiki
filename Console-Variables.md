@@ -80,6 +80,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
 <code><b>maptime</b></code> | <code><b>00:00</b></code> | The amount of time you have been in the current map.
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
+<code><b>menuhighlight</b></code> | <code><b>on</b></code> | Toggles the highlighting of selected items in the menu. <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
+<code><b>menushadow</b></code> | <code><b>on</b></code> | Toggles items in the menu casting a shadow. <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>menuspin</b></code> | <code><b>on</b></code> | Toggles spinning the player’s view in the menu’s background.
 <code><b>messages</b></code> | <code><b>on</b></code> | Toggles displaying player messages at the top of the screen.
 <code><b>movebob</b></code> | <code><b>75%</b></code> | The amount your view bobs as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -116,7 +118,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
-<code><b>r_levelbrightness</b></code> | <code><b>0%</b></code> | The additional brightness applied to the current map (<code><b>0%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>r_levelbrightness</b></code> | <code><b>0%</b></code> | The additional brightness applied to all of the lighting in the current map (<code><b>0%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
@@ -158,18 +160,18 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>5.4</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
-<code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
-<code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
+<code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
-<code><b>vid_brightness</b></code> | <code><b>0%</b></code> | The screen’s brightness (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>vid_brightness</b></code> | <code><b>0%</b></code> | The screen’s brightness (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>vid_capfps</b></code> | <code><b>200</b></code> | The number of frames at which to cap the framerate (<code><b>off</b></code>, or <code><b>35</b></code> to <code><b>1,000</b></code>). There is no interpolation between frames when this CVAR is <code><b>35</b></code>.
-<code><b>vid_contrast</b></code> | <code><b>0%</b></code> | The screen’s contrast (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>vid_contrast</b></code> | <code><b>0%</b></code> | The screen’s contrast (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>vid_display</b></code> | <code><b>1</b></code> | The display used to play <i>DOOM Retro</i> on.
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
-<code><b>vid_green</b></code> | <code><b>0%</b></code> | The intensity of green on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>vid_green</b></code> | <code><b>0%</b></code> | The intensity of green on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen.
-<code><b>vid_red</b></code> | <code><b>0%</b></code> | The intensity of red on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will be available in DOOM Retro v5.5.)</i>
+<code><b>vid_red</b></code> | <code><b>0%</b></code> | The intensity of red on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>). <i>(This CVAR will become available in DOOM Retro v5.5.)</i>
 <code><b>vid_saturation</b></code> | <code><b>0%</b></code> | The saturation of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_scaleapi</b></code> | <code><b>“direct3d11”</b></code> | The API used to scale every frame (<code><b>“direct3d9”</b></code>, <code><b>“direct3d11”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling every frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
