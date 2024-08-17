@@ -2,7 +2,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 
 | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/stat.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/currentmap.png) |
 | :--- | :--- |
-| <code><b>Map</b></code> | <code><i>map</i> <b>of</b> <i>total</i></code> |
+| [<code><b>Secret</b></code>] <code><b>Map</b></code> | <code><i>map</i> <b>of</b> <i>total</i></code> |
 | [<code><b>Title</b></code>] | [<code><i>title</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Alternative</b></code>] | [<code><i>title</i></code>] |
 | [<code><b>Author</b></code>] | [<code><i>author</i></code>] |
