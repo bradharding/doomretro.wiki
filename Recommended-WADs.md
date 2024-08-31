@@ -62,7 +62,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/e.png) | [*Emerald Ambush*](https://www.doomworld.com/forum/topic/129304/)|Rook
 &nbsp; | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
 &nbsp; | [*Epic 2*](https://www.doomworld.com/idgames/levels/doom2/megawads/epic2)|Alexander “Eternal” S.
-&nbsp; | [*Eraser*](https://www.doomworld.com/forum/topic/144567/)|Matt Eldrydge
+&nbsp; | [*Eraser*](https://www.doomworld.com/forum/topic/147486/)|Matt Eldrydge
 &nbsp; | [*Escape From Slime City* and *HOTFIX93*](https://www.doomworld.com/forum/topic/134836/)|KWC3K
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 &nbsp; | [*Eviternity*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/eviternity)|Dragonfly and others
