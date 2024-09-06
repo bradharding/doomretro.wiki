@@ -8,23 +8,29 @@ Comprehensive stats about your performance in the current map may be displayed b
 | <code><b>Games loaded</b></code> | <code><i>loads</i></code> | <code><i>total</i></code> |
 | <code><b>Favorite skill level</b></code><br><br><br><br><br> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b><i>I’m too young to die</i></b></code><br> or <code><b><i>Hey, not too rough</i></b></code><br> or <code><b><i>Hurt me plenty</i></b></code><br> or <code><b><i>Ultra-violence</i></b></code><br> or <code><b><i>Nightmare!</i></b></code> |
 | <code><b>Monsters you killed</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Zombiemen</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shotgun guys</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Imps</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pinky demons</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Spectres</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Chaingunners</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Lost souls</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cacodemons</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Hell knights</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Pain elementals</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Mancubi</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barons of hell</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Arachnotrons</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Revenants</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Arch-viles</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Banshees</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barons of hell</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Cacodemons</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Chaingunners</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Cyberdemons</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Ghouls</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Hell knights</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Imps</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Lost souls</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Mancubi</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Mindweavers</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Pain elementals</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Pinky demons</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Revenants</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Shocktroopers</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Shotgun guys</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Spectres</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Spider masterminds</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Tyrants</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Vassagos</b></code>] | [<code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code>] | [<code><i>total</i></code>] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Zombiemen</b></code> | <code><i>killed</i> <b>of</b> <i>total</i> <b>(</b><i>percent</i><b>%)</b></code> | <code><i>total</i></code> |
 | <code><b>Monsters killed while infighting</b></code> | <code><i>killed</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters gibbed</b></code> | <code><i>gibbed</i></code> | <code><i>total</i></code> |
 | <code><b>Monsters respawned</b></code> | <code><i>respawned</i></code> | <code><i>total</i></code> |
