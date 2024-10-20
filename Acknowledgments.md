@@ -1,12 +1,12 @@
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/based-on.png)
 
-*DOOM* by id Software.
+[*DOOM*](https://github.com/id-Software/DOOM) by id Software.
 
-*Chocolate DOOM* by Simon Howard, James Haley, Samuel Villarreal, Fabian Greffrath and Jonathan Dowland.
+[*Chocolate DOOM*](https://github.com/chocolate-doom/chocolate-doom) by Simon Howard, James Haley, Samuel Villarreal, Fabian Greffrath and Jonathan Dowland.
 
-*BOOM* by Lee Killough, Jim Flynn, Rand Phares, Ty Halderman and Stan Gula.
+[*BOOM*](https://www.doomworld.com/idgames/themes/TeamTNT/boom/boom202s) by Lee Killough, Jim Flynn, Rand Phares, Ty Halderman and Stan Gula.
 
-*Marine’s Best Friend (MBF)* by Lee Killough.
+[*Marine’s Best Friend (MBF)*](https://www.doomworld.com/idgames/source/mbfsrc) by Lee Killough.
 
 <br>
 <br>
@@ -24,21 +24,21 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/code-also-utilized-from.png)
 
-*Smack My Marine Up (SMMU)* by Simon Howard.
+[*Smack My Marine Up (SMMU)*](https://github.com/fragglet/smmu) by Simon Howard.
 
-*Eternity* by James Haley, Stephen McGranahan, David Hill, Charles Gunyon and Ioan Chera.
+[*Eternity*](https://github.com/team-eternity/eternity) by James Haley, Stephen McGranahan, David Hill, Charles Gunyon and Ioan Chera.
 
-*Odamex* by “Dr. Sean” Leonard.
+[*Odamex*](https://github.com/odamex/odamex) by “Dr. Sean” Leonard.
 
-*PrBoom+* by Andrey Budko.
+[*PrBoom+*](https://github.com/coelckers/prboom-plus) by Andrey Budko.
 
-*Crispy DOOM* by Fabian Greffrath.
+[*Crispy DOOM*](https://github.com/fabiangreffrath/crispy-doom) by Fabian Greffrath.
 
-*Woof!* by Fabian Greffrath and Roman Fomin.
+[*Woof!*](https://github.com/fabiangreffrath/woof) by Fabian Greffrath and Roman Fomin.
 
-*International DOOM* by Julia Nechaevsky.
+[*International DOOM*](https://github.com/JNechaevsky/international-doom) by Julia Nechaevsky.
 
-*DSDA DOOM* by Ryan Krafnick.
+[*DSDA DOOM*](https://github.com/kraflab/dsda-doom) by Ryan Krafnick.
 
 <br>
 <br>
@@ -64,11 +64,15 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/libraries-utilized.png)
 
-*Simple DirectMedia Layer (SDL)* by Sam Lantinga and others.
+[*Simple DirectMedia Layer (SDL)*](https://github.com/libsdl-org/SDL) by Sam Lantinga and others.
 
-*SDL_image* by Sam Lantinga and Mattias Engdegård.
+[*SDL_mixer*](https://github.com/libsdl-org/SDL_mixer) by Sam Lantinga, Stephane Peter and Ryan Gordon.
 
-*SDL_mixer* by Sam Lantinga, Stephane Peter and Ryan Gordon.
+[*SDL_image*](https://github.com/libsdl-org/SDL_image) by Sam Lantinga and Mattias Engdegård.
+
+[*cJSON*](https://github.com/DaveGamble/cJSON) by Dave Gamble.
+
+[*miniz*](https://github.com/richgel999/miniz) by Rich Geldreich.
 
 <br>
 <br>
