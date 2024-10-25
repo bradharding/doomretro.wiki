@@ -77,6 +77,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/h.png) | [*Habitat Complex*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/hc)|AshtralFiend
+&nbsp; | [*Head Trauma*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/ht)|AshtralFiend
 &nbsp; | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 &nbsp; | [*Hydrosphere*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/hydrosphere)|Brian “Bri” Irving
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*Infection*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/infectio)|exl
