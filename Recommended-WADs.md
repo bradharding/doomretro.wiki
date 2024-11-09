@@ -77,6 +77,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Foursite*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/foursite)|Bauul
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
+&nbsp; | [*Going Down Turbo*](https://www.doomworld.com/forum/topic/149336/)|mouldy
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/h.png) | [*Habitat Complex*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/hc)|AshtralFiend
 &nbsp; | [*Head Trauma*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/ht)|AshtralFiend
@@ -87,6 +88,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/j.png) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/k.png) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
 &nbsp; | [*Knee-Deep in Knee-Deep in ZDoom*](https://www.doomworld.com/idgames/levels/doom2/megawads/kdikdizd)|Sarah “Esselfortium” Mancuso
+&nbsp; | [*Kreatura*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/kreatura)|Nicolas Monti
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/l.png) | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
 &nbsp; | [*Liminal DOOM 2*](https://www.doomworld.com/forum/topic/145388/)|dashlet
 &nbsp; | [*Literalism*](https://www.doomworld.com/forum/topic/124896/)|Various
