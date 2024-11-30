@@ -59,7 +59,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216/)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Double Impact*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/dbimpact)|RottKing and Ralphis
-&nbsp; | [*Duality*](https://www.doomworld.com/forum/topic/145127/)|AshtralFiend
+&nbsp; | [*Duality*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/duality)|AshtralFiend
 &nbsp; | [*Dubai*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dubai)|Didy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/e.png) | [*Emerald Ambush*](https://www.doomworld.com/forum/topic/129304/)|Rook
 &nbsp; | [*End Point*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/endpoint)|Alexander “Eternal” S.
