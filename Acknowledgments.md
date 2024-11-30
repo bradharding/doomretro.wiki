@@ -1,6 +1,6 @@
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/based-on.png)
 
-[*DOOM*](https://github.com/id-Software/DOOM) by id Software.
+[*DOOM*](https://www.doomworld.com/idgames/source/doomsrc) by id Software.
 
 [*Chocolate DOOM*](https://github.com/chocolate-doom/chocolate-doom) by Simon Howard, James Haley, Samuel Villarreal, Fabian Greffrath and Jonathan Dowland.
 
