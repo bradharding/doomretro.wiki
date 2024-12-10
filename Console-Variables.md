@@ -13,10 +13,10 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_bluekeycolor</b></code> | <code><b>112</b></code> | The color of blue keycards and skull keys in the [automap](https://github.com/bradharding/doomretro/wiki/THE-AUTOMAP) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_cdwallcolor</b></code> | <code><b>162</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a ceiling’s height (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_corpsecolor</b></code> | <code><b>116</b></code> | The color of corpses in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>am_correctaspectratio</b></code> | <code><b>on</b></code> | Toggles aspect ratio correction in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap). <i>(This CVAR will become available in DOOM Retro v5.6.)</i>
+<code><b>am_correctaspectratio</b></code> | <code><b>on</b></code> | Toggles aspect ratio correction in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_crosshaircolor</b></code> | <code><b>4</b></code> | The color of the crosshair in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when follow mode is off (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_display</b></code> | <code><b>2</b></code> | The display used to show the [external automap](https://github.com/bradharding/doomretro/wiki/The-Automap#External-Automap).
-<code><b>am_dynamic</b></code> | <code><b>on</b></code> | Toggles dynamically updating the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) while it is open. <i>(This CVAR will become available in DOOM Retro v5.6.)</i>
+<code><b>am_dynamic</b></code> | <code><b>on</b></code> | Toggles dynamically updating the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) while it is open.
 <code><b>am_external</b></code> | <code><b>off</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
 <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height (<code><b>0</b></code> to <code><b>255</b></code>).
 <a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[1](#1)</sup>
@@ -162,7 +162,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.5.1</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.6</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
