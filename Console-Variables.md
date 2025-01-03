@@ -62,18 +62,18 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>health</b></code> | <code><b>100%</b></code> | Your health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once you die.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving you and everything else in the current map infinite height.
-<code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using the controller’s thumbsticks is analog or digital.
-<code><b>joy_deadzone_left</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s left thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
-<code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of the controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
-<code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the controller’s right thumbstick when you look up or down.
-<code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you are near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you take damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_rumble_pickup</b></code> | <code><b>on</b></code> | Toggles rumbling the controller when you pick something up.
-<code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount the controller rumbles when you fire your weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
-<code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of the controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
-<code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of the controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
-<code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping the controller’s left and right thumbsticks.
-<code><b>joy_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks on the controller (<code><b>1</b></code> or <code><b>2</b></code>).
+<code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using a controller’s thumbsticks is analog or digital.
+<code><b>joy_deadzone_left</b></code> | <code><b>15%</b></code> | The dead zone of a controller’s left thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
+<code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of a controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
+<code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when you look up or down.
+<code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you are near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you take damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_pickup</b></code> | <code><b>on</b></code> | Toggles rumbling a controller when you pick something up.
+<code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you fire your weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>joy_sensitivity_vertical</b></code> | <code><b>64</b></code> | The vertical sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
+<code><b>joy_swapthumbsticks</b></code> | <code><b>off</b></code> | Toggles swapping a controller’s left and right thumbsticks.
+<code><b>joy_thumbsticks</b></code> | <code><b>2</b></code> | The number of thumbsticks on a controller (<code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>m_acceleration</b></code> | <code><b>on</b></code> | Toggles the acceleration of mouse movement.
 <code><b>m_doubleclick_use</b></code> | <code><b>off</b></code> | Toggles double-clicking a mouse button to perform the <code><b>+use</b></code> action.
 <code><b>m_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of the mouse when using mouselook.
@@ -162,7 +162,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.6</b></code> | <i>DOOM Retro’s</i> version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.6</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
