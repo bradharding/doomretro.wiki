@@ -95,6 +95,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Liminal DOOM 2*](https://www.doomworld.com/forum/topic/145388/)|dashlet
 &nbsp; | [*Literalism*](https://www.doomworld.com/forum/topic/124896/)|Various
 &nbsp; | [*Lost Civilization*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/joi_lstcv15)|Jaakko “Jaska” Impola
+&nbsp; | [*The Lost Tetekoa*](https://www.doomworld.com/forum/topic/150357/)|fai1025
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/m.png) | [*Machete*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/machetefinal)|A2Rob
 &nbsp; | [*Maskim Xul*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/maskimxul)|Obsidian
 &nbsp; | [*Mayan Reynolds*](https://www.doomworld.com/idgames/levels/doom2/m-o/mynrnlds)|Egg Boy
