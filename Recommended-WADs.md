@@ -77,7 +77,8 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Forsaken Compound*](https://www.doomworld.com/idgames/levels/doom/Ports/a-c/compound)|Ivymagnapinna
 &nbsp; | [*Foursite*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/foursite)|Bauul
 &nbsp; | [*Fuel Devourer*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fueldevr)|C4tnt and Archi
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/g.png) | [*Gaia Aura*](https://www.doomworld.com/forum/topic/150384/)|Ar_e_en
+&nbsp; | [*Goetia 1*](https://www.doomworld.com/idgames/levels/doom/g-i/goetia1)|Tib
 &nbsp; | [*Going Down Turbo*](https://www.doomworld.com/forum/topic/149336/)|mouldy
 &nbsp; | [*Gravity*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/gravity)|Alexander “Eternal” S.
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/h.png) | [*Habitat Complex*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/hc)|AshtralFiend
