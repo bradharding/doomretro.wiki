@@ -89,7 +89,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/j.png) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/k.png) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
-&nbsp; | [*Knee-Deep in Knee-Deep in ZDoom*](https://www.doomworld.com/idgames/levels/doom2/megawads/kdikdizd)|Sarah “Esselfortium” Mancuso
+&nbsp; | [*Knee-Deep In Knee-Deep In ZDoom*](https://www.doomworld.com/idgames/levels/doom2/megawads/kdikdizd)|Sarah “Esselfortium” Mancuso
 &nbsp; | [*Kreatura*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/kreatura)|Nicolas Monti
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/l.png) | [*Lilywhite Lilith*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp11)|Various
 &nbsp; | [*Liminal DOOM 2*](https://www.doomworld.com/forum/topic/145388/)|dashlet
