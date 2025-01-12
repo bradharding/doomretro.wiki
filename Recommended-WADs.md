@@ -141,7 +141,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Sucker Punch*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/sckrpnch)|Rook
 &nbsp; | [*Summer Of ’69*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/summer69)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
 &nbsp; | [*Sunlust*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunlust)|Zachary “Ribbiks” Stephens<br>and Daniel “Dannebubinga” Jakobsson
-&nbsp; | [*Sunset Irreligion*](https://www.doomworld.com/forum/topic/149948/)|Brian “Bri” Irving
+&nbsp; | [*Sunset Irreligion*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/sunset)|Brian “Bri” Irving
 &nbsp; | [*Super Mayhem 17*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mayhem17)|Marcaek
 &nbsp; | [*Suspended In Dusk*](https://www.doomworld.com/idgames/levels/doom2/s-u/sid)|Esa “Espi” Repo
 &nbsp; | [*Swim With The Whales*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/swtw)|Zachary “Ribbiks” Stephens
