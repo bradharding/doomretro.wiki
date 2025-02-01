@@ -26,7 +26,6 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Bloodspeed*](https://www.doomworld.com/forum/topic/103298/)|StormCatcher.77 and others
 &nbsp; | [*Bloodstain*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/bstain)|Pavel “Pipicz” Tvrzník
 &nbsp; | [*Bloody Steel*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/bldstlp)|Big Memka
-&nbsp; | [*Bond Of Hatred*](https://www.doomworld.com/idgames/levels/doom/Ports/a-c/bondhate)|Chris Hansen
 &nbsp; | [*BOOMER: Beyond Vanilla*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/boomer)|Fernito
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
 &nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
