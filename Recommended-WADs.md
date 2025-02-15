@@ -48,6 +48,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*DBP66: Lunar Strain*](https://www.doomworld.com/forum/topic/145986/)|Doomer Boards
 &nbsp; | [*DBP68: Outposts Of The Wasteland*](https://www.doomworld.com/forum/topic/148525/)|Doomer Boards
 &nbsp; | [*DBP69: Caustic Industry*](https://www.doomworld.com/forum/topic/150064/)|Doomer Boards
+&nbsp; | [*DBP70: Forgotten Psychedelics*](https://www.doomworld.com/forum/topic/151300/)|Doomer Boards
 &nbsp; | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Deep Breath*](https://www.doomworld.com/forum/topic/136065/)|EduardoAndFriends
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468/)|universal-quantifier
