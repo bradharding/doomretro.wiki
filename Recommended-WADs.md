@@ -37,19 +37,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
 &nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*DBP37: AUGER;ZENITH*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/dbp37_augzen)|Doomer Boards
-&nbsp; | [*DBP39: Lunar Strain*](https://www.doomworld.com/forum/topic/124319/)|Doomer Boards
-&nbsp; | [*DBP47: Dreamcatcher Apparatus*](https://www.doomworld.com/forum/topic/128956/)|Doomer Boards
-&nbsp; | [*DBP49: Mausoleum Nefarium*](https://www.doomworld.com/forum/topic/130049/)|Doomer Boards
-&nbsp; | [*DBP50: Emerald City*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp50)|Doomer Boards
-&nbsp; | [*DBP60: Eldritch Voyage*](https://www.doomworld.com/forum/topic/138567/)|Doomer Boards
-&nbsp; | [*DBP61: Tempest Enterprise*](https://www.doomworld.com/forum/topic/139723/)|Doomer Boards
-&nbsp; | [*DBP65: Sanguine Holy Land*](https://www.doomworld.com/forum/topic/144519/)|Doomer Boards
-&nbsp; | [*DBP66: Lunar Strain*](https://www.doomworld.com/forum/topic/145986/)|Doomer Boards
-&nbsp; | [*DBP68: Outposts Of The Wasteland*](https://www.doomworld.com/forum/topic/148525/)|Doomer Boards
-&nbsp; | [*DBP69: Caustic Industry*](https://www.doomworld.com/forum/topic/150064/)|Doomer Boards
-&nbsp; | [*DBP70: Forgotten Psychedelics*](https://www.doomworld.com/forum/topic/151300/)|Doomer Boards
-&nbsp; | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Deep Breath*](https://www.doomworld.com/forum/topic/136065/)|EduardoAndFriends
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468/)|universal-quantifier
 &nbsp; | [*Dimension Of The Boomed*](https://www.doomworld.com/forum/topic/92574/)|Urthar
