@@ -6,6 +6,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/a.png) | [*Abandon*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/abandon)|Benjogami
 &nbsp; | [*Access Tunnels*](https://www.doomworld.com/forum/topic/150656/)|watto3699
 &nbsp; | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
+&nbsp; | [*Amalgoom*](https://www.doomworld.com/forum/topic/152974/)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Arceon*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/arceon)|DMPhobos
 &nbsp; | [*Arrival*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/arrival)|Pavera
