@@ -50,7 +50,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>teleport</b> <i>x</i> <i>y</i>[ <i>z</i>]</code> | Teleports you to (<i>x</i>, <i>y</i>, <i>z</i>) in the current map.
 <code><b>thinglist</b></code> | Lists all things in the current map.
 <code><b>timer</b> <i>minutes</i></code> | Sets a timer to exit each map after a number of <i>minutes</i>.
-<code><b>toggle</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Toggles a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i> <code><b>on</b></code> and <code><b>off</b></code>.
+<code><b>toggle</b> <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i></code> | Toggles a <i>[CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables)</i> <code><b>on</b></code> or <code><b>off</b></code>.
 <code><b>unbind</b> <i>[control](#controls)</i>&#124;[<b>+</b><i>action</i>](#actions)</code> | Unbinds the [<b>+</b><i>action](#actions)</i> from a <i>[control](#controls)</i>.
 <a name="vanilla"></a><code><b>vanilla</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles vanilla mode.<sup>[3](#3)</sup>
 <code><b>wiki</b></code> | Opens the [<i>DOOM Retro Wiki</i>](https://github.com/bradharding/doomretro/wiki).
