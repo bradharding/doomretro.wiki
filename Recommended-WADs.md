@@ -95,6 +95,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
 &nbsp; | [*Moonlit District*](https://www.doomworld.com/idgames/levels/doom2/m-o/mnltdst)|Egg Boy
 &nbsp; | [*Morituri Te Salutant*](https://www.doomworld.com/forum/topic/145725/)|EduardoAndFriends
+&nbsp; | [*Mummy Dust*](https://www.doomworld.com/forum/topic/152723/)|Obsidian
 &nbsp; | [*Mutabor*](https://www.doomworld.com/idgames/levels/doom2/m-o/mutabor)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/n.png) | [*Necromantic Thirst*](https://www.doomworld.com/forum/topic/149103/)|franckFRAG
