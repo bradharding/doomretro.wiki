@@ -179,7 +179,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_scaleapi</b></code> | <code><b>“direct3d”</b></code> | The API used to scale every frame (<code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
 <code><b>vid_scalefilter</b></code> | <code><b>“nearest_linear”</b></code> | The filter applied when scaling every frame (<code><b>“nearest”</b></code>, <code><b>“linear”</b></code> or <code><b>“nearest_linear”</b></code>).
 <code><b>vid_screenresolution</b></code> | <code><b>desktop</b></code> | The screen’s resolution when fullscreen (<code><b>desktop</b></code> or <code><i>width</i><b>×</b><i>height</i></code>).
-<a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.<sup>[5](#5)</sup>
+<a name="vid_showfps"></a><code><b>vid_showfps</b></code> | <code><b>off</b></code> | Toggles showing the number of frames per second.
 <code><b>vid_vsync</b></code> | <code><b>off</b></code> | Toggles vertical sync with the display’s refresh rate (<code><b>on</b></code>, <code><b>off</b></code> or <code><b>adaptive</b></code>).
 <code><b>vid_widescreen</b></code> | <code><b>off</b></code> | Toggles widescreen.
 <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
@@ -200,5 +200,4 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <a name="1"></a><sup>[1](#am_followmode)</sup>This CVAR is reset to its default at the start of each map.<br>
 <a name="2"></a><sup>[2](#autoload)</sup>This CVAR has no effect while pistol starts are enabled using the <code><b>pistolstart</b></code> [CCMD](https://github.com/bradharding/doomretro/wiki/Console-Commands).<br>
 <a name="3"></a><sup>[3](#gametime)</sup>This CVAR is read-only.<br>
-<a name="4"></a><sup>[4](#r_fixmaperrors)</sup>Changing this CVAR won’t be effective until the next map.<br>
-<a name="5"></a><sup>[5](#vid_showfps)</sup>This CVAR is reset to its default during startup.
+<a name="4"></a><sup>[4](#r_fixmaperrors)</sup>Changing this CVAR won’t be effective until the next map.
