@@ -68,6 +68,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when you look up or down.
 <code><b>joy_rumble_barrels</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you are near an exploding barrel (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_rumble_damage</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you take damage (<code><b>0%</b></code> to <code><b>200%</b></code>).
+<code><b>joy_rumble_fall</b></code> | <code><b>on</b></code> | Toggles rumbling a controller when you land after a fall.
 <code><b>joy_rumble_pickup</b></code> | <code><b>on</b></code> | Toggles rumbling a controller when you pick something up.
 <code><b>joy_rumble_weapons</b></code> | <code><b>100%</b></code> | The amount a controller rumbles when you fire your weapon (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>joy_sensitivity_horizontal</b></code> | <code><b>64</b></code> | The horizontal sensitivity of a controller’s thumbsticks (<code><b>0</b></code> to <code><b>128</b></code>).
@@ -131,6 +132,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of each pixel when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
+<code><b>r_percolumnlighting</b></code> | <code><b>on</b></code> | Toggles per-column lighting cast on sprites.
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when you pick something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing your weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
@@ -147,6 +149,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
 <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
+<code><b>s_fullsfx</b></code> | <code><b>on</b></code> | Toggles playing sound effects in full as things are removed from the map.
 <code><b>s_lowermenumusic</b></code> | <code><b>on</b></code> | Toggles lowering the music’s volume in the menu and [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>s_musicinbackground</b></code> | <code><b>off</b></code> | Toggles continuing to play music in the background when *DOOM Retro’s* window loses focus.
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
@@ -162,7 +165,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.6.2</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.7</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
