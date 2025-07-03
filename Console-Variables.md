@@ -45,6 +45,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as you fire your weapon while using mouselook.
 <a name="autoload"><code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame when you die.<sup>[2](#2)</sup>
 <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
+<code><b>autoswitch</b></code> | <code><b>on</b></code> | Toggles automatically switching your weapon when picking up a new one or better ammo.
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting your view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of you.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering your weapon when fired.
@@ -93,6 +94,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“”</b></code> | Your name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen.
+<code><b>r_althudfont</b></code> | <code><b>on</b></code> | Toggles displaying messages in an alternate font when the alternate HUD is displayed.
 <code><b>r_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing when the graphic detail is low.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by you and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
@@ -165,7 +167,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.7</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.7.1</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
