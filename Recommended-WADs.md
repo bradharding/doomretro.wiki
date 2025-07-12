@@ -152,6 +152,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Vicious Realms*](https://www.doomworld.com/idgames/levels/doom2/Ports/v-z/vrealms)|Horus
 &nbsp; | [*Vile Flesh*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/vile)|Gwyn Williams
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/w.png) | [*Way 2 Many Dead Guys*](https://www.doomworld.com/forum/topic/71259/)|Urthar
+&nbsp; | [*When Them Demons Cry*](https://www.doomworld.com/forum/topic/154195/)|ShiroiAkuma51
 &nbsp; | [*Whispers Of Satan*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/wos)|Paul Corfiatis and Kristian Aro
 
 <br>
