@@ -29,7 +29,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Bloody Steel*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/bldstlp)|Big Memka
 &nbsp; | [*BOOMER: Beyond Vanilla*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/boomer)|Fernito
 &nbsp; | [*Breach*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/breach)|Alun “Viggles” Bestor
-&nbsp; | [*Brigandine*](https://www.doomworld.com/forum/topic/92776/)|Alun “Viggles” Bestor
+&nbsp; | [*Brigandine*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/brigandine)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/c.png) | [*Candlemass*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/candlemass)|Obsidian
 &nbsp; | [*Cipher*](https://www.doomworld.com/forum/topic/102961/)|Scotty
