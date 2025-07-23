@@ -134,7 +134,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_liquid_swirl</b></code> | <code><b>on</b></code> | Toggles the swirl of liquid sectors.
 <code><b>r_lowpixelsize</b></code> | <code><b>2×2</b></code> | The size of each pixel when the graphic detail is low (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>r_mirroredweapons</b></code> | <code><b>off</b></code> | Toggles randomly mirroring the weapons dropped by monsters.
-<code><b>r_percolumnlighting</b></code> | <code><b>on</b></code> | Toggles per-column lighting cast on sprites.
+<code><b>r_percolumnlighting</b></code> | <code><b>on</b></code> | Toggles per-column lighting cast on monsters.
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when you pick something up.
 <code><b>r_playersprites</b></code> | <code><b>on</b></code> | Toggles showing your weapon.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
