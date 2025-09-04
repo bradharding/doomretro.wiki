@@ -143,6 +143,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Tetanus*](https://www.doomworld.com/idgames/levels/doom2/s-u/ttns)|Egg Boy and others
 &nbsp; | [*THT: Threnody*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/thtthren)|Chris Hansen and others
 &nbsp; | [*TNT Revilution*](https://www.doomworld.com/idgames/levels/doom2/megawads/tntr)|Jaws in Space and others
+&nbsp; | [*TNT 2: Devilution*](https://www.doomworld.com/forum/topic/104882/)|Various
 &nbsp; | [*Traveling To The Moon*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/travmoon)|The_trigger
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/u.png) | [*UAC Ultra*](https://www.doomworld.com/idgames/levels/doom2/Ports/s-u/uacultra)|40oz and Super Jamie
 &nbsp; | [*Unhallowed*](https://www.doomworld.com/forum/topic/118390/)|CyanoBlugron
