@@ -86,8 +86,8 @@ Each entry must begin with <code><b>MAP</b> <i>xy</i>|<b>E</b><i>x</i><b>M</b><i
 <code><b>compat_useblocking</b></code> | Restores Doom's original behavior of any special line blocking use actions. Many Vanilla WADs rely on this behavior.
 <code><b>liquid</b> <i>flatname</i></code> | Allows for a certain flat to have Liquid Bob effect, allowing for objects to be partially submerged and bob up and down, when on a sector with *`flatname`*.
 <code><b>music</b> <i>lumpname</i></code> | *`lumpname`* is the name of the music to play while the player is playing the level.
-<code><b>musicartist</b> <i>string</i></code> | Used to declare the song artist when the user has turned on **`s_randommusic`**
-<code><b>musictitle</b> <i>string</i></code> | Used to declare the song title when the user has turned on **`s_randommusic`**
+<code><b>musicartist</b> <i>string</i></code> | Updates the music artist displayed by the **`mapstats`** CCMD.
+<code><b>musictitle</b> <i>string</i></code> | Updates the music title displayed by the **`mapstats`** CCMD.
 <code><b>next</b> <i>xy</i>&#124;<b>E</b><i>x</i><b>M</b><i>y</i>&#124;<b>MAP</b><i>xy</i>&#124;<b>ENDGAMEC</b></code> | Defines which map or ending to proceed to after this map is completed after taking the normal exit. Special ENDGAME states are also supported. For more information, check out the **`next`** entry [here](https://zdoom.org/wiki/MAPINFO/Map_definition).
 <code><b>nobrightmap</b> <i>texturename</i></code> | Removes the brightmap effect from *`texturename`*.
 <code><b>nograduallighting</b></code> | Disables the custom *DOOM Retro* slightly darker and dithered lighting for maps that do not look correct with this lighting.
