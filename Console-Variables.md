@@ -7,6 +7,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_allmapfdwallcolor</b></code> | <code><b>110</b></code> | The color of unmapped lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height once you have a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_allmapwallcolor</b></code> | <code><b>108</b></code> | The color of unmapped solid walls in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) once you have a computer area map power-up (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_author</b></code> | <code><b>on</b></code> | Toggles displaying the map’s author (if available) in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_backcolor</b></code> | <code><b>0</b></code> | The color of the [automap’s](https://github.com/bradharding/doomretro/wiki/The-Automap) background (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_bloodsplatcolor</b></code> | <code><b>124</b></code> | The color of blood splats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_bluedoorcolor</b></code> | <code><b>162</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) unlocked with a blue keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
@@ -24,7 +25,9 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_gridcolor</b></code> | <code><b>6</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_gridsize</b></code> | <code><b>128×128</b></code> | The size of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>am_markcolor</b></code> | <code><b>89</b></code> | The color of marks in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>am_mousepanning</b></code> | <code><b>off</b></code> | Toggles panning using the mouse in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when follow mode is off.
 <code><b>am_path</b></code> | <code><b>off</b></code> | Toggles your path in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_pathlength</b></code> | <code><b>medium</b></code> | The length of your path in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>short</b></code>, <code><b>medium</b></code>, <code><b>long</b></code> or <code><b>endless</b></code>).
 <code><b>am_pathcolor</b></code> | <code><b>89</b></code> | The color of your path in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_playercolor</b></code> | <code><b>4</b></code> | The color of your arrow in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_playerstats</b></code> | <code><b>off</b></code> | Toggles your stats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
@@ -49,7 +52,11 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting your view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of you.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering your weapon when fired.
-<code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, or <code><b>dot</b></code>).
+<code><b>con_edgecolor</b></code> | <code><b>auto</b></code> | The color of [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) bottom edge (<code><b>auto</b></code>, or <code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>con_timestampformat</b></code> | <code><b>standard</b></code> | The format of the timestamps in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) (<code><b>standard</b></code> or <code><b>military</b></code>).
+<code><b>con_timestamps</b></code> | <code><b>on</b></code> | Toggles timestamps in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<code><b>con_warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
+<code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, <code><b>angle</b></code>, <code><b>dot</b></code>, <code><b>bigcross</b></code>, <code><b>circle</b></code>, <code><b>bigcircle</b></code>, <code><b>chevron</b></code>, <code><b>chevrons</b></code> or <code><b>arcs</b></code>).
 <code><b>crosshaircolor</b></code> | <code><b>112</b></code> | The color of your crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
@@ -167,7 +174,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.7.2</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.8</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
@@ -191,7 +198,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
 <code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
-<code><b>warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | Your currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, [<code><b>supershotgun</b></code>], <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, [<code><b>plasmarifle</b></code>] or [<code><b>BFG9000</b></code>]).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount your weapon bobs up and down as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bounce of your weapon when you land after a fall.
