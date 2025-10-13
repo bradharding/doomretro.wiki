@@ -13,6 +13,7 @@ While the automap is open, there are a few additional controls:
 <kbd><b>F</b></kbd>                                         | Toggles follow mode.
 <kbd><b>R</b></kbd>                                         | Toggles rotate mode.
 <kbd><b>G</b></kbd>                                         | Toggles the grid.
+<kbd><b>P</b></kbd>                                         | Toggles the [player’s path](#Player-Path).
 <kbd><b>M</b></kbd>                                         | Adds a mark.
 <kbd><b>C</b></kbd>                                         | <a name="clearsmarks"></a>Clears mark(s).<sup>[1](#1)</sup>
 <kbd><b>0</b></kbd>                                         | Toggles full zoom.
@@ -39,7 +40,7 @@ The automap may be shown on an external display by enabling the <code><b>am_exte
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/player-path.png)
 
-The path you take and the distance you’ve traveled may be displayed in the automap by enabling the <code><b>am_path</b></code> [CVAR](https://github.com/bradharding/doomretro/wiki/Console-Variables) in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+The path you take and the distance you’ve traveled may be displayed in the automap by pressing the <kbd><b>P</b></kbd> key.
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/automap3.png)
 
