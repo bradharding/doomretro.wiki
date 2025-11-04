@@ -123,6 +123,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
 <a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing many mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
+<code><b>r_extralighting</b></code> | <code><b>0%</b></code> | The extra lighting applied to the current map (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
 <code><b>r_fov</b></code> | <code><b>90</b></code>° | Your field of view (<code><b>45</b></code>° to <code><b>135</b></code>°).
@@ -131,7 +132,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
-<code><b>r_levelbrightness</b></code> | <code><b>0%</b></code> | The additional brightness applied to all of the lighting in the current map (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
@@ -174,7 +174,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>5.8</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>5.8.1</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
