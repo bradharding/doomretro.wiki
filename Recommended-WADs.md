@@ -34,7 +34,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/c.png) | [*Candlemass*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/candlemass)|Obsidian
 &nbsp; | [*Cipher*](https://www.doomworld.com/forum/topic/102961/)|Scotty
 &nbsp; | [*The Cognition Engine*](https://www.doomworld.com/forum/topic/133796/)|Snowy44
-&nbsp; | [*Crimson Horror*](https://www.doomworld.com/forum/topic/155461/)|EduardoAndFriends
+&nbsp; | [*Crimson Horror*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/crimhor)|EduardoAndFriends
 &nbsp; | [*Crossbearer*](https://www.doomworld.com/forum/topic/97114/)|Henry “HAK3180” Korver
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
@@ -102,6 +102,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/n.png) | [*Necromantic Thirst*](https://www.doomworld.com/forum/topic/149103/)|franckFRAG
 &nbsp; | [*Neon Overdrive*](https://www.doomworld.com/forum/topic/152555/)|AshtralFiend
 &nbsp; | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
+&nbsp; | [*Nightmare Of Elm’s Treat*](https://www.doomworld.com/forum/topic/155810/)|Kelvayl
 &nbsp; | [*Nostalgic Entropy: Neo Retro*](https://www.doomworld.com/forum/topic/146762/)|AshtralFiend
 &nbsp; | [*Novis*](https://www.doomworld.com/forum/topic/121689/)|jdagenet
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/o.png) | [*Occult Secrets Of The Third Reich On Mars*](https://www.doomworld.com/forum/topic/112484/)|Big Ol’ Billy and others
