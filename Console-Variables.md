@@ -20,7 +20,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_dynamic</b></code> | <code><b>on</b></code> | Toggles dynamically updating the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) while it is open.
 <code><b>am_external</b></code> | <code><b>off</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
 <code><b>am_fdwallcolor</b></code> | <code><b>64</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height (<code><b>0</b></code> to <code><b>255</b></code>).
-<a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles follow mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[1](#1)</sup>
+<a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles following you in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[1](#1)</sup>
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_gridcolor</b></code> | <code><b>6</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_gridsize</b></code> | <code><b>128×128</b></code> | The size of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><i>width</i><b>×</b><i>height</i></code>).
@@ -34,7 +34,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_playerstatscolor</b></code> | <code><b>4</b></code> | The color of your stats in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_reddoorcolor</b></code> | <code><b>162</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) unlocked with a red keycard or skull key (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_redkeycolor</b></code> | <code><b>112</b></code> | The color of red keycards and skull keys in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
-<code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotate mode in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<code><b>am_rotatemode</b></code> | <code><b>on</b></code>  | Toggles rotating around you in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_teleportercolor</b></code> | <code><b>184</b></code> | The color of teleporter lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_thingcolor</b></code> | <code><b>112</b></code> | The color of things in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>am_tswallcolor</b></code> | <code><b>104</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating no change in height (<code><b>0</b></code> to <code><b>255</b></code>).
