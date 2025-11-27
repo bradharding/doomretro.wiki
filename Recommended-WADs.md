@@ -91,6 +91,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Maskim Xul*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/maskimxul)|Obsidian
 &nbsp; | [*Mayan Reynolds*](https://www.doomworld.com/idgames/levels/doom2/m-o/mynrnlds)|Egg Boy
 &nbsp; | [*Memento Mori II*](https://www.doomworld.com/idgames/themes/mm/mm2)|Denis and Thomas Möller
+&nbsp; | [*Metal Descension*](https://www.doomworld.com/forum/topic/156149/)|Foxo
 &nbsp; | [*Miasma*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/miasma)|Tourniquet
 &nbsp; | [*Monster Hunter Ltd (Part I)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu1)|Didy
 &nbsp; | [*Monster Hunter Ltd (Part II)*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/mohu2)|Didy
