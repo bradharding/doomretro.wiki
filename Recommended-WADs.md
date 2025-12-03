@@ -32,6 +32,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Brigandine*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/brigandine)|Alun “Viggles” Bestor
 &nbsp; | [*The Brotherhood Of Ruin*](https://www.doomworld.com/idgames/levels/doom2/p-r/ruinbros)|Kristian Aro
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/c.png) | [*Candlemass*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/candlemass)|Obsidian
+&nbsp; | [*Chaos Below*](https://www.doomworld.com/forum/topic/156264/)|AshtralFiend
 &nbsp; | [*Cipher*](https://www.doomworld.com/forum/topic/102961/)|Scotty
 &nbsp; | [*The Cognition Engine*](https://www.doomworld.com/forum/topic/133796/)|Snowy44
 &nbsp; | [*Crimson Horror*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/crimhor)|EduardoAndFriends
