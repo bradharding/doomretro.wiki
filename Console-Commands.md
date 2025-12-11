@@ -30,6 +30,7 @@ Here is a list of *DOOM Retro’s* console commands (CCMDs). To use a CCMD, type
 <code><b>noclip</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles no clipping mode.
 <a name="nomonsters"></a><code><b>nomonsters</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles the presence of monsters in maps.<sup>[2](#2)</sup>
 <code><b>notarget</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles monsters not targeting you.
+<code><b>palette</b></code> | Shows all 256 colors in the current palette.
 <code><b>pistolstart</b>&nbsp;[<b>on</b>&#124;<b>off</b>]</code> | Toggles you starting each map with 100% health, no armor, and only your pistol with 50 bullets.<sup>[2](#2)</sup>
 <code><b>play</b>&nbsp;<i>[soundeffect](#sfx)</i>&#124;<i>[music](#music)</i></code> | Plays a <i>[sound effect](#sfx)</i> or <i>[music](#music)</i> lump.
 <code><b>playerstats</b></code> | Shows [stats about you](https://github.com/bradharding/doomretro/wiki/Player-Stats).
