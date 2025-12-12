@@ -1,0 +1,1 @@
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/palette.png)
