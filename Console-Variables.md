@@ -57,7 +57,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>con_timestamps</b></code> | <code><b>on</b></code> | Toggles timestamps in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>con_warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, <code><b>angle</b></code>, <code><b>dot</b></code>, <code><b>bigcross</b></code>, <code><b>circle</b></code>, <code><b>bigcircle</b></code>, <code><b>chevron</b></code>, <code><b>chevrons</b></code> or <code><b>arcs</b></code>).
-<code><b>crosshaircolor</b></code> | <code><b>112</b></code> | The color of your crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
+<code><b>crosshaircolor</b></code> | <code><b>[112](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of your crosshair (<code><b>0</b></code> to <code><b>255</b></code>).
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
