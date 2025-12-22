@@ -65,7 +65,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>fade</b></code> | <code><b>on</b></code> | Toggles a fading effect when transitioning between some screens.
 <code><b>flashkeys</b></code> | <code><b>on</b></code> | Toggles flashing the keycard or skull key that is needed when you try to open a locked door.
 <code><b>freelook</b></code> | <code><b>off</b></code> | Toggles freely looking up and down using the mouse or a controller.
-<a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
+<a name="gametime"></a><code><b>gametime</b></code> | <code><b>00:00.00</b></code> | The amount of time *DOOM Retro* has been running.<sup>[3](#3)</sup>
 <code><b>groupmessages</b></code> | <code><b>on</b></code> | Toggles the grouping of identical player messages.
 <code><b>health</b></code> | <code><b>100%</b></code> | Your health (<code><b>-99%</b></code> to <code><b>200%</b></code>).
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once you die.
@@ -89,7 +89,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>m_novertical</b></code> | <code><b>on</b></code> | Toggles no vertical movement of the mouse.
 <code><b>m_pointer</b></code> | <code><b>on</b></code> | Toggles the mouse pointer in the menu.
 <code><b>m_sensitivity</b></code> | <code><b>16</b></code> | The mouse’s sensitivity (<code><b>0</b></code> to <code><b>128</b></code>).
-<code><b>maptime</b></code> | <code><b>00:00</b></code> | The amount of time you have been in the current map.
+<code><b>maptime</b></code> | <code><b>00:00.00</b></code> | The amount of time you have been in the current map.
 <code><b>melt</b></code> | <code><b>on</b></code> | Toggles a melting effect when transitioning between some screens.
 <code><b>menuhighlight</b></code> | <code><b>on</b></code> | Toggles the highlighting of selected items in the menu.
 <code><b>menushadow</b></code> | <code><b>on</b></code> | Toggles items in the menu casting a shadow.
