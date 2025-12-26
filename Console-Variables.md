@@ -100,7 +100,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>obituaries</b></code> | <code><b>on</b></code>  | Toggles displaying obituaries when you or monsters are killed.
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“”</b></code> | Your name.
-<code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when in widescreen.
+<code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when widescreen.
 <code><b>r_althudfont</b></code> | <code><b>on</b></code> | Toggles displaying messages in an alternate font when the alternate HUD is displayed.
 <code><b>r_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing when the graphic detail is low.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
@@ -130,8 +130,8 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_gamma</b></code> | <code><b>0.90</b></code> | The screen’s gamma correction level (<code><b>off</b></code>, or <code><b>0.50</b></code> to <code><b>2.0</b></code>).
 <code><b>r_graduallighting</b></code> | <code><b>on</b></code> | Toggles gradual lighting under doors and crushing sectors.
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
-<code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when in widescreen.
-<code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when in widescreen.
+<code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when widescreen.
+<code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when widescreen.
 <code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
@@ -175,7 +175,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
 <code><b>version</b></code> | <code><b>5.8.2</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
-<code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when in widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
+<code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
 <code><b>vid_brightness</b></code> | <code><b>0%</b></code> | The screen’s brightness (<code><b>-100%</b></code> to <code><b>100%</b></code>).
@@ -185,7 +185,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_fullscreen</b></code> | <code><b>on</b></code> | Toggles between fullscreen and a window.
 <code><b>vid_green</b></code> | <code><b>0%</b></code> | The intensity of green on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_motionblur</b></code> | <code><b>0%</b></code> | The amount of motion blur when you turn quickly (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not in widescreen.
+<code><b>vid_pillarboxes</b></code> | <code><b>off</b></code> | Toggles using the pillarboxes either side of the screen for certain effects when not widescreen.
 <code><b>vid_red</b></code> | <code><b>0%</b></code> | The intensity of red on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_saturation</b></code> | <code><b>0%</b></code> | The saturation of the colors on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_scaleapi</b></code> | <code><b>“direct3d”</b></code> | The API used to scale every frame (<code><b>“direct3d”</b></code>, <code><b>“opengl”</b></code> or <code><b>“software”</b></code>).
