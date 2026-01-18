@@ -5,8 +5,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/1.png) | [*The 10×10 Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/0-9/10x10)|lunchlunch
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/a.png) | [*Abandon*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/abandon)|Benjogami
 &nbsp; | [*Access Tunnels*](https://www.doomworld.com/forum/topic/150656/)|watto3699
-&nbsp; | [*Alien Bastards!*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dbp13)|Various
-&nbsp; | [*Amalgoom*](https://www.doomworld.com/forum/topic/152974/)|Various
+&nbsp; | [*Amalgoom*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/amalgoom)|Various
 &nbsp; | [*Ancient Aliens*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/aaliens)|Paul “skillsaw” DeBruyne
 &nbsp; | [*Arceon*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/arceon)|DMPhobos
 &nbsp; | [*Arrival*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/arrival)|Pavera
@@ -39,7 +38,6 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Crossbearer*](https://www.doomworld.com/forum/topic/97114/)|Henry “HAK3180” Korver
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
-&nbsp; | [*Cyb’s Freaky Colonoscopy*](https://www.doomworld.com/forum/topic/109554/)|Big Ol’ Billy
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Deep Breath*](https://www.doomworld.com/forum/topic/136065/)|EduardoAndFriends
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468/)|universal-quantifier
@@ -102,10 +100,10 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Mutabor*](https://www.doomworld.com/idgames/levels/doom2/m-o/mutabor)|Tourniquet
 &nbsp; | [*Mutiny*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/mutiny)|40oz and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/n.png) | [*Necromantic Thirst*](https://www.doomworld.com/forum/topic/149103/)|franckFRAG
-&nbsp; | [*Neon Overdrive*](https://www.doomworld.com/forum/topic/152555/)|AshtralFiend
+&nbsp; | [*Neon Overdrive*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/neonover)|AshtralFiend
 &nbsp; | [*Nex Credo*](https://www.doomworld.com/idgames/levels/doom2/m-o/nexcredo)|Jay X Townsend
-&nbsp; | [*Nightmare Of Elm’s Treat*](https://www.doomworld.com/forum/topic/155810/)|Kelvayl
-&nbsp; | [*Nostalgic Entropy: Neo Retro*](https://www.doomworld.com/forum/topic/146762/)|AshtralFiend
+&nbsp; | [*Nightmare Of Elm’s Treat*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/dznmoest)|Kelvayl
+&nbsp; | [*Nostalgic Entropy: Neo Retro*](https://www.doomworld.com/idgames/levels/doom2/Ports/m-o/ne2)|AshtralFiend
 &nbsp; | [*Novis*](https://www.doomworld.com/forum/topic/121689/)|jdagenet
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/o.png) | [*Occult Secrets Of The Third Reich On Mars*](https://www.doomworld.com/forum/topic/112484/)|Big Ol’ Billy and others
 &nbsp; | [*One Humanity*](https://romero.com/shop/p/onehumanity)|John Romero
