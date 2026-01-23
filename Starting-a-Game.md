@@ -21,7 +21,7 @@ The most convenient way to start a game in *DOOM Retro* is to simply double-clic
 <code><b>PLUTONIA.WAD</b></code>          |*Final DOOM: The Plutonia Experiment*
 <code><b>TNT.WAD</b></code>               |*Final DOOM: TNT – Evilution*
 
-*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — created by talented members of the *DOOM* community over the past 30 years or so. <a name="shareware"></a>Every PWAD needs a specific IWAD in order to work.<sup>[2](#2)</sup> To open a PWAD, click on it, then <kbd><b>CTRL</b></kbd>-click on the IWAD from the list above that it was designed for. With both files selected, click the “Open” button.
+*DOOM Retro* also supports the countless number of third-party WADs — called PWADs (or “Patch WADs”) — created by talented members of the *DOOM* community over the past 32 years or so. <a name="shareware"></a>Every PWAD needs a specific IWAD in order to work.<sup>[2](#2)</sup> To open a PWAD, click on it, then <kbd><b>CTRL</b></kbd>-click on the IWAD from the list above that it was designed for. With both files selected, click the “Open” button.
 
 If a PWAD is selected on its own, *DOOM Retro* will try to automatically open the IWAD it requires if both WADs are in the same folder, or if *DOOM Retro* has previously been shown where the IWAD is.
 
