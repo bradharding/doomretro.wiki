@@ -41,7 +41,7 @@ Here’s a list of the default keyboard controls:
 <kbd><b>6</b></kbd> | Equip your <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
 <kbd><b>7</b></kbd> | Equip your BFG-9000.<sup>[3](#3)</sup>
 <kbd><b>&uarr;</b></kbd>&nbsp;or&nbsp;<kbd><b>W</b></kbd> | Move forward.
-<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Move backward.
+<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Move back.
 <kbd><b>&larr;</b></kbd> | Turn to your left.
 <kbd><b>&rarr;</b></kbd> | Turn to your right.
 <kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Run.
