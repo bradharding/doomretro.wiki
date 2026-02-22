@@ -14,42 +14,42 @@ Here’s a list of the default keyboard controls:
 
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/control.png) | ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/action.png)
 :--- | :---
-<kbd><b>ESC</b></kbd> | Opens the menu.
-<kbd><b>TAB</b></kbd> | Opens the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
-<kbd><b>~</b></kbd> | Opens the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
-<kbd><b>F1</b></kbd> | Opens the help screen.
-<kbd><b>F2</b></kbd> | Opens the <code><b>Save Game</b></code> menu.
-<kbd><b>F3</b></kbd> | Opens the <code><b>Load Game</b></code> menu.
-<kbd><b>F4</b></kbd> | Opens the <code><b>Sound Volume</b></code> menu.
-<kbd><b>F5</b></kbd> | Toggles low/high graphic detail.
-<kbd><b>F6</b></kbd> | Quicksaves the game.
-<kbd><b>F7</b></kbd> | Ends the game.
-<kbd><b>F8</b></kbd> | Toggles player messages.
-<kbd><b>F9</b></kbd> | Quickloads a game.
-<kbd><b>F10</b></kbd>&nbsp;or&nbsp;<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>F4</b></kbd> | Quits *DOOM Retro*.
-<kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Increases/decreases the gamma correction level.
-<kbd><b>PAUSE</b></kbd> | Pauses the game.
-<kbd><b>PRINTSCREEN</b></kbd> | Takes a screenshot.
-<kbd><b>ENTER</b></kbd> | Shows the previous player message.<br>Hides the current player message.
-<kbd><b>ALT</kbd> + <kbd><b>ENTER</b></kbd> | Toggles between fullscreen and a window.
-<kbd><b>&ndash;</b></kbd>&nbsp;/&nbsp;<kbd><b>+</b></kbd> | Decreases/increases the screen size.<br>Toggles widescreen mode with/without a status bar/heads up display.
-<kbd><b>1</b></kbd> | Equips your <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
-<kbd><b>2</b></kbd> | Equips your pistol.
-<kbd><b>3</b></kbd> | Equips your <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
-<kbd><b>4</b></kbd> | Equips your chaingun.
-<kbd><b>5</b></kbd> | Equips your rocket launcher.
-<kbd><b>6</b></kbd> | Equips your <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
-<kbd><b>7</b></kbd> | Equips your BFG-9000.<sup>[3](#3)</sup>
-<kbd><b>&uarr;</b></kbd>&nbsp;or&nbsp;<kbd><b>W</b></kbd> | Moves you forward.
-<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Moves you backward.
-<kbd><b>&larr;</b></kbd> | Turns you to your left.
-<kbd><b>&rarr;</b></kbd> | Turns you to your right.
-<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Makes you run instead of walk.
-<kbd><b>CAPSLOCK</b></kbd> | Toggles you to always run instead of walk.
-<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Makes you strafe to your left.
-<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Makes you strafe to your right.
-<kbd><b>CTRL</b></kbd> | Fires your currently equipped weapon.
-<kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Makes you use a switch or door.
+<kbd><b>ESC</b></kbd> | Open the menu.
+<kbd><b>TAB</b></kbd> | Open the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
+<kbd><b>~</b></kbd> | Open the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
+<kbd><b>F1</b></kbd> | Open the help screen.
+<kbd><b>F2</b></kbd> | Open the <code><b>Save Game</b></code> menu.
+<kbd><b>F3</b></kbd> | Open the <code><b>Load Game</b></code> menu.
+<kbd><b>F4</b></kbd> | Open the <code><b>Sound Volume</b></code> menu.
+<kbd><b>F5</b></kbd> | Toggle low/high graphic detail.
+<kbd><b>F6</b></kbd> | Quicksave the game.
+<kbd><b>F7</b></kbd> | End the game.
+<kbd><b>F8</b></kbd> | Toggle player messages.
+<kbd><b>F9</b></kbd> | Quickload a game.
+<kbd><b>F10</b></kbd>&nbsp;or&nbsp;<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>F4</b></kbd> | Quit *DOOM Retro*.
+<kbd><b>F11</b></kbd>&nbsp;or&nbsp;<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>F11</b></kbd> | Increase/decrease the gamma correction level.
+<kbd><b>PAUSE</b></kbd> | Pause the game.
+<kbd><b>PRINTSCREEN</b></kbd> | Take a screenshot.
+<kbd><b>ENTER</b></kbd> | Show the previous player message.<br>Hide the current player message.
+<kbd><b>ALT</kbd> + <kbd><b>ENTER</b></kbd> | Toggle between fullscreen and a window.
+<kbd><b>&ndash;</b></kbd>&nbsp;/&nbsp;<kbd><b>+</b></kbd> | Decrease/increase the screen size.<br>Toggle widescreen mode with/without a status bar/heads up display.
+<kbd><b>1</b></kbd> | Equip your <a name="fists"></a>fists/chainsaw.<sup>[1](#1)</sup>
+<kbd><b>2</b></kbd> | Equip your pistol.
+<kbd><b>3</b></kbd> | Equip your <a name="shotgun"></a>shotgun/super shotgun.<sup>[2](#2)</sup>
+<kbd><b>4</b></kbd> | Equip your chaingun.
+<kbd><b>5</b></kbd> | Equip your rocket launcher.
+<kbd><b>6</b></kbd> | Equip your <a name="plasmarifle"></a>plasma rifle.<sup>[3](#3)</sup>
+<kbd><b>7</b></kbd> | Equip your BFG-9000.<sup>[3](#3)</sup>
+<kbd><b>&uarr;</b></kbd>&nbsp;or&nbsp;<kbd><b>W</b></kbd> | Move forward.
+<kbd><b>&darr;</b></kbd>&nbsp;or&nbsp;<kbd><b>D</b></kbd> | Move backward.
+<kbd><b>&larr;</b></kbd> | Turn to your left.
+<kbd><b>&rarr;</b></kbd> | Turn to your right.
+<kbd><b>SHIFT</b></kbd>&nbsp;+&nbsp;<kbd><b>&uarr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&darr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&larr;</b></kbd>&nbsp;/&nbsp;<kbd><b>&rarr;</b></kbd> | Run.
+<kbd><b>CAPSLOCK</b></kbd> | Toggle always run.
+<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&larr;</b></kbd>,&nbsp;<kbd><b>A</b></kbd>&nbsp;or&nbsp;<kbd><b>,</b></kbd> | Strafe to your left.
+<kbd><b>ALT</b></kbd>&nbsp;+&nbsp;<kbd><b>&rarr;</b></kbd>,&nbsp;<kbd><b>D</b></kbd>&nbsp;or&nbsp;<kbd><b>.</b></kbd> | Strafe to your right.
+<kbd><b>CTRL</b></kbd> | Fire your currently equipped weapon.
+<kbd><b>SPACE</b></kbd> or <kbd><b>E</b></kbd> | Use a switch or door.
 
 <br>
 <br>
