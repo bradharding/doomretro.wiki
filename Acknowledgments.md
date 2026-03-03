@@ -53,6 +53,8 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 [*miniz*](https://github.com/richgel999/miniz) by Rich Geldreich.
 
+[*NanoBSP*](https://doomwiki.org/wiki/NanoBSP) by Andrew Apted.
+
 <br>
 <br>
 <br>
