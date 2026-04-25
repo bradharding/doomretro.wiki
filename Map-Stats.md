@@ -25,14 +25,14 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Decorations</b></code> | <code><i>decorations</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Barrels</b></code> | <code><i>barrels</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Voodoo dolls</b></code>] | [<code><i>voodoodolls</i></code>] |
-| <code><b>Lines</b></code> | <code><i>lines</i></code> |
+| <code><b>Linedefs</b></code> | <code><i>lines</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Special</b></code> | <code><i>special</i></code> |
 | <code><b>Sides</b></code> | <code><i>sides</i></code> |
 | <code><b>Vertices</b></code> | <code><i>vertices</i></code> |
-| <code><b>Segments</b></code> | <code><i>segments</i></code> |
+| <code><b>Segs</b></code> | <code><i>segments</i></code> |
 | <code><b>Subsectors</b></code> | <code><i>subsectors</i></code> |
 | <code><b>Nodes</b></code> | <code><i>nodes</i></code> |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>Vanilla</b></code>, <code><b><i>DeeP</i></b></code> or <code><b><i>ZDoom</i> extended</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code><br>&nbsp; | <code><b>Vanilla</b></code>, <code><b>DeepBSP</b></code>, <code><b>XNOD</b></code>, <code><b>XGLN</b></code>, <code><b>XGL2</b></code>, <code><b>XGL3</b></code>,<br><code><b>ZNOD</b></code>, <code><b>ZGLN</b></code>, <code><b>ZGL2</b></code>, <code><b>ZGL3</b></code> or <code><b>NanoBSP</b></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Compressed</b></code>] | [<code><b>Yes</b></code> or <code><b>No</b></code>] |
 | <code><b>Sectors</b></code> | <code><i>sectors</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Inside/outside</b></code> | <code><i>inside</i><b>%/</b><i>outside</i><b>%</b></code> |
