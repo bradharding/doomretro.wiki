@@ -47,6 +47,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>armor</b></code> | <code><b>0%</b></code> | Your armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | Your armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as you fire your weapon while using mouselook.
+<code><b>autofire</b></code> | <code><b>off</b></code> | Toggles automatically firing your currently equipped weapon if there is a monster in front of you.
 <a name="autoload"><code><b>autoload</b></code> | <code><b>on</b></code> | Toggles automatically loading the last savegame when you die.<sup>[2](#2)</sup>
 <code><b>autosave</b></code> | <code><b>on</b></code> | Toggles automatically saving the game at the start of each map.
 <code><b>autoswitch</b></code> | <code><b>on</b></code> | Toggles automatically switching your weapon when picking up a new one or better ammo.
@@ -71,6 +72,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>infighting</b></code> | <code><b>on</b></code> | Toggles infighting amongst monsters once you die.
 <code><b>infiniteheight</b></code> | <code><b>off</b></code> | Toggles giving you and everything else in the current map infinite height.
 <code><b>joy_analog</b></code> | <code><b>on</b></code> | Toggles whether movement using a controller’s thumbsticks is analog or digital.
+<code><b>joy_autoaim_horizontal</b></code> | <code><b>on</b></code> | Toggles horizontal autoaiming as you fire your weapon using a controller.
 <code><b>joy_deadzone_left</b></code> | <code><b>15%</b></code> | The dead zone of a controller’s left thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
 <code><b>joy_deadzone_right</b></code> | <code><b>15%</b></code> | The dead zone of a controller’s right thumbstick (<code><b>0%</b></code> to <code><b>30%</b></code>).
 <code><b>joy_invertyaxis</b></code> | <code><b>off</b></code> | Toggles inverting the vertical axis of a controller’s right thumbstick when you look up or down.
