@@ -13,6 +13,7 @@ While the console is open, there are a few controls that have special functions:
 <kbd><b>CTRL</b></kbd> + <kbd><b>C</b></kbd> | Copies the text selected in the input to the clipboard.
 <kbd><b>CTRL</b></kbd> + <kbd><b>V</b></kbd> | Pastes the text from the clipboard into the input.
 <kbd><b>CTRL</b></kbd> + <kbd><b>X</b></kbd> | Cuts the text selected in the input to the clipboard.
+<kbd><b>CTRL</b></kbd> + <kbd><b>Y</b></kbd> | Redoes the last change made to the input.
 <kbd><b>CTRL</b></kbd> + <kbd><b>Z</b></kbd> | Undoes the last change made to the input.
 <kbd><b>PGUP</b></kbd> / <kbd><b>PGDN</b></kbd> | Scrolls the text in the console up or down.
 <kbd><b>HOME</b></kbd> | Moves the caret to the start of the input, or scrolls to the top of the console.
