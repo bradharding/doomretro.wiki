@@ -62,7 +62,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>crosshaircolor</b></code> | <code><b>[112](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of your crosshair (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
-<code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> or <code><b>2</b></code>).
+<code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> to <code><b>3</b></code>).
 <code><b>facebackcolor</b></code> | <code><b>[5](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of your face’s background in the status bar (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>flashkeys</b></code> | <code><b>on</b></code> | Toggles flashing the keycard or skull key that is needed when you try to open a locked door.
 <code><b>freelook</b></code> | <code><b>off</b></code> | Toggles freely looking up and down using the mouse or a controller.
