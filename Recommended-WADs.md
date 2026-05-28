@@ -60,6 +60,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Estranged*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/estrangd)|Foodles
 &nbsp; | [*Eviternity*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/eviternity)|Dragonfly and others
 &nbsp; | [*Eviternity II*](https://eviternity.dfdoom.com/)|Dragonfly and others
+&nbsp; | [*Eye Juice*](https://www.doomworld.com/forum/topic/158606/)|Carton_kobra
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/f.png) | [*Fallen Leaves*](https://www.doomworld.com/idgames/levels/doom2/Ports/d-f/fallenleaves)|Brian “Bri” Irving
 &nbsp; | [*Finely Crafted Fetish Film*](https://www.doomworld.com/forum/topic/104608/)|Zachary “Ribbiks” Stephens
 &nbsp; | [*For Whom The Bell Tolls*](https://www.doomworld.com/idgames/levels/doom2/Ports/a-c/belltoll)|Didy
