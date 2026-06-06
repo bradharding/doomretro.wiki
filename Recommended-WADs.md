@@ -38,7 +38,8 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Crossbearer*](https://www.doomworld.com/forum/topic/97114/)|Henry “HAK3180” Korver
 &nbsp; | [*Crucified Dreams*](https://www.doomworld.com/idgames/levels/doom2/deathmatch/Ports/megawads/crudream)|Various
 &nbsp; | [*The Cursed Hangar*](https://www.doomworld.com/idgames/levels/doom/Ports/g-i/hangar)|Jonathan Dowland
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/d.png) | [*The Dead Simple QoL Pack*](https://www.doomworld.com/forum/topic/158734/)|invictus812
+&nbsp; | [*Deathless*](https://www.doomworld.com/idgames/levels/doom/Ports/megawads/deathless)|James Paddock
 &nbsp; | [*Deep Breath*](https://www.doomworld.com/forum/topic/136065/)|EduardoAndFriends
 &nbsp; | [*Devil’s Grip*](https://www.doomworld.com/forum/topic/112468/)|universal-quantifier
 &nbsp; | [*Dimension Of The Boomed*](https://www.doomworld.com/forum/topic/92574/)|Urthar
