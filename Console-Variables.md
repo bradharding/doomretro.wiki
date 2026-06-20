@@ -204,7 +204,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>vid_windowpos</b></code> | <code><b>centered</b></code> | The position of the window on the desktop (<code><b>centered</b></code> or <code><b>(</b><i>x</i><b>,</b><i>y</i><b>)</b></code>). 
 <code><b>vid_windowsize</b></code> | <code><b>854×480</b></code> | The size of the window on the desktop (<code><i>width</i><b>×</b><i>height</i></code>).
 <code><b>wad</b></code> | <code><b>“”</b></code> | The last WAD to be opened by the WAD launcher.<sup>[3](#3)</sup>
-<code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder the currently loaded WAD is in.
+<code><b>wadfolder</b></code> | <code><b>“C:&#92;”</b></code> | The folder of the currently loaded WAD(s).
 <code><b>weapon</b></code> | <code><b>pistol</b></code> | Your currently equipped weapon (<code><b>fists</b></code>, <code><b>chainsaw</b></code>, <code><b>pistol</b></code>, <code><b>shotgun</b></code>, [<code><b>supershotgun</b></code>], <code><b>chaingun</b></code>, <code><b>rocketlauncher</b></code>, [<code><b>plasmarifle</b></code>] or [<code><b>BFG9000</b></code>]).
 <code><b>weaponbob</b></code> | <code><b>75%</b></code> | The amount your weapon bobs up and down as you move (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>weaponbounce</b></code> | <code><b>on</b></code> | Toggles the bounce of your weapon when you land after a fall.
