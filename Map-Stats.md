@@ -46,6 +46,7 @@ Comprehensive stats about the current map may be displayed by entering the <code
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Title</b></code>] | [<code><i>title</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Artist</b></code>] | [<code><i>artist</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code><b>Format</b></code> | <code><b>MUS</b></code>, <code><b>MIDI</b></code>, <code><b>MP3</b></code>, <code><b>Ogg Vorbis</b></code>, <code><b>WAV</b></code>, <code><b>FLAC</b></code>, <code><b>MOD</b></code> or <code><b>Opus</b></code> |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Length</b></code>] | [<code><i>hours</i><b>:</b></code>]<code><i>minutes</i><b>:</b><i>seconds</i></code> |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>PWAD</b></code>] | [<code><i>filename</i><b>.wad</b></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>Release date</b></code>] | [<code><i>month day</i><b>,</b> <i>year</i></code>] |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<code><b>MD5</b></code>] | [<code><i>md5</i></code>] |
