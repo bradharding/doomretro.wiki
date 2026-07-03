@@ -137,6 +137,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_homindicator</b></code> | <code><b>off</b></code> | Toggles a flashing “Hall Of Mirrors” indicator.
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when widescreen.
+<code><b>r_invulnerabilityeffect</b></code> | <code><b>invertedgrayscale</b></code> | The effect when you have an invulnerability power-up (<code><b>invertedgrayscale</b></code> or <code><b>grayscale</b></code>).
 <code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
@@ -170,18 +171,20 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>s_musicvolume</b></code> | <code><b>100%</b></code> | The volume level of music (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_randommusic</b></code> | <code><b>off</b></code> | Toggles randomizing the music for each map.
 <code><b>s_randompitch</b></code> | <code><b>off</b></code> | Toggles randomizing the pitch of sound effects made by monsters.
+<code><b>s_remix</b></code> | <code><b>on</b></code> | Andrew Hulshult’s <i>IDKFA</i> soundtrack from extras.wad (if available).
 <code><b>s_sfxvolume</b></code> | <code><b>100%</b></code> | The volume level of sound effects (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>s_stereo</b></code> | <code><b>on</b></code> | Toggles playing sound effects in mono or stereo.
 <code><b>savegame</b></code> | <code><b>1</b></code> | The currently selected savegame in the menu (<code><b>1</b></code> to <code><b>8</b></code>).
 <code><b>secretmessages</b></code> | <code><b>on</b></code> | Toggles displaying a message when you find a secret.
 <code><b>skilllevel</b></code> | <code><b>3</b></code> | The currently selected skill level in the menu (<code><b>1</b></code> to <code><b>5</b></code>).
 <code><b>smoothtransitions</b></code> | <code><b>on</b></code> | Toggles the effects when transitioning between some screens.
+<code><b>snapcrosshair</b></code> | <code><b>off</b></code> | Toggles snapping the crosshair to your current target.
 <code><b>stillbob</b></code> | <code><b>0%</b></code> | The amount your view and weapon bob up and down when you stand still (<code><b>0%</b></code> to <code><b>100%</b></code>).
 <code><b>sucktime</b></code> | <code><b>1</b></code> | The amount of time you must complete a map before you “SUCK” (<code><b>off</b></code>, or <code><b>1</b></code> to <code><b>24</b></code> hours).
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>6.1.1</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>6.2</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
