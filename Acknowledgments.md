@@ -47,7 +47,7 @@ Whether it be by providing code, reporting a bug or suggesting a feature, my sin
 
 [*SDL_mixer*](https://github.com/libsdl-org/SDL_mixer) by Sam Lantinga, Stephane Peter and Ryan Gordon.
 
-[*cJSON*](https://github.com/DaveGamble/cJSON) by Dave Gamble.
+[*yyjson*](https://github.com/ibireme/yyjson) by Yaoyuan Guo.
 
 [*miniz*](https://github.com/richgel999/miniz) by Rich Geldreich.
 
