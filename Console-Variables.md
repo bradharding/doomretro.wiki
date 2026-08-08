@@ -21,6 +21,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_external</b></code> | <code><b>off</b></code> | Toggles showing the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) on an external display.
 <code><b>am_fdwallcolor</b></code> | <code><b>[64](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of lines in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) indicating a change in a floor’s height (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <a name="am_followmode"></a><code><b>am_followmode</b></code> | <code><b>on</b></code> | Toggles following you in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).<sup>[1](#1)</sup>
+<code><b>am_forcepalette</b></code> | <code><b>off</b></code> | Toggles forcing the colors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) to use DOOM’s default palette.
 <code><b>am_grid</b></code> | <code><b>off</b></code> | Toggles the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap).
 <code><b>am_gridcolor</b></code> | <code><b>[6](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>am_gridsize</b></code> | <code><b>128×128</b></code> | The size of the grid in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) (<code><i>width</i><b>×</b><i>height</i></code>).
@@ -54,12 +55,14 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>autotilt</b></code> | <code><b>off</b></code> | Toggles automatically tilting your view while going up or down a flight of stairs.
 <code><b>autouse</b></code> | <code><b>off</b></code> | Toggles automatically using doors and switches in front of you.
 <code><b>centerweapon</b></code> | <code><b>on</b></code> | Toggles centering your weapon when fired.
+<code><b>cleanscreenshots</b></code> | <code><b>off</b></code> | Toggles hiding everything overlaying the screen when taking screenshots.
 <code><b>con_edgecolor</b></code> | <code><b>auto</b></code> | The color of the [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) bottom edge (<code><b>auto</b></code>, or <code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>con_timestampformat</b></code> | <code><b>standard</b></code> | The format of the timestamps in the [console](https://github.com/bradharding/doomretro/wiki/The-Console) (<code><b>standard</b></code> or <code><b>military</b></code>).
 <code><b>con_timestamps</b></code> | <code><b>on</b></code> | Toggles timestamps in the [console](https://github.com/bradharding/doomretro/wiki/The-Console).
 <code><b>con_warninglevel</b></code> | <code><b>1</b></code> | The [console’s](https://github.com/bradharding/doomretro/wiki/The-Console) warning level (<code><b>0</b></code>, <code><b>1</b></code> or <code><b>2</b></code>).
 <code><b>crosshair</b></code> | <code><b>none</b></code>  | Toggles your crosshair (<code><b>none</b></code>, <code><b>cross</b></code>, <code><b>angle</b></code>, <code><b>dot</b></code>, <code><b>bigcross</b></code>, <code><b>circle</b></code>, <code><b>bigcircle</b></code>, <code><b>chevron</b></code>, <code><b>chevrons</b></code> or <code><b>arcs</b></code>).
 <code><b>crosshaircolor</b></code> | <code><b>[112](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of your crosshair (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
+<code><b>discordpresence</b></code> | <code><b>on</b></code> | Toggles *Discord Rich Presence* support.
 <code><b>english</b></code> | <code><b>american</b></code> | Toggles the use of American or British English (<code><b>american</b></code> or <code><b>british</b></code>).
 <code><b>episode</b></code> | <code><b>1</b></code> | The currently selected *DOOM* episode in the menu (<code><b>1</b></code> to <code><b>6</b></code>).
 <code><b>expansion</b></code> | <code><b>1</b></code> | The currently selected *DOOM II* expansion in the menu (<code><b>1</b></code> to <code><b>3</b></code>).
@@ -128,6 +131,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
 <code><b>r_extralighting</b></code> | <code><b>0%</b></code> | The extra lighting applied to the current map (<code><b>0%</b></code> to <code><b>100%</b></code>).
+<code><b>r_fakecontrast</b></code> | <code><b>smooth</b></code> | The fake contrast applied to walls (<code><b>none</b></code>, code><b>smooth</b></code> or <code><b>vanilla</b></code>).
 <a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing many mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
@@ -138,7 +142,6 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_hud</b></code> | <code><b>off</b></code> | Toggles a heads-up display when widescreen.
 <code><b>r_hud_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of the heads-up display when widescreen.
 <code><b>r_invulnerabilityeffect</b></code> | <code><b>invertedgrayscale</b></code> | The effect when you have an invulnerability power-up (<code><b>invertedgrayscale</b></code> or <code><b>grayscale</b></code>).
-<code><b>r_linearskies</b></code> | <code><b>off</b></code> | Toggles horizontally linear skies.
 <code><b>r_liquid_bob</b></code> | <code><b>on</b></code> | Toggles the bobbing of liquid sectors.
 <code><b>r_liquid_bobsprites</b></code> | <code><b>on</b></code> | Toggles the bobbing of sprites in liquid sectors.
 <code><b>r_liquid_clipsprites</b></code> | <code><b>on</b></code> | Toggles clipping the bottom of sprites in liquid sectors.
@@ -151,6 +154,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_pickupeffect</b></code> | <code><b>on</b></code> | Toggles the gold effect when you pick something up.
 <code><b>r_playerweapon</b></code> | <code><b>on</b></code> | Toggles showing your weapon.
 <code><b>r_playerweapon_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency effect when firing your weapon.
+<code><b>r_radiallighting</b></code> | <code><b>on</b></code> | Toggles radial diminished lighting around you.
 <code><b>r_radsuiteffect</b></code> | <code><b>on</b></code> | Toggles the green effect while you wear a radiation shielding suit power-up.
 <code><b>r_randomstartframes</b></code> | <code><b>on</b></code> | Toggles randomizing the start frames of certain sprites.
 <code><b>r_rockettrails</b></code> | <code><b>on</b></code> | Toggles the trail of smoke behind rockets fired by you and cyberdemons.
@@ -161,6 +165,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_shake_barrels</b></code> | <code><b>on</b></code> | Toggles shaking your view when you are near an exploding barrel.
 <code><b>r_shake_berserk</b></code> | <code><b>on</b></code> | Toggles shaking your view when you have a berserk power-up and punch something.
 <code><b>r_shake_damage</b></code> | <code><b>on</b></code> | Toggles shaking the screen when you take damage.
+<code><b>r_skyprojection</b></code> | <code><b>cylindrical</b></code> | The type of sky projection (<code><b>vanilla</b></code>, <code><b>linear</b></code> or <code><b>cylindrical</b></code>).
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
@@ -184,7 +189,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>tossdrop</b></code> | <code><b>on</b></code> | Toggles tossing items dropped by monsters when they die.
 <code><b>turbo</b></code> | <code><b>100%</b></code> | The speed you move (<code><b>10%</b></code> to <code><b>400%</b></code>).
 <code><b>units</b></code> | <code><b>imperial</b></code> | The units used by certain stats (<code><b>imperial</b></code> or <code><b>metric</b></code>).
-<code><b>version</b></code> | <code><b>6.2</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
+<code><b>version</b></code> | <code><b>6.3</b></code> | *DOOM Retro’s* version.<sup>[3](#3)</sup>
 <code><b>vid_aspectratio</b></code> | <code><b>auto</b></code> | The aspect ratio of the display when widescreen (<code><b>16:9</b></code>, <code><b>16:10</b></code>, <code><b>21:9</b></code>, <code><b>32:9</b></code> or <code><b>auto</b></code>).
 <code><b>vid_blue</b></code> | <code><b>0%</b></code> | The intensity of blue on the screen (<code><b>-100%</b></code> to <code><b>100%</b></code>).
 <code><b>vid_borderlesswindow</b></code> | <code><b>on</b></code> | Toggles using a borderless window when fullscreen.
