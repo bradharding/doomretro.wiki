@@ -48,6 +48,7 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*DOOM 2 The Way id Did*](https://www.doomworld.com/idgames/levels/doom2/megawads/d2twid)|Various
 &nbsp; | [*DOOM 4 VANILLA*](https://www.doomworld.com/forum/topic/108725/)|Noiser and others
 &nbsp; | [*DOOM 64 For DOOM II: Respawned!*](https://www.doomworld.com/idgames/levels/doom2/megawads/d64d2)|Various
+&nbsp; | [*The DOOM Brutalist Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/dbcp)|Fai1025 and others
 &nbsp; | [*DOOM Zero*](https://www.doomworld.com/forum/topic/109216/)|Christopher Golden
 &nbsp; | [*Doomguy Gets A Puppy*](https://www.doomworld.com/idgames/levels/doom2/Ports/p-r/puppy)|Big Ol’ Billy
 &nbsp; | [*Double Impact*](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/dbimpact)|RottKing and Ralphis
