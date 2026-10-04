@@ -44,7 +44,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>am_yellowdoorcolor</b></code> | <code><b>[162](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of doors in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) unlocked with a yellow keycard or skull key (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>am_yellowkeycolor</b></code> | <code><b>[112](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> | The color of yellow keycards and skull keys in the [automap](https://github.com/bradharding/doomretro/wiki/The-Automap) when you cheat (<code><b>[0](https://github.com/bradharding/doomretro/wiki/Palette)</b></code> to <code><b>[255](https://github.com/bradharding/doomretro/wiki/Palette)</b></code>).
 <code><b>ammo</b></code> | <code><b>50</b></code> | The amount of ammo you have for your currently equipped weapon.
-<code><b>animatedstats</b></code> | <code><b>on</b></code> | Toggles animating your health, armor and ammo in the status bar and widescreen HUD when they change.
+<code><b>animatedstats</b></code> | <code><b>on</b></code> | Toggles animating your health, armor and ammo in the status bar and widescreen heads-up display when they change.
 <code><b>armor</b></code> | <code><b>0%</b></code> | Your armor (<code><b>0%</b></code> to <code><b>200%</b></code>).
 <code><b>armortype</b></code> | <code><b>none</b></code> | Your armor type (<code><b>none</b></code>, <code><b>green</b></code> or <code><b>blue</b></code>).
 <code><b>autoaim</b></code> | <code><b>on</b></code> | Toggles vertical autoaiming as you fire your weapon while using mouselook.
@@ -108,7 +108,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>playergender</b></code> | <code><b>male</b></code> | Your gender (<code><b>male</b></code>, <code><b>female</b></code> or <code><b>other</b></code>).
 <code><b>playername</b></code> | <code><b>“”</b></code> | Your name.
 <code><b>r_althud</b></code> | <code><b>off</b></code> | Toggles an alternate heads-up display when widescreen.
-<code><b>r_althudfont</b></code> | <code><b>on</b></code> | Toggles displaying messages in an alternate font when the alternate HUD is displayed.
+<code><b>r_althudfont</b></code> | <code><b>on</b></code> | Toggles displaying messages in an alternate font when the alternate heads-up display is displayed.
 <code><b>r_antialiasing</b></code> | <code><b>off</b></code> | Toggles anti-aliasing when the graphic detail is low.
 <code><b>r_berserkeffect</b></code> | <code><b>3</b></code> | The intensity of the red effect when you have a berserk power-up and your fists equipped (<code><b>0</b></code> to <code><b>8</b></code>).
 <code><b>r_blood</b></code> | <code><b>nofuzz</b></code> | The colors of the blood spilled by you and monsters (<code><b>all</b></code>, <code><b>none</b></code>, <code><b>red</b></code>, <code><b>green</b></code> or <code><b>nofuzz</b></code>).
