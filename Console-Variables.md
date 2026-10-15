@@ -131,7 +131,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_diskicon</b></code> | <code><b>off</b></code> | Toggles showing a disk icon when loading and saving.
 <code><b>r_ditheredlighting</b></code> | <code><b>on</b></code> | Toggles dithered lighting cast on all textures and sprites.
 <code><b>r_extralighting</b></code> | <code><b>0%</b></code> | The extra lighting applied to the current map (<code><b>0%</b></code> to <code><b>100%</b></code>).
-<code><b>r_fakecontrast</b></code> | <code><b>smooth</b></code> | The fake contrast applied to walls (<code><b>none</b></code>, code><b>smooth</b></code> or <code><b>vanilla</b></code>).
+<code><b>r_fakecontrast</b></code> | <code><b>smooth</b></code> | The fake contrast applied to walls (<code><b>none</b></code>, <code><b>smooth</b></code> or <code><b>vanilla</b></code>).
 <a name="r_fixmaperrors"></a><code><b>r_fixmaperrors</b></code> | <code><b>on</b></code> | Toggles fixing many mapping errors in the official <i>DOOM</i> and <i>DOOM II</i> WADs.<sup>[4](#4)</sup>
 <code><b>r_fixspriteoffsets</b></code> | <code><b>on</b></code> | Toggles fixing sprite offsets.
 <code><b>r_floatbob</b></code> | <code><b>on</b></code> | Toggles some power-ups bobbing up and down.
