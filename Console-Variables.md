@@ -167,6 +167,7 @@ Here is a list of *DOOM Retro’s* console variables (CVARs). To get the value o
 <code><b>r_shake_damage</b></code> | <code><b>on</b></code> | Toggles shaking the screen when you take damage.
 <code><b>r_skyprojection</b></code> | <code><b>cylindrical</b></code> | The type of sky projection (<code><b>vanilla</b></code>, <code><b>linear</b></code> or <code><b>cylindrical</b></code>).
 <code><b>r_sprites_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain sprites.
+<code><b>r_teleportzoom</b></code> | <code><b>on</b></code> | Toggles a zoom effect when you teleport.
 <code><b>r_textures</b></code> | <code><b>on</b></code> | Toggles showing all textures.
 <code><b>r_textures_translucency</b></code> | <code><b>on</b></code> | Toggles the translucency of certain [*BOOM*](https://doomwiki.org/wiki/Boom)-compatible wall textures.
 <code><b>s_channels</b></code> | <code><b>32</b></code> | The number of sound effects that can be played at the same time (<code><b>8</b></code> to <code><b>64</b></code>).
