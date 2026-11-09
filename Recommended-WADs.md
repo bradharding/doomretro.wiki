@@ -79,7 +79,8 @@ Here’s a curated list of just some of the very best PWADs available, made by t
 &nbsp; | [*Head Trauma*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/ht)|AshtralFiend
 &nbsp; | [*The High Resolution DOOM Sound Effects Pack*](http://www.perkristian.net/game_doom-sfx.shtml)|Perkristian
 &nbsp; | [*Hydrosphere*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/hydrosphere)|Brian “Bri” Irving
-![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*Infection*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/infectio)|exl
+![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/i.png) | [*In Absentia*](https://www.doomworld.com/forum/topic/159499/)|Foxo
+&nbsp; | [*Infection*](https://www.doomworld.com/idgames/levels/doom2/Ports/g-i/infectio)|exl
 &nbsp; | [*Infraworld - The Hatehammer*](https://www.doomworld.com/forum/topic/107367/)|StormCatcher.77
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/j.png) | [*Japanese Community Project*](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/jpcp)|Tatsurd-Cacocaco and others
 ![](https://github.com/bradharding/www.doomretro.com/raw/master/wiki/k.png) | [*Khorus*](https://www.doomworld.com/idgames/levels/doom2/Ports/j-l/khorus)|Shadowman
